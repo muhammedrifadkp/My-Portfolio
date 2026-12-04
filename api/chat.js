@@ -23,7 +23,7 @@ FACTS
 - Experience: ${experience.map((x) => `${x.role} at ${x.where} (${x.when}): ${x.text}`).join(' | ')}
 - Education: Bachelor of Computer Applications, Yenepoya University, Mangaluru (2021 to 2024).
 - Common questions: ${faqs.map((f) => `Q: ${f.q} A: ${f.a}`).join(' | ')}
-- Projects (${projects.length}): ${projects.map((p) => `${p.name}, ${p.kind}: ${p.pitch} Built with ${p.stack.join(', ')}. Live: ${p.url}. Page: ${site.url}/projects/${p.slug}`).join(' | ')}`
+- Projects (${projects.length}): ${projects.map((p) => `${p.name}, ${p.kind}: ${p.pitch} Built with ${p.stack.join(', ')}.${p.url ? ` Live: ${p.url}.` : ''} Page: ${site.url}/projects/${p.slug}`).join(' | ')}`
 
 const hits = new Map() // per warm instance: a light brake on abuse, not a guarantee
 

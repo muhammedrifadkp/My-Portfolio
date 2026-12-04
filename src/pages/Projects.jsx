@@ -5,7 +5,7 @@ import WorkIndex from '../sections/WorkIndex'
 import ContactBand from '../sections/ContactBand'
 import './Projects.css'
 
-const featured = ['pixel-conversions', 'zhm-real-estate', 'ag-star', 'ad-firms', 'fixerland', 'cdc-attendance'].map((s) => bySlug[s])
+const featured = ['live-mobile', 'future-flow', 'pontis-shop', 'pixel-conversions', 'zhm-real-estate', 'ag-star'].map((s) => bySlug[s])
 
 export default function Projects() {
   return (
@@ -40,8 +40,8 @@ export default function Projects() {
                 </div>
                 <p className="panel-pitch">{p.pitch}</p>
                 <span className="panel-actions">
-                  <a className="btn btn-primary" href={p.url} target="_blank" rel="noreferrer">Visit <ArrowUpRight aria-hidden="true" /></a>
-                  <TLink className="btn" to={`/projects/${p.slug}`}>Details <ArrowRight aria-hidden="true" /></TLink>
+                  {p.url && <a className="btn btn-primary" href={p.url} target="_blank" rel="noreferrer">Visit <ArrowUpRight aria-hidden="true" /></a>}
+                  <TLink className={p.url ? 'btn' : 'btn btn-primary'} to={`/projects/${p.slug}`}>Details <ArrowRight aria-hidden="true" /></TLink>
                 </span>
               </div>
             </div>

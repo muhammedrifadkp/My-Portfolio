@@ -155,6 +155,29 @@
   line-height: 1.5;
 }
 
+.kzk-areas {
+  margin-top: clamp(28px, 4vw, 44px);
+  padding-top: clamp(24px, 3vw, 32px);
+  border-top: 1px solid rgb(12 21 18 / 0.1);
+  display: grid;
+  gap: 14px;
+}
+
+.kzk-areas-title {
+  font-size: 18px;
+  letter-spacing: -0.02em;
+}
+
+.kzk-area-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.kzk-area-chips .chip {
+  background: rgb(255 255 255 / 0.78);
+}
+
 .kzk-proof-head {
   display: flex;
   flex-wrap: wrap;

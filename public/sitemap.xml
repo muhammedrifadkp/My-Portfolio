@@ -2,140 +2,358 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.rifad.site/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/og.jpg</image:loc>
+      <image:title>Muhammed Rifad KP — Freelance Web Developer in Kozhikode</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/freelance-web-developer-kozhikode</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://www.rifad.site/projects</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.rifad.site/projects/live-mobile</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/livemobile-1600.webp</image:loc>
+      <image:title>Live Mobile</image:title>
+      <image:caption>Live Mobile — Mobile service centre, Kozhikode</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.rifad.site/projects/future-flow</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/futureflow-1600.webp</image:loc>
+      <image:title>Future Flow</image:title>
+      <image:caption>Future Flow — Solar CRM &amp; operations app, Vadakara</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.rifad.site/projects/pontis-shop</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/pontisshop-1600.webp</image:loc>
+      <image:title>Pontis Energy Shop</image:title>
+      <image:caption>Pontis Energy Shop — Solar parts e-commerce &amp; dealer portal</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.rifad.site/projects/al-hikmah-stationery</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/alhikmah-1600.webp</image:loc>
+      <image:title>Al-Hikmah Stationery</image:title>
+      <image:caption>Al-Hikmah Stationery — Bilingual boutique website, Sharjah UAE</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.rifad.site/projects/root-three</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/rootthree-1600.webp</image:loc>
+      <image:title>Root Three</image:title>
+      <image:caption>Root Three — UAE agency &amp; jobs platform prototype</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.rifad.site/projects/jc-transport-qatar</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/jctransport-1600.webp</image:loc>
+      <image:title>JC &amp; Co Transport Qatar</image:title>
+      <image:caption>JC &amp; Co Transport Qatar — Google Ads landing page, Doha Qatar</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/pixel-conversions</loc>
-    <image:image><image:loc>https://www.rifad.site/work/pixelconversions-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/pixelconversions-1600.webp</image:loc>
+      <image:title>Pixel Conversions</image:title>
+      <image:caption>Pixel Conversions — Web and growth agency</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/zhm-real-estate</loc>
-    <image:image><image:loc>https://www.rifad.site/work/zhmrealestatellc-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/zhmrealestatellc-1600.webp</image:loc>
+      <image:title>ZHM Real Estate</image:title>
+      <image:caption>ZHM Real Estate — Property portal, Dubai and Abu Dhabi</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/ag-star</loc>
-    <image:image><image:loc>https://www.rifad.site/work/agstarautomobiles-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/agstarautomobiles-1600.webp</image:loc>
+      <image:title>AG Star Automobiles</image:title>
+      <image:caption>AG Star Automobiles — Motorcycle accessories store</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/midhula-farm-hut</loc>
-    <image:image><image:loc>https://www.rifad.site/work/midhulafarmhut-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/midhulafarmhut-1600.webp</image:loc>
+      <image:title>Midhula Farm Hut</image:title>
+      <image:caption>Midhula Farm Hut — Ornamental fish farm, Thrissur</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/burj-holidays</loc>
-    <image:image><image:loc>https://www.rifad.site/work/burjholidays-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/burjholidays-1600.webp</image:loc>
+      <image:title>Burj Holidays</image:title>
+      <image:caption>Burj Holidays — Travel agency, Thrissur</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/future-eyes</loc>
-    <image:image><image:loc>https://www.rifad.site/work/futureeyes-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/futureeyes-1600.webp</image:loc>
+      <image:title>Future Eyes</image:title>
+      <image:caption>Future Eyes — Thermal paper and labels, Sharjah</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/royal-fly</loc>
-    <image:image><image:loc>https://www.rifad.site/work/royalfly-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/royalfly-1600.webp</image:loc>
+      <image:title>Royal Fly Migration</image:title>
+      <image:caption>Royal Fly Migration — Migration and residency consultancy</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/r7-visuals</loc>
-    <image:image><image:loc>https://www.rifad.site/work/r7-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/r7-1600.webp</image:loc>
+      <image:title>R7</image:title>
+      <image:caption>R7 — Automotive photographer, Dubai</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/munawar</loc>
-    <image:image><image:loc>https://www.rifad.site/work/munawar-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/munawar-1600.webp</image:loc>
+      <image:title>Munawar Interior Design</image:title>
+      <image:caption>Munawar Interior Design — Interior designer portfolio</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/athira</loc>
-    <image:image><image:loc>https://www.rifad.site/work/athira-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/athira-1600.webp</image:loc>
+      <image:title>Athira O K</image:title>
+      <image:caption>Athira O K — Fashion designer portfolio</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/ramseena-weds</loc>
-    <image:image><image:loc>https://www.rifad.site/work/ramseena-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/ramseena-1600.webp</image:loc>
+      <image:title>Ramseena &amp; Mansoor</image:title>
+      <image:caption>Ramseena &amp; Mansoor — Wedding invitation website</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/fajr-birthday</loc>
-    <image:image><image:loc>https://www.rifad.site/work/fajr-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/fajr-1600.webp</image:loc>
+      <image:title>Fajr Turns Four</image:title>
+      <image:caption>Fajr Turns Four — Birthday invitation website</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/msf-theekkuni</loc>
-    <image:image><image:loc>https://www.rifad.site/work/msftheekkuni-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/msftheekkuni-1600.webp</image:loc>
+      <image:title>MSF Theekkuni</image:title>
+      <image:caption>MSF Theekkuni — Event registration and delegate pass</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/ad-firms</loc>
-    <image:image><image:loc>https://www.rifad.site/work/adfirms-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/adfirms-1600.webp</image:loc>
+      <image:title>Ad Firms</image:title>
+      <image:caption>Ad Firms — Business setup, Dubai</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/fixerland</loc>
-    <image:image><image:loc>https://www.rifad.site/work/fixerland-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/fixerland-1600.webp</image:loc>
+      <image:title>Fixerland</image:title>
+      <image:caption>Fixerland — Phone repair shop, Kasaragod</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/ztoiq</loc>
-    <image:image><image:loc>https://www.rifad.site/work/ztoiq-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/ztoiq-1600.webp</image:loc>
+      <image:title>Ztoiq</image:title>
+      <image:caption>Ztoiq — E-commerce store</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/cdc-attendance</loc>
-    <image:image><image:loc>https://www.rifad.site/work/cdc-attendance-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/cdc-attendance-1600.webp</image:loc>
+      <image:title>CDC Attendance</image:title>
+      <image:caption>CDC Attendance — Attendance system for an institute</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/pontis-dealer</loc>
-    <image:image><image:loc>https://www.rifad.site/work/pontis-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/pontis-1600.webp</image:loc>
+      <image:title>Pontis Energy Dealer App</image:title>
+      <image:caption>Pontis Energy Dealer App — Dealer app for a solar company</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/orion-turf</loc>
-    <image:image><image:loc>https://www.rifad.site/work/orionturf-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/orionturf-1600.webp</image:loc>
+      <image:title>Orion Turf</image:title>
+      <image:caption>Orion Turf — Turf management system</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/future-energies-proposal</loc>
-    <image:image><image:loc>https://www.rifad.site/work/fe-proposal-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/fe-proposal-1600.webp</image:loc>
+      <image:title>Future Energies Proposal Builder</image:title>
+      <image:caption>Future Energies Proposal Builder — Solar proposal builder</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/zairo-quotation</loc>
-    <image:image><image:loc>https://www.rifad.site/work/zairo-quote-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/zairo-quote-1600.webp</image:loc>
+      <image:title>Zairo Quotation Builder</image:title>
+      <image:caption>Zairo Quotation Builder — Solar quotation builder</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/daily-horeca</loc>
-    <image:image><image:loc>https://www.rifad.site/work/dailyhoreca-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/dailyhoreca-1600.webp</image:loc>
+      <image:title>Daily Horeca</image:title>
+      <image:caption>Daily Horeca — Supplies for hotels and cafés</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/one-pack</loc>
-    <image:image><image:loc>https://www.rifad.site/work/onepackonline-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/onepackonline-1600.webp</image:loc>
+      <image:title>One Pack Online</image:title>
+      <image:caption>One Pack Online — Bio-disposable packaging supplier</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/rasdent</loc>
-    <image:image><image:loc>https://www.rifad.site/work/rasdent-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/rasdent-1600.webp</image:loc>
+      <image:title>Rasdent</image:title>
+      <image:caption>Rasdent — Dental clinic in Kuttiady, Kozhikode</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/b4-baking</loc>
-    <image:image><image:loc>https://www.rifad.site/work/b4baking-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/b4baking-1600.webp</image:loc>
+      <image:title>B4 Baking</image:title>
+      <image:caption>B4 Baking — Bakery ingredient supplier</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/chillera</loc>
-    <image:image><image:loc>https://www.rifad.site/work/chillera-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/chillera-1600.webp</image:loc>
+      <image:title>Chillera</image:title>
+      <image:caption>Chillera — Frozen food delivery</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/zuditt</loc>
-    <image:image><image:loc>https://www.rifad.site/work/zuditt-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/zuditt-1600.webp</image:loc>
+      <image:title>Zuditt AI</image:title>
+      <image:caption>Zuditt AI — AI services company</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/freshmarket</loc>
-    <image:image><image:loc>https://www.rifad.site/work/my-ecommerce-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/my-ecommerce-1600.webp</image:loc>
+      <image:title>FreshMarket</image:title>
+      <image:caption>FreshMarket — Grocery store with admin panel</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/nasiha</loc>
-    <image:image><image:loc>https://www.rifad.site/work/nasiha-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/nasiha-1600.webp</image:loc>
+      <image:title>Nasiha Sara</image:title>
+      <image:caption>Nasiha Sara — Portfolio for an architectural designer</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/rainforest</loc>
-    <image:image><image:loc>https://www.rifad.site/work/rain-forest-1600.webp?v=1.5</image:loc></image:image>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/rain-forest-1600.webp</image:loc>
+      <image:title>Rainforest</image:title>
+      <image:caption>Rainforest — 2D platformer game</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/about</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/portrait.webp</image:loc>
+      <image:title>Muhammed Rifad KP Portrait</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/contact</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://www.rifad.site/ai</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
 </urlset>

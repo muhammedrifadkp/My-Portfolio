@@ -13,6 +13,7 @@
 .js .statement-text { --p: 0; }
 .statement-w {
   display: inline-block;
+  margin-right: 0.24em;
   /* a soft edge three words wide travels through the paragraph */
   opacity: calc(0.14 + clamp(0, (var(--p) * (var(--n) + 3) - var(--i)) / 3, 1) * 0.86);
   transition: opacity 0.2s ease, transform 0.3s var(--ease-out);
@@ -26,7 +27,7 @@
     letter-spacing: -0.03em;
   }
   .statement-w {
-    margin-right: 0.15em;
+    margin-right: 0.2em;
   }
 }
 

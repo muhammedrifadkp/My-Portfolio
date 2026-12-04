@@ -47,8 +47,10 @@ export default function Project() {
           <div className="proj-lead" data-stagger="80">
             <p className="t-statement" data-reveal>{p.pitch}</p>
             <div className="proj-actions" data-reveal>
-              <a className="btn btn-primary" href={p.url} target="_blank" rel="noreferrer">Visit the live site <ArrowUpRight aria-hidden="true" /></a>
-              <a className="btn" href={waLink(ask)} target="_blank" rel="noreferrer"><WhatsAppIcon /> Build me one like this</a>
+              {p.url ? (
+                <a className="btn btn-primary" href={p.url} target="_blank" rel="noreferrer">Visit the live site <ArrowUpRight aria-hidden="true" /></a>
+              ) : null}
+              <a className={p.url ? 'btn' : 'btn btn-primary'} href={waLink(ask)} target="_blank" rel="noreferrer"><WhatsAppIcon /> Build me one like this</a>
             </div>
           </div>
         </header>
@@ -65,7 +67,11 @@ export default function Project() {
         <div ref={shot} className="proj-window" data-reveal>
           <div className="proj-bar">
             <span className="proj-dots" aria-hidden="true"><i /><i /><i /></span>
-            <a className="proj-url" href={p.url} target="_blank" rel="noreferrer"><Lock aria-hidden="true" /> {hostOf(p.url)}</a>
+            {p.url ? (
+              <a className="proj-url" href={p.url} target="_blank" rel="noreferrer"><Lock aria-hidden="true" /> {hostOf(p.url)}</a>
+            ) : (
+              <span className="proj-url"><Lock aria-hidden="true" /> {p.urlLabel || p.name}</span>
+            )}
           </div>
           <img src={p.src} srcSet={`${p.small} 800w, ${p.src} 1600w`} sizes="(max-width: 900px) 92vw, 1100px" alt={`The home page of ${p.name}`} width="1600" height="1000" />
         </div>
@@ -96,8 +102,9 @@ export default function Project() {
         <section aria-labelledby="proj-links" data-reveal>
           <h2 id="proj-links" className="t-h3">See it</h2>
           <ul className="proj-links">
-            <li><a className="link" href={p.url} target="_blank" rel="noreferrer">{hostOf(p.url)} <ArrowUpRight aria-hidden="true" /></a></li>
+            {p.url && <li><a className="link" href={p.url} target="_blank" rel="noreferrer">{hostOf(p.url)} <ArrowUpRight aria-hidden="true" /></a></li>}
             {p.code && <li><a className="link" href={p.code} target="_blank" rel="noreferrer"><GitHubIcon width="16" height="16" /> Source on GitHub</a></li>}
+            {!p.url && !p.code && <li><a className="link" href={waLink(ask)} target="_blank" rel="noreferrer">Request a live walkthrough <ArrowUpRight aria-hidden="true" /></a></li>}
           </ul>
         </section>
       </div>

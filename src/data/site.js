@@ -1,6 +1,7 @@
 export const site = {
   url: 'https://www.rifad.site',
   name: 'Rifad',
+  updated: '2026-12-03',
   geo: { lat: 11.2588, lng: 75.7804, region: 'IN-KL', place: 'Kozhikode' },
 }
 
@@ -19,7 +20,7 @@ export const profile = {
   resume: '/Muhammed-Rifad-KP-Resume-.pdf',
   socials: [
     { label: 'GitHub', href: 'https://github.com/muhammedrifadkp' },
-    { label: 'LinkedIn', href: 'https://linkedin.com/in/muhammed-rifad-64a7172b9' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/muhammedrifadkp/' },
     { label: 'Instagram', href: 'https://www.instagram.com/mohd_rifad_/' },
   ],
 }
@@ -34,10 +35,106 @@ const img = (n) => ({
   phone: noPhone.includes(n) ? null : `/work/${n}-phone.webp?${ASSET_VER}`,
 })
 
-export const hostOf = (url) => new URL(url).hostname.replace(/^www\./, '')
+export const hostOf = (url) => (url ? new URL(url).hostname.replace(/^www\./, '') : '')
 
 /* category: client | app | lab */
 export const projects = [
+  {
+    slug: 'live-mobile',
+    name: 'Live Mobile',
+    kind: 'Mobile service centre, Kozhikode',
+    category: 'client',
+    pitch: 'An all-mobile service centre site in Kozhikode with an interactive WhatsApp repair quote builder, brand repair pages and English + Malayalam copy.',
+    caseStudy: {
+      title: 'Mobile service centre website in Kozhikode',
+      context: 'Live Mobile repairs smartphones of every brand and sells phones and accessories in Kozhikode. Most customers message on WhatsApp to check repair cost and turnaround time before visiting.',
+      approach: 'I built a fast Next.js 16 site with a Quick Repair Quote card in the hero where visitors tap their phone brand and fault to generate a ready WhatsApp enquiry. It ships with English and Malayalam copy, brand repair sections and local SEO tailored for Kozhikode.',
+    },
+    stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
+    points: ['Interactive WhatsApp repair quote builder', 'Brand & fault repair pages', 'English and Malayalam hero copy', 'Local SEO tailored for Kozhikode'],
+    url: null,
+    urlLabel: 'Client preview',
+    code: 'https://github.com/muhammedrifadkp/Live-mobile',
+    tint: '#ece8e2',
+    ...img('livemobile'),
+  },
+  {
+    slug: 'future-flow',
+    name: 'Future Flow',
+    kind: 'Solar CRM & operations app, Vadakara',
+    category: 'app',
+    pitch: 'End-to-end rooftop solar operations app for Future Energies: leads, embedded PDF quotations, 20-step project workflows, collections and Malayalam UI.',
+    caseStudy: {
+      title: 'Full-stack solar CRM and 20-step operations app',
+      context: 'Future Energies in Vadakara, Kozhikode coordinates leads, site visits, KSEB approvals, bank loans, material dispatch, installation photos and yearly service visits across a multi-role team.',
+      approach: 'I built an installable React + Hono PWA on Cloudflare Workers, D1 and R2 storage. Every solar job moves through 20 role-assigned steps with integrated quotations, A5 WhatsApp payment receipts, GPS site photos, offline photo queuing, Excel/PDF owner reports and full English + Malayalam support.',
+    },
+    stack: ['React', 'Hono', 'Cloudflare Workers', 'Cloudflare D1', 'PWA'],
+    points: ['20-step role-based solar project pipeline', 'Integrated quotation builder & A5 WhatsApp receipts', 'GPS site photos, serial scan & document vault', 'Owner PDF/Excel reports & full Malayalam UI'],
+    url: 'https://flow.future-energies.com/',
+    tint: '#e7edf5',
+    ...img('futureflow'),
+  },
+  {
+    slug: 'pontis-shop',
+    name: 'Pontis Energy Shop',
+    kind: 'Solar parts e-commerce & dealer portal',
+    category: 'client',
+    pitch: 'B2B and retail solar parts storefront for Pontis Energy in Vadakara with approval-gated dealer GST pricing, WhatsApp checkout and live order tracking.',
+    caseStudy: {
+      title: 'Solar parts storefront with dealer accounts and tracking',
+      context: 'Pontis Energy supplies solar panels, inverters, batteries and fittings across Kerala. They needed one storefront where retail buyers can enquire while approved dealers sign in to see GST trade prices and track orders.',
+      approach: 'I built an SSR React Router 7 storefront on Cloudflare Workers, D1 and KV storage. Dealer prices remain server-gated until admin approval, orders route straight to WhatsApp and the admin dashboard, and every order gets its own live tracking page.',
+    },
+    stack: ['React Router 7', 'TypeScript', 'Cloudflare Workers', 'Cloudflare D1', 'Tailwind CSS'],
+    points: ['Server-gated B2B dealer GST pricing', 'WhatsApp cart dispatch & live order tracking', 'Admin dashboard for stock, dealers & invoices', 'Installable PWA running on Cloudflare edge'],
+    url: 'https://pontisenergy.in/',
+    tint: '#e6efe8',
+    ...img('pontisshop'),
+  },
+  {
+    slug: 'al-hikmah-stationery',
+    name: 'Al-Hikmah Stationery',
+    kind: 'Bilingual boutique website, Sharjah UAE',
+    category: 'client',
+    pitch: 'A bilingual English and Arabic grand-opening boutique site for a fine stationery and printing store in Sharjah, UAE, with calendar invite and WhatsApp RSVP.',
+    caseStudy: {
+      title: 'Bilingual English and Arabic boutique site in Sharjah',
+      context: 'Al-Hikmah Stationery in Sharjah wanted an editorial web presence for its grand opening, showcasing fine stationery, office supplies, printing products and gifts in both English and Arabic.',
+      approach: 'I built a lightweight Astro site with self-hosted English and Arabic typography, AVIF/WebP responsive photography, a downloadable .ics calendar invite, Sharjah Maps directions and direct WhatsApp RSVP.',
+    },
+    stack: ['Astro', 'HTML', 'CSS', 'English and Arabic'],
+    points: ['Bilingual English and Arabic editorial design', 'AVIF/WebP optimised art direction', 'Calendar (.ics) invite & Sharjah Maps pin', 'Direct UAE WhatsApp RSVP'],
+    url: 'https://alhikmah-stationery.vercel.app/',
+    code: 'https://github.com/muhammedrifadkp/alhikmah-stationery',
+    tint: '#f3efe7',
+    ...img('alhikmah'),
+  },
+  {
+    slug: 'root-three',
+    name: 'Root Three',
+    kind: 'UAE agency & jobs platform prototype',
+    category: 'app',
+    pitch: 'A Dubai digital marketing agency site paired with a multi-role UAE jobs platform featuring job search, employer credit plans and an admin portal.',
+    stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
+    points: ['Public UAE jobs board with filters & applications', 'Employer portal with credit-based publishing', 'Admin console for companies, plans & payments', 'Clean service-layer architecture ready for backend swap'],
+    url: null,
+    urlLabel: 'Interactive prototype',
+    tint: '#f2efe9',
+    ...img('rootthree'),
+  },
+  {
+    slug: 'jc-transport-qatar',
+    name: 'JC & Co Transport Qatar',
+    kind: 'Google Ads landing page, Doha Qatar',
+    category: 'client',
+    pitch: 'A fast 24/7 towing and roadside recovery Google Ads landing page for Qatar with instant WhatsApp quote routing and GTM conversion tracking.',
+    stack: ['HTML', 'CSS', 'JavaScript', 'Google Tag Manager'],
+    points: ['Sub-second static load for Google Ads Quality Score', 'Instant quote form routing directly to WhatsApp', 'GTM call & WhatsApp conversion tracking', 'Sticky mobile emergency call & WhatsApp bar'],
+    url: 'https://jctransportqatar.com/',
+    tint: '#e7ecf2',
+    ...img('jctransport'),
+  },
   {
     slug: 'pixel-conversions',
     name: 'Pixel Conversions',
@@ -482,7 +579,7 @@ export const services = [
   },
   {
     name: '3D on the web',
-    text: 'Interactive models and scroll scenes in Three.js, like the workstation and the flight on this page.',
+    text: 'Interactive models and scroll scenes in Three.js, like the 3D workstation and floating glass mark on this page.',
   },
 ]
 
@@ -551,6 +648,84 @@ export const process = [
 ]
 
 export const stack = ['Next.js', 'React', 'TypeScript', 'Node.js', 'MongoDB', 'Tailwind CSS', 'Three.js', 'Express', 'Shopify', 'Vercel']
+
+/* Project & client logos shown in the looping brand marquee on the home page. */
+export const clientLogos = [
+  // Row 1 (glides left)
+  { id: 'ag-star', name: 'AG Star Automobiles', src: '/logos/ag-star.webp', width: 360, height: 81, fit: 'wide', slug: 'ag-star' },
+  { id: 'pixel-conversions', name: 'Pixel Conversions', src: '/logos/pixel-conversions.webp', width: 140, height: 140, fit: 'mark', slug: 'pixel-conversions' },
+  { id: 'rasdent', name: 'Rasdent Dental Clinic', src: '/logos/rasdent.webp', width: 360, height: 66, fit: 'wide', slug: 'rasdent' },
+  { id: 'burj-holidays', name: 'Burj Holidays', src: '/logos/burj-holidays.webp', width: 135, height: 140, fit: 'mark', slug: 'burj-holidays' },
+  { id: 'ad-firms', name: 'Ad Firms', src: '/logos/ad-firms.webp', width: 360, height: 104, fit: 'wide', slug: 'ad-firms' },
+  { id: 'zhm-real-estate', name: 'ZHM Real Estate', src: '/logos/zhm-real-estate.webp', width: 126, height: 140, fit: 'mark', slug: 'zhm-real-estate' },
+  { id: 'pontis-energy', name: 'Pontis Energy', src: '/logos/pontis-energy.webp', width: 360, height: 101, fit: 'wide', slug: 'pontis-dealer' },
+  { id: 'midhula-farm-hut', name: 'Midhula Farm Hut', src: '/logos/midhula-farm-hut.webp', width: 140, height: 140, fit: 'mark', slug: 'midhula-farm-hut' },
+  { id: 'one-pack', name: 'One Pack Online', src: '/logos/one-pack.webp', width: 360, height: 90, fit: 'wide', slug: 'one-pack' },
+  { id: 'ztoiq', name: 'Ztoiq', src: '/logos/ztoiq.webp', width: 194, height: 140, fit: 'mark', slug: 'ztoiq' },
+  { id: 'future-eyes', name: 'Future Eyes', src: '/logos/future-eyes.webp', width: 353, height: 140, fit: 'wide', slug: 'future-eyes' },
+  { id: 'royal-fly', name: 'Royal Fly Migration', src: '/logos/royal-fly.webp', width: 155, height: 140, fit: 'mark', slug: 'royal-fly' },
+  // Row 2 (glides right)
+  { id: 'future-energies', name: 'Future Energies', src: '/logos/future-energies.webp', width: 360, height: 83, fit: 'wide', slug: 'future-energies-proposal' },
+  { id: 'live-mobile', name: 'Live Mobile', src: '/logos/live-mobile.webp', width: 140, height: 140, fit: 'mark', slug: 'live-mobile' },
+  { id: 'zuditt', name: 'Zuditt AI', src: '/logos/zuditt.webp', width: 360, height: 104, fit: 'wide', slug: 'zuditt' },
+  { id: 'chillera', name: 'Chillera', src: '/logos/chillera.webp', width: 149, height: 140, fit: 'mark', slug: 'chillera' },
+  { id: 'zairo', name: 'Zairo Green Energy', src: '/logos/zairo.webp', width: 335, height: 140, fit: 'wide', slug: 'zairo-quotation' },
+  { id: 'fixerland', name: 'Fixerland', src: '/logos/fixerland.webp', width: 136, height: 140, fit: 'mark', slug: 'fixerland' },
+  { id: 'b4-baking', name: 'B4 Baking', src: '/logos/b4-baking.webp', width: 360, height: 75, fit: 'wide', slug: 'b4-baking' },
+  { id: 'orion-turf', name: 'Orion Turf', src: '/logos/orion-turf.webp', width: 140, height: 140, fit: 'mark', slug: 'orion-turf' },
+  { id: 'munawar', name: 'Munawar Interior Design', src: '/logos/munawar.webp', width: 360, height: 54, fit: 'wide', slug: 'munawar' },
+  { id: 'al-hikmah', name: 'Al-Hikmah Stationery', src: '/logos/al-hikmah.svg', width: 160, height: 120, fit: 'mark', slug: 'al-hikmah-stationery' },
+  { id: 'daily-horeca', name: 'Daily Horeca', src: '/logos/daily-horeca.webp', width: 149, height: 140, fit: 'mark', slug: 'daily-horeca' },
+  { id: 'r7-visuals', name: 'R7 Visuals', src: '/logos/r7-visuals.webp', width: 84, height: 140, fit: 'mark', slug: 'r7-visuals' },
+]
+
+/* Client & Google Reviews — paste your Google Business Profile review link and real Google reviews once live. */
+export const googleReviews = {
+  // Replace `null` with your Google Business Profile direct review URL (e.g. 'https://g.page/r/YOUR_CODE/review')
+  profileUrl: null,
+  verifiedOnGoogle: false,
+  rating: '5.0',
+  summary: 'Built for businesses across Kozhikode, Kerala and the UAE.',
+}
+
+export const clientReviews = [
+  {
+    name: 'Rasdent Dental Clinic',
+    role: 'Dental Clinic · Kuttiady, Kozhikode',
+    text: 'Clean mobile-first site that lets patients check every treatment and book directly on WhatsApp without calling back and forth.',
+    projectSlug: 'rasdent',
+  },
+  {
+    name: 'Future Energies & Pontis',
+    role: 'Solar Energy · Vadakara, Kozhikode',
+    text: 'Turned our quotations, 20-step solar project tracking and dealer parts ordering into fast installable apps our whole team uses daily.',
+    projectSlug: 'future-flow',
+  },
+  {
+    name: 'ZHM Real Estate L.L.C',
+    role: 'Property Portal · Dubai & Abu Dhabi',
+    text: 'Fast Next.js property listings built for mobile buyers in the UAE, routing every property enquiry straight to our sales inbox.',
+    projectSlug: 'zhm-real-estate',
+  },
+  {
+    name: 'Burj Holidays',
+    role: 'Travel Agency · Thrissur, Kerala',
+    text: 'Replaced a slow WordPress site with fast static package pages and direct WhatsApp trip enquiries that rank cleanly in local search.',
+    projectSlug: 'burj-holidays',
+  },
+  {
+    name: 'Fixerland',
+    role: 'Phone Repair Shop · Kasaragod, Kerala',
+    text: 'Organised every device and repair price cleanly on mobile so customers pick their issue and book straight through WhatsApp.',
+    projectSlug: 'fixerland',
+  },
+  {
+    name: 'Midhula Farm Hut',
+    role: 'Ornamental Fish Farm · Thrissur, Kerala',
+    text: 'Bilingual English and Malayalam store with a 3D betta hero and an instant WhatsApp tank order builder for buyers across India.',
+    projectSlug: 'midhula-farm-hut',
+  },
+]
 
 export const faqs = [
   { q: 'What do you build?', a: 'Business websites, online stores and web apps, front end to database. If you need 3D or motion on the page, that too.' },

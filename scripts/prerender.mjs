@@ -16,7 +16,7 @@ if (!template.includes('<!--seo-->') || !template.includes('<!--app-html-->')) {
   throw new Error('Prerendering requires a fresh Vite build. Run npm run build.')
 }
 const manifest = JSON.parse(fs.readFileSync(path.join(dist, '.vite/manifest.json'), 'utf8'))
-const { site, profile, projects, services, faqs, process: steps, experience, education, skills } = data
+const { site, profile, projects, clientLogos, services, faqs, process: steps, experience, education, skills } = data
 
 /* the JS a page needs, so the browser can fetch it alongside the entry */
 const pageFile = { home: 'Home', kozhikode: 'Kozhikode', projects: 'Projects', project: 'Project', about: 'About', contact: 'Contact', ai: 'AI', notfound: 'NotFound' }
@@ -60,13 +60,24 @@ write(path.join(dist, '404.html'), build('/404'))
 
 /* ---- sitemap.xml ---- */
 const loc = (u) => site.url + (u === '/' ? '/' : u)
+const cleanUrl = (u) => String(u).split('?')[0]
+const xmlEsc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+const today = new Date().toISOString().slice(0, 10)
+
 const sitemapContent = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${staticPaths
   .map((u) => {
-    const p = u.startsWith('/projects/') ? projects.find((x) => u.endsWith(x.slug)) : null
-    const image = p ? `\n    <image:image><image:loc>${site.url}${p.src}</image:loc></image:image>` : ''
-    return `  <url>\n    <loc>${loc(u)}</loc>${image}\n  </url>`
+    const p = u.startsWith('/projects/') ? projects.find((x) => u === `/projects/${x.slug}`) : null
+    let image = ''
+    if (p) {
+      image = `\n    <image:image>\n      <image:loc>${site.url}${cleanUrl(p.src)}</image:loc>\n      <image:title>${xmlEsc(p.name)}</image:title>\n      <image:caption>${xmlEsc(`${p.name} — ${p.kind}`)}</image:caption>\n    </image:image>`
+    } else if (u === '/') {
+      image = `\n    <image:image>\n      <image:loc>${site.url}/og.jpg</image:loc>\n      <image:title>Muhammed Rifad KP — Freelance Web Developer in Kozhikode</image:title>\n    </image:image>`
+    } else if (u === '/about') {
+      image = `\n    <image:image>\n      <image:loc>${site.url}/portrait.webp</image:loc>\n      <image:title>Muhammed Rifad KP Portrait</image:title>\n    </image:image>`
+    }
+    return `  <url>\n    <loc>${loc(u)}</loc>\n    <lastmod>${today}</lastmod>${image}\n  </url>`
   })
   .join('\n')}
 </urlset>
@@ -75,7 +86,7 @@ write(path.join(dist, 'sitemap.xml'), sitemapContent)
 write(path.join(root, 'public/sitemap.xml'), sitemapContent)
 
 /* ---- llms.txt: the site in plain Markdown for AI assistants ---- */
-const projectLine = (p) => `- [${p.name}](${site.url}/projects/${p.slug}): ${p.kind}. ${p.pitch} Built with ${p.stack.join(', ')}. Live at ${p.url}`
+const projectLine = (p) => `- [${p.name}](${site.url}/projects/${p.slug}): ${p.kind}. ${p.pitch} Built with ${p.stack.join(', ')}.${p.url ? ` Live at ${p.url}` : ''}`
 const caseDetails = (p) => p.caseStudy ? `\n- Context: ${p.caseStudy.context}\n- What Rifad built: ${p.caseStudy.approach}` : ''
 const llms = `# ${profile.name} (${site.name})
 
@@ -90,6 +101,8 @@ const llms = `# ${profile.name} (${site.name})
 - Contact: WhatsApp or phone ${profile.phone}, email ${profile.email}
 - Profiles: ${profile.socials.map((s) => `${s.label} ${s.href}`).join(', ')}
 - Projects shown: ${projects.length}
+- Client brands featured: ${clientLogos.map((c) => c.name).join(', ')}
+- Last updated: ${today}
 
 ## Services
 
@@ -134,7 +147,7 @@ ${skills.map((g) => `- ${g.group}: ${g.items.join(', ')}`).join('\n')}
 
 ## Project details
 
-${projects.map((p) => `### ${p.name}\n- Type: ${p.kind}\n- What it is: ${p.pitch}${caseDetails(p)}\n- Highlights: ${p.points.join('; ')}\n- Built with: ${p.stack.join(', ')}\n- Live site: ${p.url}\n- Case page: ${site.url}/projects/${p.slug}`).join('\n\n')}
+${projects.map((p) => `### ${p.name}\n- Type: ${p.kind}\n- What it is: ${p.pitch}${caseDetails(p)}\n- Highlights: ${p.points.join('; ')}\n- Built with: ${p.stack.join(', ')}${p.url ? `\n- Live site: ${p.url}` : ''}\n- Case page: ${site.url}/projects/${p.slug}`).join('\n\n')}
 `
 write(path.join(dist, 'llms-full.txt'), full)
 write(path.join(root, 'public/llms-full.txt'), full)

@@ -30,15 +30,15 @@ export default function StackMarquee() {
     let drift = 0
 
     const tick = () => {
-      drift += 0.35 // continuous gentle ambient drift
+      drift = (drift + 0.35) % 900 // bounded ambient drift so rows never march off-screen
       if (!touchDown.current && Math.abs(touchVel.current) > 0.05) {
-        touchOffset.current += touchVel.current
+        touchOffset.current = Math.max(-400, Math.min(400, touchOffset.current + touchVel.current))
         touchVel.current *= 0.94 // momentum friction
       }
       if (ref.current) {
-        ref.current.style.setProperty('--drift', `${drift}px`)
-        ref.current.setProperty ? ref.current.setProperty('--s', scrollP.current.toFixed(4)) : ref.current.style.setProperty('--s', scrollP.current.toFixed(4))
-        ref.current.style.setProperty('--touch', `${touchOffset.current}px`)
+        ref.current.style.setProperty('--drift', `${drift.toFixed(2)}px`)
+        ref.current.style.setProperty('--s', scrollP.current.toFixed(4))
+        ref.current.style.setProperty('--touch', `${touchOffset.current.toFixed(2)}px`)
       }
       raf = requestAnimationFrame(tick)
     }

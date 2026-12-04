@@ -9,15 +9,17 @@
 - Location: Calicut (Kozhikode), Kerala, India. Works remotely with clients in the UAE (Dubai, Abu Dhabi) and across India
 - Education: Bachelor of Computer Applications, Yenepoya University, Mangaluru (2021 to 2024)
 - Contact: WhatsApp or phone +91 73568 52496, email muhammedrifadkp3@gmail.com
-- Profiles: GitHub https://github.com/muhammedrifadkp, LinkedIn https://linkedin.com/in/muhammed-rifad-64a7172b9, Instagram https://www.instagram.com/mohd_rifad_/
-- Projects shown: 30
+- Profiles: GitHub https://github.com/muhammedrifadkp, LinkedIn https://www.linkedin.com/in/muhammedrifadkp/, Instagram https://www.instagram.com/mohd_rifad_/
+- Projects shown: 36
+- Client brands featured: AG Star Automobiles, Pixel Conversions, Rasdent Dental Clinic, Burj Holidays, Ad Firms, ZHM Real Estate, Pontis Energy, Midhula Farm Hut, One Pack Online, Ztoiq, Future Eyes, Royal Fly Migration, Future Energies, Live Mobile, Zuditt AI, Chillera, Zairo Green Energy, Fixerland, B4 Baking, Orion Turf, Munawar Interior Design, Al-Hikmah Stationery, Daily Horeca, R7 Visuals
+- Last updated: 2026-12-04
 
 ## Services
 
 - Business websites: Fast, search-ready sites for clinics, agencies, real estate and service companies, with enquiries going to WhatsApp or email.
 - Online stores: Catalogues, filters, carts and checkout, from a small shop to a store with a custom product finder.
 - Web apps: Logins, roles, dashboards and APIs on React, Node.js and MongoDB, like the attendance system running at an institute today.
-- 3D on the web: Interactive models and scroll scenes in Three.js, like the workstation and the flight on this page.
+- 3D on the web: Interactive models and scroll scenes in Three.js, like the 3D workstation and floating glass mark on this page.
 
 ## How a project goes
 
@@ -30,13 +32,19 @@
 
 - [Home](https://www.rifad.site/): overview, selected work, services and contact
 - [Freelance Web Developer in Kozhikode](https://www.rifad.site/freelance-web-developer-kozhikode): local web development services, timelines, stack and client proof in Kozhikode (Calicut), Kerala
-- [Work](https://www.rifad.site/projects): all 30 projects
+- [Work](https://www.rifad.site/projects): all 36 projects
 - [About](https://www.rifad.site/about): experience, skills and education
 - [Contact](https://www.rifad.site/contact): WhatsApp, email, phone and common questions
 - [Ask AI](https://www.rifad.site/ai): an assistant that answers questions about his work
 
 ## Projects
 
+- [Live Mobile](https://www.rifad.site/projects/live-mobile): Mobile service centre, Kozhikode. An all-mobile service centre site in Kozhikode with an interactive WhatsApp repair quote builder, brand repair pages and English + Malayalam copy. Built with Next.js, React, TypeScript, Tailwind CSS.
+- [Future Flow](https://www.rifad.site/projects/future-flow): Solar CRM & operations app, Vadakara. End-to-end rooftop solar operations app for Future Energies: leads, embedded PDF quotations, 20-step project workflows, collections and Malayalam UI. Built with React, Hono, Cloudflare Workers, Cloudflare D1, PWA. Live at https://flow.future-energies.com/
+- [Pontis Energy Shop](https://www.rifad.site/projects/pontis-shop): Solar parts e-commerce & dealer portal. B2B and retail solar parts storefront for Pontis Energy in Vadakara with approval-gated dealer GST pricing, WhatsApp checkout and live order tracking. Built with React Router 7, TypeScript, Cloudflare Workers, Cloudflare D1, Tailwind CSS. Live at https://pontisenergy.in/
+- [Al-Hikmah Stationery](https://www.rifad.site/projects/al-hikmah-stationery): Bilingual boutique website, Sharjah UAE. A bilingual English and Arabic grand-opening boutique site for a fine stationery and printing store in Sharjah, UAE, with calendar invite and WhatsApp RSVP. Built with Astro, HTML, CSS, English and Arabic. Live at https://alhikmah-stationery.vercel.app/
+- [Root Three](https://www.rifad.site/projects/root-three): UAE agency & jobs platform prototype. A Dubai digital marketing agency site paired with a multi-role UAE jobs platform featuring job search, employer credit plans and an admin portal. Built with Next.js, React, TypeScript, Tailwind CSS.
+- [JC & Co Transport Qatar](https://www.rifad.site/projects/jc-transport-qatar): Google Ads landing page, Doha Qatar. A fast 24/7 towing and roadside recovery Google Ads landing page for Qatar with instant WhatsApp quote routing and GTM conversion tracking. Built with HTML, CSS, JavaScript, Google Tag Manager. Live at https://jctransportqatar.com/
 - [Pixel Conversions](https://www.rifad.site/projects/pixel-conversions): Web and growth agency. An agency site that sells custom Next.js builds, Shopify stores and paid growth, and turns visitors into booked calls. Built with Next.js, TypeScript, Tailwind CSS, Shopify. Live at https://www.pixelconversions.com/
 - [ZHM Real Estate](https://www.rifad.site/projects/zhm-real-estate): Property portal, Dubai and Abu Dhabi. Luxury listings for two emirates, with property search and enquiry forms that land straight in the sales team’s inbox. Built with Next.js, TypeScript, Tailwind CSS, SEO. Live at https://zhmrealestatellc.ae
 - [AG Star Automobiles](https://www.rifad.site/projects/ag-star): Motorcycle accessories store. An accessories shop with a Bike Finder: pick your motorcycle and see only the parts that fit it. Built with Next.js, TypeScript, Tailwind CSS, Vercel. Live at https://agstarautomobiles.vercel.app

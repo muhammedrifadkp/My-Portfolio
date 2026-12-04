@@ -2,39 +2,53 @@ import { ArrowRight, ArrowUpRight, MapPin } from 'lucide-react'
 import TLink from '../components/TLink'
 import { WhatsAppIcon } from '../components/Icons'
 import { bySlug, process as steps, profile, projects, waLink } from '../data/site'
+import ClientReviews from '../sections/ClientReviews'
 import Faq from '../sections/Faq'
 import ContactBand from '../sections/ContactBand'
 import './Kozhikode.css'
 
-const localProof = ['rasdent', 'fixerland', 'daily-horeca', 'ag-star', 'zhm-real-estate', 'pixel-conversions'].map((s) => bySlug[s])
+const localProof = ['live-mobile', 'rasdent', 'future-flow', 'pontis-shop', 'zhm-real-estate', 'pixel-conversions'].map((s) => bySlug[s])
+
+const serviceAreas = [
+  'Mavoor Road & RP Mall',
+  'Nadakkavu & Calicut Beach',
+  'UL CyberPark & Govt Cyberpark',
+  'Vadakara',
+  'Kuttiady',
+  'Quilandy & Balussery',
+  'Thamarassery & Feroke',
+  'Malappuram & Kannur',
+  'Thrissur & Kochi',
+  'Dubai, Abu Dhabi & Sharjah (UAE)',
+]
 
 const offerings = [
   {
     num: '01',
     title: 'Business & clinic websites',
     when: '2 – 3 weeks',
-    text: 'Fast, mobile-first websites for clinics, agencies, institutes and service businesses in Kozhikode and across Kerala—with WhatsApp booking and local Google SEO set up from day one.',
-    tags: ['Next.js / React', 'Local SEO', 'WhatsApp enquiries'],
+    text: 'Fast, mobile-first websites for clinics, repair centres, agencies and service businesses in Kozhikode and across Kerala, with WhatsApp enquiries and local Google SEO set up from day one.',
+    tags: ['Next.js / Astro', 'Local SEO', 'WhatsApp enquiries'],
   },
   {
     num: '02',
-    title: 'E-commerce & online stores',
+    title: 'E-commerce & B2B online stores',
     when: '3 – 5 weeks',
-    text: 'Shopify or custom Next.js stores with product filters, cart, checkout, and WhatsApp order flows built for shops and B2B suppliers in Kerala and the UAE.',
-    tags: ['Shopify', 'Custom storefronts', 'Product finders'],
+    text: 'Shopify, Next.js or Cloudflare edge storefronts with dealer-gated GST pricing, product finders, carts, WhatsApp checkout and live order tracking.',
+    tags: ['Shopify & Custom', 'B2B dealer pricing', 'Order tracking'],
   },
   {
     num: '03',
-    title: 'Full-stack web apps & portals',
+    title: 'Custom web apps, CRMs & portals',
     when: '1 – 3 months',
-    text: 'Role-based dashboards, booking tools, attendance portals and REST APIs using React, Next.js, Node.js, Express and MongoDB.',
-    tags: ['MERN stack', 'Role-based auth', 'APIs & databases'],
+    text: 'Installable PWAs, role-based operations dashboards, quotation builders, attendance portals and APIs using React, Next.js, Node.js, Cloudflare D1 and MongoDB.',
+    tags: ['React / Hono / MERN', 'Role-based auth', 'Offline PWA & PDFs'],
   },
   {
     num: '04',
     title: 'Redesigns, speed & SEO upgrades',
     when: '1 – 2 weeks',
-    text: 'Replace slow template sites with lightweight, prerendered pages that load quickly on mobile data and give Google clean structured data.',
+    text: 'Replace slow WordPress or template sites with lightweight, prerendered pages engineered for Core Web Vitals, clean URLs and rich Google structured data.',
     tags: ['Core Web Vitals', 'JSON-LD schema', 'Clean UX'],
   },
 ]
@@ -42,19 +56,19 @@ const offerings = [
 const reasons = [
   {
     title: 'One developer, no agency hand-offs',
-    text: 'You speak directly with the engineer writing the code, whether over WhatsApp, a phone call, or an in-person meeting in Kozhikode.',
+    text: 'You speak directly with the engineer writing the code over WhatsApp, a quick call, or an in-person meeting in Kozhikode.',
   },
   {
     title: 'Engineered for speed and Google Search',
-    text: 'Sites ship with semantic HTML, fast asset loading, clean URLs, sitemaps and structured schema instead of bloated page-builder themes.',
+    text: 'Every site ships with static prerendering or edge SSR, compressed WebP/AVIF media, clean URLs, sitemaps and linked schema instead of bloated page-builder themes.',
   },
   {
-    title: 'Proven across Kerala and the Gulf',
-    text: 'Explore work for Rasdent, a dental clinic in Kuttiady, Fixerland in Kasaragod, and ZHM Real Estate in the UAE.',
+    title: 'Proven across Kozhikode, Kerala and the Gulf',
+    text: 'Explore live work built for Live Mobile in Kozhikode, Rasdent in Kuttiady, Future Energies & Pontis in Vadakara, and clients in Dubai, Sharjah and Qatar.',
   },
   {
-    title: 'Clear scope before work starts',
-    text: 'You get a written plan, timeline and price based on the pages and features your business needs—plus ongoing support after launch.',
+    title: 'Clear scope and ongoing support',
+    text: 'You get a written plan, timeline and fixed scope before work starts, plus direct post-launch support for updates, fixes and new pages.',
   },
 ]
 
@@ -70,7 +84,7 @@ export default function Kozhikode() {
             Freelance web developer in Kozhikode.
           </h1>
           <p className="t-statement kzk-lede" data-reveal>
-            I’m Muhammed Rifad KP—a freelance full-stack web developer and web designer in Calicut building fast business websites, online stores and custom web apps for clients in Kerala and the UAE.
+            I’m Muhammed Rifad KP, a freelance full-stack web developer and web designer in Calicut building fast business websites, online stores and custom web apps for clients in Kozhikode, Kerala and the UAE.
           </p>
           <div className="kzk-actions" data-reveal>
             <a
@@ -82,7 +96,7 @@ export default function Kozhikode() {
               <WhatsAppIcon /> Discuss your website
             </a>
             <TLink to="/projects" className="btn">
-              See live projects <ArrowRight aria-hidden="true" />
+              See {projects.length} projects <ArrowRight aria-hidden="true" />
             </TLink>
           </div>
         </div>
@@ -100,7 +114,7 @@ export default function Kozhikode() {
             </div>
             <div>
               <dt className="muted t-small">Core stack</dt>
-              <dd>Next.js, React, Node.js, MongoDB, Shopify</dd>
+              <dd>Next.js, React, Astro, Cloudflare Workers, Node.js, Shopify</dd>
             </div>
             <div>
               <dt className="muted t-small">Typical launch</dt>
@@ -118,7 +132,7 @@ export default function Kozhikode() {
         <div className="kzk-head" data-stagger="70">
           <h2 id="kzk-offers-title" className="t-h2" data-reveal>Web development services in Kozhikode.</h2>
           <p className="kzk-sub" data-reveal>
-            Whether you run a clinic in Calicut, a wholesale shop across Kerala, or a growing brand in the UAE, each site is tailored to convert visitors into WhatsApp enquiries and orders.
+            Whether you run a clinic in Kuttiady, a shop on Mavoor Road, a solar business in Vadakara or a growing brand in Dubai, each site is engineered to load fast on mobile data and turn visitors into WhatsApp enquiries and orders.
           </p>
         </div>
 
@@ -144,7 +158,7 @@ export default function Kozhikode() {
           <div className="kzk-why-head" data-stagger="70">
             <h2 id="kzk-why-title" className="t-h2" data-reveal>Why work directly with a local freelancer.</h2>
             <p className="kzk-sub" data-reveal>
-              Every project follows a clear four-step build process—from planning and live preview links to domain setup, Google Search Console indexing and ongoing care.
+              Every project follows a clear four-step build process, from planning and live preview links to domain setup, Google Search Console indexing and ongoing care.
             </p>
           </div>
           <ol className="kzk-reasons" data-stagger="60">
@@ -158,12 +172,21 @@ export default function Kozhikode() {
               </li>
             ))}
           </ol>
+
+          <div className="kzk-areas" data-reveal>
+            <h3 className="kzk-areas-title">Areas served in Kozhikode, Kerala &amp; the Gulf</h3>
+            <ul className="kzk-area-chips">
+              {serviceAreas.map((area) => (
+                <li key={area} className="chip">{area}</li>
+              ))}
+            </ul>
+          </div>
         </div>
       </section>
 
       <section className="kzk-proof wrap section" aria-labelledby="kzk-proof-title">
         <div className="kzk-proof-head" data-stagger="70">
-          <h2 id="kzk-proof-title" className="t-h2" data-reveal>Websites built for clients in Kerala and the UAE.</h2>
+          <h2 id="kzk-proof-title" className="t-h2" data-reveal>Projects built in Kozhikode, Kerala and the UAE.</h2>
           <TLink to="/projects" className="link" data-reveal>
             Explore all {projects.length} projects <ArrowRight aria-hidden="true" />
           </TLink>
@@ -172,7 +195,7 @@ export default function Kozhikode() {
           {localProof.map((p) => (
             <li key={p.slug} className="kzk-work-card" data-reveal>
               <TLink to={`/projects/${p.slug}`} className="kzk-work-shot">
-                <img src={p.small} alt={`${p.name} website`} width="800" height="500" loading="lazy" />
+                <img src={p.small} alt={`${p.name} — ${p.kind}`} width="800" height="500" loading="lazy" decoding="async" />
               </TLink>
               <div className="kzk-work-body">
                 <p className="t-small muted">{p.kind}</p>
@@ -184,15 +207,19 @@ export default function Kozhikode() {
                   <TLink to={`/projects/${p.slug}`} className="link">
                     Case study <ArrowRight aria-hidden="true" />
                   </TLink>
-                  <a href={p.url} target="_blank" rel="noreferrer" className="link">
-                    Live site <ArrowUpRight aria-hidden="true" />
-                  </a>
+                  {p.url && (
+                    <a href={p.url} target="_blank" rel="noreferrer" className="link">
+                      Live site <ArrowUpRight aria-hidden="true" />
+                    </a>
+                  )}
                 </div>
               </div>
             </li>
           ))}
         </ul>
       </section>
+
+      <ClientReviews title="Google Reviews & client feedback." />
 
       <section className="kzk-steps wrap section" aria-labelledby="kzk-steps-title">
         <h2 id="kzk-steps-title" className="t-h2" data-reveal>How we start.</h2>

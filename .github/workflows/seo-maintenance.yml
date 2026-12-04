@@ -1,0 +1,63 @@
+name: SEO Verification & IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'public/**'
+      - 'index.html'
+      - 'scripts/**'
+      - 'vercel.json'
+  schedule:
+    # Weekly live SEO & uptime health check (Mondays 09:30 IST / 04:00 UTC)
+    - cron: '0 4 * * 1'
+  workflow_dispatch:
+
+jobs:
+  seo-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+      - run: npm run seo:audit
+
+      - name: Notify IndexNow after real content deploy
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: npm run indexnow:all
+
+  live-health-check:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    steps:
+      - name: Verify live production SEO endpoints
+        run: |
+          node -e '
+            const urls = [
+              "https://www.rifad.site/",
+              "https://www.rifad.site/freelance-web-developer-kozhikode",
+              "https://www.rifad.site/projects",
+              "https://www.rifad.site/about",
+              "https://www.rifad.site/contact",
+              "https://www.rifad.site/robots.txt",
+              "https://www.rifad.site/sitemap.xml",
+              "https://www.rifad.site/llms.txt"
+            ];
+            (async () => {
+              let failed = 0;
+              for (const u of urls) {
+                const res = await fetch(u, { redirect: "follow", signal: AbortSignal.timeout(15000) });
+                const body = await res.text();
+                const ok = res.status === 200 && body.length > 100;
+                console.log(ok ? "OK" : "FAIL", res.status, u, `(${body.length} bytes)`);
+                if (!ok) failed++;
+              }
+              if (failed) process.exit(1);
+            })();
+          '

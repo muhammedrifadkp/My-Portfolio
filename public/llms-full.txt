@@ -12,7 +12,7 @@
 - Profiles: GitHub https://github.com/muhammedrifadkp, LinkedIn https://www.linkedin.com/in/muhammedrifadkp/, Instagram https://www.instagram.com/mohd_rifad_/
 - Projects shown: 36
 - Client brands featured: AG Star Automobiles, Pixel Conversions, Rasdent Dental Clinic, Burj Holidays, Ad Firms, ZHM Real Estate, Pontis Energy, Midhula Farm Hut, One Pack Online, Ztoiq, Future Eyes, Royal Fly Migration, Future Energies, Live Mobile, Zuditt AI, Chillera, Zairo Green Energy, Fixerland, B4 Baking, Orion Turf, Munawar Interior Design, Al-Hikmah Stationery, Daily Horeca, R7 Visuals
-- Last updated: 2026-12-04
+- Last updated: 2026-12-06
 
 ## Services
 
@@ -39,7 +39,7 @@
 
 ## Projects
 
-- [Live Mobile](https://www.rifad.site/projects/live-mobile): Mobile service centre, Kozhikode. An all-mobile service centre site in Kozhikode with an interactive WhatsApp repair quote builder, brand repair pages and English + Malayalam copy. Built with Next.js, React, TypeScript, Tailwind CSS.
+- [Live Mobile](https://www.rifad.site/projects/live-mobile): Mobile service centre, Kozhikode. An all-mobile service centre site in Kozhikode with an interactive WhatsApp repair quote builder, brand repair pages and English + Malayalam copy. Built with Next.js, React, TypeScript, Tailwind CSS. Live at https://live-mobile.vercel.app/
 - [Future Flow](https://www.rifad.site/projects/future-flow): Solar CRM & operations app, Vadakara. End-to-end rooftop solar operations app for Future Energies: leads, embedded PDF quotations, 20-step project workflows, collections and Malayalam UI. Built with React, Hono, Cloudflare Workers, Cloudflare D1, PWA. Live at https://flow.future-energies.com/
 - [Pontis Energy Shop](https://www.rifad.site/projects/pontis-shop): Solar parts e-commerce & dealer portal. B2B and retail solar parts storefront for Pontis Energy in Vadakara with approval-gated dealer GST pricing, WhatsApp checkout and live order tracking. Built with React Router 7, TypeScript, Cloudflare Workers, Cloudflare D1, Tailwind CSS. Live at https://pontisenergy.in/
 - [Al-Hikmah Stationery](https://www.rifad.site/projects/al-hikmah-stationery): Bilingual boutique website, Sharjah UAE. A bilingual English and Arabic grand-opening boutique site for a fine stationery and printing store in Sharjah, UAE, with calendar invite and WhatsApp RSVP. Built with Astro, HTML, CSS, English and Arabic. Live at https://alhikmah-stationery.vercel.app/
@@ -131,6 +131,7 @@ Send a message on WhatsApp or by email with what you have in mind. We set up a s
 - What Rifad built: I built a fast Next.js 16 site with a Quick Repair Quote card in the hero where visitors tap their phone brand and fault to generate a ready WhatsApp enquiry. It ships with English and Malayalam copy, brand repair sections and local SEO tailored for Kozhikode.
 - Highlights: Interactive WhatsApp repair quote builder; Brand & fault repair pages; English and Malayalam hero copy; Local SEO tailored for Kozhikode
 - Built with: Next.js, React, TypeScript, Tailwind CSS
+- Live site: https://live-mobile.vercel.app/
 - Case page: https://www.rifad.site/projects/live-mobile
 
 ### Future Flow

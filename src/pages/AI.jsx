@@ -33,7 +33,7 @@ function offline(q) {
     return 'Yes! Rifad produces 16:9 Malayalam & English AI ad films (like National Radio Electronics "58 Years of Trust" and Wintouch Hospital "Sheru Bhai"), color-graded 9:16 client reels (Rasdent Dental Clinic), Remotion motion-graphics explainers (Zairo Solar), and 90+ vertical Shorts & Reels with Malayalam captions.'
   }
   if (asks('3d', 'three', 'blender', 'tour', 'architect', 'render', 'downtown', 'khoob')) {
-    return 'Yes! Rifad builds interactive Three.js 3D architectural web explorers (like Downtown Food Park for 3N LAB.DESIGN with floor cutaways, walk mode, day/night & synced pitch deck) as well as parametric Blender 5 Cycles exterior renders like KHOOB Container Cafe.'
+    return 'Yes! Rifad builds interactive Three.js 3D architectural web explorers — like Downtown Food Park for 3N LAB.DESIGN (floor cutaways, walk mode, day/night & synced pitch deck) and KHOOB Container Cafe 3D (photoreal Blender 5 Cycles Day/Night lightmaps, Open Roof cutaway, 360° Walk & live 5-palette finish switcher at khoob-cafe.pages.dev).'
   }
   if (asks('skill', 'stack', 'tech', 'language')) {
     return 'Web: React, Next.js, TypeScript, Node.js, Cloudflare Workers & Shopify. 3D: Three.js & Blender 5 Cycles. Video & AI: Google Flow (Veo), Remotion, FFmpeg, color grading and -14 LUFS mastering.'

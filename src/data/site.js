@@ -27,8 +27,8 @@ export const profile = {
 
 export const waLink = (text) => `${profile.whatsapp}?text=${encodeURIComponent(text)}`
 
-const noPhone = ['cdc-attendance', 'my-ecommerce', 'rain-forest', 'khoob-cafe-3d', 'nre-ai-film', 'wintouch-ai-ad', 'kizhur-school-ai-film']
-const ASSET_VER = 'v=1.6'
+const noPhone = ['cdc-attendance', 'my-ecommerce', 'rain-forest', 'nre-ai-film', 'wintouch-ai-ad', 'kizhur-school-ai-film']
+const ASSET_VER = 'v=1.7'
 const img = (n) => ({
   src: `/work/${n}-1600.webp?${ASSET_VER}`,
   small: `/work/${n}-800.webp?${ASSET_VER}`,
@@ -567,6 +567,24 @@ export const projects = [
     ...img('my-ecommerce'),
   },
   {
+    slug: 'khoob-cafe-3d',
+    name: 'KHOOB Container Cafe 3D',
+    kind: 'Interactive photoreal 3D cafe tour · Kerala',
+    category: '3d',
+    ctaLabel: 'Open 3D explorer',
+    pitch: 'Photoreal Three.js & Blender 5 Cycles interactive 3D cafe tour with baked Day/Night lighting, full interior kitchen, Open Roof cutaway, 360° walk mode and live 5-palette switcher.',
+    caseStudy: {
+      title: 'Photoreal Tier B interactive 3D container cafe tour',
+      context: 'Founders of KHOOB container cafe wanted a realistic, mobile-first interactive 3D website showing their Matte Black + Brass exterior canopy, interior espresso & kitchen workflow and outdoor seating patio before fabrication.',
+      approach: 'I modeled the entire cafe and Kerala site parametrically in Blender 5 with 11 Poly Haven PBR textures, merged 1,331 meshes down to 63 mobile-friendly draw calls, baked 7 Day + 7 Night Cycles OptiX RGBM lightmap atlases, compressed with gltf-transform meshopt and shipped a live Three.js web explorer with Open Roof cutaway, 360° Walk mode and 5 live colour palettes.',
+    },
+    stack: ['Three.js', 'Blender 5', 'Cycles Lightmaps', 'WebGL', 'Cloudflare Pages'],
+    points: ['Dual Day & Night baked Cycles OptiX RGBM lightmap cross-fade', 'Detailed espresso bar, POS, hot kitchen & festoon-lit outdoor patio', 'Open Roof cutaway, 360° Walk Mode & live 5-palette finish switcher', 'Mobile-first 3D app dock optimized with gltf-transform meshopt'],
+    url: 'https://khoob-cafe.pages.dev/',
+    tint: '#e6e9ec',
+    ...img('khoob-cafe-3d'),
+  },
+  {
     slug: 'ajark-cafe-3d',
     name: 'Cafe 3D Concept Explorer',
     kind: 'Interactive 3D interior demo · 3N LAB.DESIGN',
@@ -583,24 +601,6 @@ export const projects = [
     url: 'https://sufail-demo.pages.dev/',
     tint: '#f0ece4',
     ...img('ajark-cafe-3d'),
-  },
-  {
-    slug: 'khoob-cafe-3d',
-    name: 'KHOOB Container Cafe 3D',
-    kind: 'Blender Cycles 3D visualization · Kerala',
-    category: '3d',
-    urlLabel: 'Blender 5.2 Cycles GPU · 10 Palettes',
-    pitch: 'Parametric Blender 5.2 Cycles architectural exterior visualization for a 5×3×3 m container cafe in Kerala, with day/night renders and 10 premium colourways.',
-    caseStudy: {
-      title: 'Parametric Blender 3D exterior & palette study',
-      context: 'Founders of KHOOB container cafe needed realistic exterior views on their roadside plinth before fabrication—and wanted to compare paint and brass finishes quickly.',
-      approach: 'I wrote a parametric Blender Python (bpy) build script so box size, canopy overhang, wood-slat soffit, downlights, staff door and 10 matte architectural palettes regenerate and render on Cycles OptiX GPU in seconds.',
-    },
-    stack: ['Blender 5', 'Cycles GPU', 'Python (bpy)', 'Architectural Viz'],
-    points: ['Parametric bpy script for instant dimension & layout revisions', 'Corrugated canopy fascia, wood-slat soffit & night downlights', 'Day, night, side, back and aerial camera renders', '10 premium colour palette comparisons for client sign-off'],
-    url: null,
-    tint: '#e6e9ec',
-    ...img('khoob-cafe-3d'),
   },
   {
     slug: 'wintouch-ai-ad',

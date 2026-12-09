@@ -181,10 +181,37 @@
 }
 
 .wfeat-shot {
+  position: relative;
   width: 100%;
   aspect-ratio: 16 / 10;
   overflow: hidden;
   background: var(--surface);
+}
+
+.wfeat-play-pill {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: rgb(12 21 18 / 0.82);
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.16), 0 8px 20px -8px rgb(0 0 0 / 0.55);
+}
+
+.wfeat-play-pill svg {
+  width: 13px;
+  height: 13px;
+  fill: currentColor;
 }
 
 .wfeat-shot img {
@@ -534,9 +561,35 @@
 }
 
 .wcard-img-wrap {
+  position: relative;
   aspect-ratio: 16 / 10;
   overflow: hidden;
   background: var(--surface);
+}
+
+.wcard-badge {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 26px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: rgb(12 21 18 / 0.8);
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 600;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.14);
+}
+
+.wcard-badge svg {
+  width: 11px;
+  height: 11px;
+  fill: currentColor;
 }
 
 .wcard-img-wrap img {

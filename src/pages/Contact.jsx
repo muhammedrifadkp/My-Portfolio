@@ -6,7 +6,8 @@ import Faq from '../sections/Faq'
 import { profile, waLink } from '../data/site'
 import './Contact.css'
 
-const empty = { name: '', reach: '', message: '' }
+const topics = ['Website', 'Web app / Store', '3D Tour / Render', 'AI Ad Film', 'Video / Reels']
+const empty = { name: '', reach: '', topic: 'Website', message: '' }
 
 export default function Contact() {
   const [form, setForm] = useState(empty)
@@ -19,7 +20,7 @@ export default function Contact() {
 
   /* warn before leaving with an unsent message */
   useEffect(() => {
-    const dirty = Object.values(form).some((v) => v.trim())
+    const dirty = [form.name, form.reach, form.message].some((v) => v.trim())
     if (!dirty) return
     const warn = (e) => { e.preventDefault(); e.returnValue = '' }
     window.addEventListener('beforeunload', warn)
@@ -33,26 +34,26 @@ export default function Contact() {
   }
 
   const validate = () => {
-    const v = { name: form.name.trim(), reach: form.reach.trim(), message: form.message.trim() }
+    const v = { name: form.name.trim(), reach: form.reach.trim(), topic: form.topic, message: form.message.trim() }
     const e = {}
     if (!v.name) e.name = 'Add your name so I know who’s writing.'
     if (!v.reach) e.reach = 'Add an email or a phone number so I can reply.'
     else if (!/@/.test(v.reach) && v.reach.replace(/\D/g, '').length < 7) e.reach = 'That doesn’t look like an email or a phone number.'
-    if (v.message.length < 10) e.message = 'Tell me a little more: what should the site do?'
+    if (v.message.length < 10) e.message = 'Tell me a little more about what you want to create.'
     setErrors(e)
     const first = Object.keys(e)[0]
     if (first) refs[first].current?.focus()
     return first ? null : v
   }
 
-  const body = (v) => `Hi Rifad,\n\n${v.message}\n\nName: ${v.name}\nReach me at: ${v.reach}`
+  const body = (v) => `Hi Rifad,\n\nProject type: ${v.topic}\n${v.message}\n\nName: ${v.name}\nReach me at: ${v.reach}`
 
   const submit = (via) => (ev) => {
     if (ev) ev.preventDefault()
     const v = validate()
     if (!v) return
     if (via === 'wa') window.open(waLink(body(v)), '_blank', 'noopener')
-    else window.location.href = `mailto:${profile.email}?subject=${encodeURIComponent(`Website enquiry from ${v.name}`)}&body=${encodeURIComponent(body(v))}`
+    else window.location.href = `mailto:${profile.email}?subject=${encodeURIComponent(`${v.topic} enquiry from ${v.name}`)}&body=${encodeURIComponent(body(v))}`
     setSent(via)
     setForm(empty)
   }
@@ -67,10 +68,10 @@ export default function Contact() {
         <div className="contact-copy" data-stagger="90">
           <h1 id="contact-title" className="t-display" data-reveal>Let’s talk.</h1>
           <p className="t-statement" data-reveal>
-            Tell me about the business and what the website should do. I’ll come back with a plan and a price.
+            Tell me about your business — website, web app, interactive 3D tour, AI ad film or video reels. I’ll come back with a plan and a price.
           </p>
           <div className="contact-ways" data-reveal>
-            <a className="btn btn-primary" href={waLink('Hi Rifad, I would like to talk about a website.')} target="_blank" rel="noreferrer">
+            <a className="btn btn-primary" href={waLink('Hi Rifad, I would like to talk about a project (website / 3D / video).')} target="_blank" rel="noreferrer">
               <WhatsAppIcon /> WhatsApp {profile.phone}
             </a>
             <a className="btn contact-mail" href={`mailto:${profile.email}`}><Mail aria-hidden="true" /> {profile.email}</a>
@@ -113,11 +114,27 @@ export default function Contact() {
             {errors.reach && <p id="e-reach" className="field-error">{errors.reach}</p>}
           </div>
           <div className="field">
+            <span className="field-label">What are we making?</span>
+            <div className="contact-topics" role="group" aria-label="Project type">
+              {topics.map((t) => (
+                <button
+                  key={t}
+                  type="button"
+                  className="btn btn-small"
+                  aria-pressed={form.topic === t}
+                  onClick={() => setForm((f) => ({ ...f, topic: t }))}
+                >
+                  {t}
+                </button>
+              ))}
+            </div>
+          </div>
+          <div className="field">
             <label htmlFor="f-msg">What do you need?</label>
             <textarea
               id="f-msg" ref={msgRef} name="message" rows="6"
               value={form.message} onChange={set('message')} onKeyDown={onKey}
-              placeholder="A site for my clinic with online booking…"
+              placeholder="A website for my clinic, an interactive 3D tour, a Malayalam AI ad film, or promo reels…"
               aria-invalid={!!errors.message} aria-describedby={errors.message ? 'e-msg' : undefined}
             />
             {errors.message && <p id="e-msg" className="field-error">{errors.message}</p>}

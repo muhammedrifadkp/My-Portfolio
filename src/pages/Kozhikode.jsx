@@ -7,7 +7,7 @@ import Faq from '../sections/Faq'
 import ContactBand from '../sections/ContactBand'
 import './Kozhikode.css'
 
-const localProof = ['live-mobile', 'rasdent', 'future-flow', 'pontis-shop', 'zhm-real-estate', 'pixel-conversions'].map((s) => bySlug[s])
+const localProof = ['downtown-3d', 'live-mobile', 'nre-ai-film', 'future-flow', 'rasdent', 'pontis-shop'].map((s) => bySlug[s])
 
 const serviceAreas = [
   'Mavoor Road & RP Mall',
@@ -46,6 +46,20 @@ const offerings = [
   },
   {
     num: '04',
+    title: 'Interactive 3D explorers & Blender visuals',
+    when: '1 – 2 weeks',
+    text: 'Shareable Three.js 3D architectural tours with floor cutaways, walk mode and day/night lighting, plus parametric Blender Cycles renders for architects, cafes and venues.',
+    tags: ['Three.js WebGL', 'Blender 5 Cycles', 'Walk mode & Day/Night'],
+  },
+  {
+    num: '05',
+    title: 'AI ad films & video editing (Reels / Shorts)',
+    when: '3 – 7 days',
+    text: '16:9 Malayalam and English AI brand commercials (Google Flow / Veo), color-graded client reels, Remotion motion-graphics explainers and high-retention short-form edits.',
+    tags: ['AI Ad Films', 'Remotion & Reels', 'Malayalam Captions'],
+  },
+  {
+    num: '06',
     title: 'Redesigns, speed & SEO upgrades',
     when: '1 – 2 weeks',
     text: 'Replace slow WordPress or template sites with lightweight, prerendered pages engineered for Core Web Vitals, clean URLs and rich Google structured data.',
@@ -84,7 +98,7 @@ export default function Kozhikode() {
             Freelance web developer in Kozhikode.
           </h1>
           <p className="t-statement kzk-lede" data-reveal>
-            I’m Muhammed Rifad KP, a freelance full-stack web developer and web designer in Calicut building fast business websites, online stores and custom web apps for clients in Kozhikode, Kerala and the UAE.
+            I’m Muhammed Rifad KP, a freelance web developer, 3D creator and AI video producer in Calicut building fast business websites, custom apps, interactive 3D tours, AI ad films and reels for clients across Kozhikode, Kerala and the UAE.
           </p>
           <div className="kzk-actions" data-reveal>
             <a
@@ -114,7 +128,7 @@ export default function Kozhikode() {
             </div>
             <div>
               <dt className="muted t-small">Core stack</dt>
-              <dd>Next.js, React, Astro, Cloudflare Workers, Node.js, Shopify</dd>
+              <dd>Next.js, React, Three.js, Blender 5, Google Flow (Veo), Remotion</dd>
             </div>
             <div>
               <dt className="muted t-small">Typical launch</dt>

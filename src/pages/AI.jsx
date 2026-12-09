@@ -8,15 +8,15 @@ const Saucer = lazy(() => import('../three/Saucer'))
 
 const suggestions = [
   'What has Rifad built?',
-  'Can he build an online store?',
+  'Can he make AI ad films or reels?',
+  'Does he build 3D architectural tours?',
   'How do I contact him?',
-  'Explain React hooks simply',
 ]
 
 const hello = {
   id: 0,
   from: 'bot',
-  text: "Hi, I'm Rifad's assistant. Ask me about his work, what he can build for you, or any web development question.",
+  text: "Hi, I'm Rifad's assistant. Ask me about his websites, interactive 3D explorers, AI ad films, video editing, or any web development question.",
 }
 
 /* Short answers from the site's own data: used when the AI service cannot be reached. */
@@ -29,8 +29,14 @@ function offline(q) {
   if (asks('store', 'shop', 'e-commerce', 'ecommerce')) {
     return 'Yes. He has built several stores: AG Star Automobiles (with a Bike Finder that shows only parts that fit your motorcycle), Ztoiq, One Pack Online and FreshMarket, which sends orders straight to WhatsApp.'
   }
+  if (asks('video', 'reel', 'reels', 'short', 'shorts', 'film', 'ai video', 'commercial', 'ad', 'edit', 'remotion')) {
+    return 'Yes! Rifad produces 16:9 Malayalam & English AI ad films (like National Radio Electronics "58 Years of Trust" and Wintouch Hospital "Sheru Bhai"), color-graded 9:16 client reels (Rasdent Dental Clinic), Remotion motion-graphics explainers (Zairo Solar), and 90+ vertical Shorts & Reels with Malayalam captions.'
+  }
+  if (asks('3d', 'three', 'blender', 'tour', 'architect', 'render', 'downtown', 'khoob')) {
+    return 'Yes! Rifad builds interactive Three.js 3D architectural web explorers (like Downtown Food Park for 3N LAB.DESIGN with floor cutaways, walk mode, day/night & synced pitch deck) as well as parametric Blender 5 Cycles exterior renders like KHOOB Container Cafe.'
+  }
   if (asks('skill', 'stack', 'tech', 'language')) {
-    return 'He works in React, Next.js, JavaScript and TypeScript on the front end, Node.js, Express and MongoDB on the back end, Three.js for 3D, and ships on Vercel.'
+    return 'Web: React, Next.js, TypeScript, Node.js, Cloudflare Workers & Shopify. 3D: Three.js & Blender 5 Cycles. Video & AI: Google Flow (Veo), Remotion, FFmpeg, color grading and -14 LUFS mastering.'
   }
   if (asks('built', 'project', 'work', 'portfolio', 'client')) {
     const list = projects.slice(0, 6).map((p) => `**${p.name}**: ${p.kind.toLowerCase()}`).join('\n')
@@ -124,7 +130,7 @@ export default function AI() {
           </div>
           <h1 id="ai-title" className="t-h2">Ask about Rifad.</h1>
           <p className="ai-lede">
-            An AI assistant that knows this site: the projects, the services and how to start. It also answers general questions about building for the web.
+            An AI assistant that knows this site: Rifad’s web builds, interactive 3D tours, AI ad films, video reels and how to start a project.
           </p>
           <div className="ai-suggest" role="group" aria-label="Suggested questions">
             {suggestions.map((s) => (

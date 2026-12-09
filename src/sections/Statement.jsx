@@ -2,7 +2,7 @@ import { useCallback, useRef } from 'react'
 import useScrollProgress from '../hooks/useScrollProgress'
 import './Statement.css'
 
-const text = 'I build the whole thing: the page your customers see, the server behind it, and the search listing that brings them in. One developer, start to finish.'
+const text = 'Not just websites. I build fast web apps, interactive 3D architectural tours, AI ad films and high-retention reels — one creator, start to finish.'
 const words = text.split(' ')
 
 /* The words fill with ink as the paragraph crosses the screen. */

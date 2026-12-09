@@ -3,7 +3,7 @@
  * data for every route. The prerender script writes them into each page's static
  * HTML; the client keeps <head> synchronized on client-side navigation.
  */
-import { bySlug, clientLogos, education, faqs, profile, projects, services, site } from './data/site'
+import { bySlug, education, faqs, profile, projects, services, site } from './data/site'
 
 const abs = (path) => site.url + (path === '/' ? '/' : path)
 const cleanAsset = (p) => String(p).split('?')[0]
@@ -34,8 +34,8 @@ const person = () => ({
   alternateName: ['Rifad', 'Muhammed Rifad', 'Rifad KP', 'muhammedrifadkp'],
   url: abs('/'),
   image: imageObj(`${site.url}/portrait.webp`, 630, 787, 'Muhammed Rifad KP, freelance full-stack web developer in Kozhikode, Kerala'),
-  jobTitle: 'Freelance Full-Stack Web Developer & Web Designer',
-  description: 'Freelance full-stack web developer in Kozhikode (Calicut), Kerala, building fast websites, online stores and custom web apps for businesses in Kerala, India and the UAE with Next.js, React, Node.js, and Three.js.',
+  jobTitle: 'Freelance Web Developer, 3D Creator & AI Video Producer',
+  description: 'Freelance web developer, 3D creator and AI video producer in Kozhikode (Calicut), Kerala building fast websites, web apps, interactive Three.js 3D tours, Blender visuals, Malayalam AI ad films and reels for Kerala, India, UAE and Qatar clients.',
   email: `mailto:${profile.email}`,
   telephone: '+917356852496',
   worksFor: { '@id': SERVICE },
@@ -50,8 +50,8 @@ const person = () => ({
   alumniOf: { '@type': 'CollegeOrUniversity', name: 'Yenepoya University' },
   hasOccupation: {
     '@type': 'Occupation',
-    name: 'Full-Stack Web Developer',
-    skills: 'Next.js, React, TypeScript, Node.js, Express, MongoDB, Astro, Three.js, Shopify, Supabase, Cloudflare Workers, Tailwind CSS, Technical SEO, Local SEO, Web Performance',
+    name: 'Full-Stack Web Developer, 3D & Video Creator',
+    skills: 'Next.js, React, TypeScript, Node.js, Three.js, Blender 5, Cycles GPU, Google Flow (Veo), AI Ad Films, Remotion, FFmpeg, Video Editing, Shopify, Cloudflare Workers, Technical SEO',
     occupationLocation: [
       { '@type': 'City', name: 'Kozhikode' },
       { '@type': 'AdministrativeArea', name: 'Kerala' },
@@ -62,6 +62,8 @@ const person = () => ({
   knowsAbout: [
     'Full-Stack Web Development', 'Next.js', 'React', 'TypeScript', 'Node.js', 'Express',
     'MongoDB', 'Astro', 'Supabase', 'Cloudflare Workers', 'Tailwind CSS', 'Three.js',
+    'Interactive 3D Architectural Tours', 'Blender 3D Visualization', 'AI Ad Films',
+    'Video Editing & Reels Production', 'Remotion Motion Graphics',
     'E-commerce Website Development', 'Shopify Development', 'Technical SEO', 'Local SEO',
     'Generative Engine Optimization (GEO)', 'Core Web Vitals Optimization',
   ],
@@ -87,12 +89,15 @@ const service = () => ({
   '@id': SERVICE,
   name: `${profile.name} — Freelance Web Development`,
   alternateName: [profile.name, 'Rifad Web Development Kozhikode'],
-  description: 'Freelance web developer and web designer in Kozhikode (Calicut), Kerala building fast business websites, Shopify and Next.js online stores, and full-stack web applications for Kerala, India and UAE clients.',
+  description: 'Freelance web developer, 3D creator and AI video producer in Kozhikode (Calicut), Kerala building fast websites, online stores, web apps, interactive 3D tours, AI ad films and reels for Kerala, India, UAE and Qatar clients.',
   serviceType: [
     'Freelance Web Development',
     'Web Design',
     'E-commerce Website Development',
     'Full-Stack Web Applications',
+    'Interactive 3D Architectural Tours & Blender Visualization',
+    'AI Ad Films & Commercial Video Production',
+    'Video Editing, Motion Graphics & Reels',
     'Local SEO & Performance Optimization',
   ],
   url: abs('/'),
@@ -140,7 +145,7 @@ const service = () => ({
   knowsLanguage: ['en', 'ml'],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
-    name: 'Web development services',
+    name: 'Web, 3D & video production services',
     itemListElement: services.map((s) => ({
       '@type': 'Offer',
       itemOffered: { '@type': 'Service', name: s.name, description: s.text },
@@ -218,8 +223,8 @@ export function metaFor(pathname) {
   }
 
   if (path === '/') {
-    const title = 'Muhammed Rifad KP — Freelance Web Developer in Kozhikode'
-    const description = 'Freelance full-stack web developer in Kozhikode (Calicut), Kerala. Fast Next.js websites, online stores and web apps for clients in Kerala and the UAE.'
+    const title = 'Muhammed Rifad KP — Web, 3D & AI Video Creator in Kozhikode'
+    const description = 'Freelance web developer, 3D creator & AI video producer in Kozhikode (Calicut), Kerala. Websites, web apps, 3D tours, AI ad films & reels for India & UAE.'
     const featuredList = {
       '@type': 'ItemList',
       '@id': `${abs('/')}#selected-work`,
@@ -251,8 +256,8 @@ export function metaFor(pathname) {
     }
   }
   if (path === '/freelance-web-developer-kozhikode') {
-    const title = 'Freelance Web Developer in Kozhikode (Calicut) | Rifad KP'
-    const description = 'Hire a freelance web developer in Kozhikode (Calicut) for a business website, clinic site, online store or web app. Local SEO & WhatsApp enquiries.'
+    const title = 'Freelance Web, 3D & Video Creator in Kozhikode | Rifad KP'
+    const description = 'Hire Muhammed Rifad KP in Kozhikode (Calicut) for fast websites, online stores, web apps, interactive 3D architectural tours, AI ad films and video reels.'
     return {
       ...base,
       title,
@@ -273,8 +278,8 @@ export function metaFor(pathname) {
     }
   }
   if (path === '/projects') {
-    const title = `Work: ${projects.length} Live Websites & Web Apps | Muhammed Rifad KP`
-    const description = `Explore ${projects.length} live websites, online stores and custom web apps built by Muhammed Rifad KP for ${clientLogos.length}+ brands across Kerala, India and the UAE.`
+    const title = `Work: ${projects.length} Web, 3D & Video Projects | Muhammed Rifad KP`
+    const description = `Explore ${projects.length} live websites, web apps, interactive 3D tours, AI ad films and reels built by Muhammed Rifad KP for brands in Kerala, India and UAE.`
     return {
       ...base,
       title,
@@ -318,7 +323,9 @@ export function metaFor(pathname) {
             : `${p.pitch.slice(0, 155).replace(/\s+\S*$/, '')}…`
 
       const projImg = absAsset(p.src)
-      const projAlt = `${p.name} — ${p.kind} website built by Muhammed Rifad KP`
+      const projAlt = p.category === '3d' || p.category === 'video'
+        ? `${p.name} — ${p.kind} created by Muhammed Rifad KP`
+        : `${p.name} — ${p.kind} website built by Muhammed Rifad KP`
       return {
         ...base,
         title,
@@ -344,8 +351,8 @@ export function metaFor(pathname) {
     }
   }
   if (path === '/about') {
-    const title = 'About Muhammed Rifad KP | Full-Stack Developer in Kozhikode'
-    const description = 'Muhammed Rifad KP is a full-stack web developer from Kozhikode (Calicut), Kerala with a BCA from Yenepoya University, building for UAE and India clients.'
+    const title = 'About Muhammed Rifad KP | Web, 3D & AI Video Creator'
+    const description = 'Muhammed Rifad KP is a full-stack web developer, 3D creator and AI video producer from Kozhikode (Calicut), Kerala serving brands in India, UAE and Qatar.'
     const portraitAlt = 'Portrait of Muhammed Rifad KP, freelance full-stack web developer in Kozhikode'
     return {
       ...base,
@@ -377,8 +384,8 @@ export function metaFor(pathname) {
     }
   }
   if (path === '/contact') {
-    const title = 'Contact Muhammed Rifad KP | Start a Website Project'
-    const description = `Message Muhammed Rifad KP on WhatsApp at ${profile.phone} or email ${profile.email} to plan a business website, online store or custom web app.`
+    const title = 'Contact Muhammed Rifad KP | Start a Web, 3D or Video Project'
+    const description = `Message Muhammed Rifad KP on WhatsApp (${profile.phone}) or email ${profile.email} to plan a website, web app, interactive 3D tour, AI ad film or reel.`
     return {
       ...base,
       title,

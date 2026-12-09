@@ -135,13 +135,13 @@ export default function WorkStage() {
           </h1>
           <div className="hero-foot">
             <p className="hero-lede">
-              Freelance full-stack web developer in {profile.city}. Fast websites, online stores and web apps for businesses in Kerala and the UAE.
+              Freelance web developer, 3D creator &amp; AI video producer in {profile.city}. Fast websites, interactive 3D tours, AI ad films and reels for brands in Kerala and the UAE.
             </p>
             <div className="hero-actions">
               <a href="#work" className="btn btn-primary" tabIndex={heroTab} onClick={() => triggerHaptic('light')}>
                 See the work <ArrowRight aria-hidden="true" />
               </a>
-              <a href={waLink('Hi Rifad, I saw your portfolio and would like to talk about a website.')} className="btn" target="_blank" rel="noreferrer" tabIndex={heroTab}>
+              <a href={waLink('Hi Rifad, I saw your portfolio and would like to talk about a project.')} className="btn" target="_blank" rel="noreferrer" tabIndex={heroTab}>
                 <WhatsAppIcon /> WhatsApp
               </a>
             </div>

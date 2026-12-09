@@ -1,13 +1,13 @@
 import { useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
-import { ArrowRight, ArrowUpRight, LayoutGrid, List, Lock, Search, X } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, Film, LayoutGrid, List, Lock, Play, Search, X } from 'lucide-react'
 import TLink from '../components/TLink'
 import { bySlug, categories, hostOf, projects } from '../data/site'
 import ContactBand from '../sections/ContactBand'
 import { triggerHaptic } from '../utils/haptics'
 import './Projects.css'
 
-const featuredSlugs = ['live-mobile', 'future-flow', 'pontis-shop', 'pixel-conversions', 'zhm-real-estate', 'ag-star']
+const featuredSlugs = ['downtown-3d', 'live-mobile', 'nre-ai-film', 'future-flow', 'pontis-shop', 'wintouch-ai-ad']
 const featured = featuredSlugs.map((s) => bySlug[s]).filter(Boolean)
 
 function FeaturedCard({ p, index, wide = false }) {
@@ -24,7 +24,7 @@ function FeaturedCard({ p, index, wide = false }) {
           <div className="wfeat-bar" aria-hidden="true">
             <span className="wfeat-dots"><i /><i /><i /></span>
             <span className="wfeat-url">
-              <Lock aria-hidden="true" />
+              {p.video ? <Film aria-hidden="true" /> : <Lock aria-hidden="true" />}
               <span>{host}</span>
             </span>
           </div>
@@ -33,12 +33,17 @@ function FeaturedCard({ p, index, wide = false }) {
               src={wide ? p.src : p.small}
               srcSet={`${p.small} 800w, ${p.src} 1600w`}
               sizes={wide ? '(max-width: 900px) 92vw, 680px' : '(max-width: 900px) 92vw, 540px'}
-              alt={`${p.name} desktop interface`}
+              alt={`${p.name} ${p.video ? 'video frame' : p.category === '3d' ? '3D scene' : 'desktop interface'}`}
               width="1600"
               height="1000"
               loading={index === 0 ? 'eager' : 'lazy'}
               decoding="async"
             />
+            {p.video && (
+              <span className="wfeat-play-pill" aria-hidden="true">
+                <Play aria-hidden="true" /> Play preview
+              </span>
+            )}
           </div>
         </TLink>
 
@@ -91,7 +96,7 @@ function FeaturedCard({ p, index, wide = false }) {
               rel="noreferrer"
               onClick={() => triggerHaptic('light')}
             >
-              Visit site <ArrowUpRight aria-hidden="true" />
+              {p.ctaLabel || 'Visit site'} <ArrowUpRight aria-hidden="true" />
             </a>
           )}
           <TLink
@@ -99,7 +104,11 @@ function FeaturedCard({ p, index, wide = false }) {
             to={`/projects/${p.slug}`}
             onClick={() => triggerHaptic('light')}
           >
-            Case study <ArrowRight aria-hidden="true" />
+            {p.video && !p.url ? (
+              <><Play aria-hidden="true" /> Watch preview</>
+            ) : (
+              <>Case study <ArrowRight aria-hidden="true" /></>
+            )}
           </TLink>
         </div>
       </div>
@@ -140,7 +149,7 @@ export default function Projects() {
           <div className="work-hero-title" data-stagger="70">
             <h1 className="t-display" data-reveal>Work.</h1>
             <p className="t-statement work-intro" data-reveal>
-              {projects.length} websites, online stores and custom web apps shipped across Kozhikode, Kerala, India, the UAE and Qatar.
+              {projects.length} websites, web apps, interactive 3D explorers, AI ad films and video edits shipped across Kozhikode, Kerala, India, the UAE and Qatar.
             </p>
           </div>
 
@@ -150,8 +159,8 @@ export default function Projects() {
               <dd className="tabular">{projects.length} builds</dd>
             </div>
             <div>
-              <dt className="t-small muted">Featured</dt>
-              <dd className="tabular">06 case studies</dd>
+              <dt className="t-small muted">Disciplines</dt>
+              <dd>Web · 3D · Video</dd>
             </div>
             <div>
               <dt className="t-small muted">Markets</dt>
@@ -164,7 +173,7 @@ export default function Projects() {
       <section className="wfeat wrap" aria-labelledby="featured-heading">
         <div className="wsec-head" data-reveal>
           <h2 id="featured-heading" className="t-h2">Selected highlights.</h2>
-          <p className="muted">Desktop and mobile builds up close — click any screen or card for the full breakdown.</p>
+          <p className="muted">Web builds, interactive 3D worlds and AI ad films up close — click any card for the full breakdown or live preview.</p>
         </div>
 
         <div className="wfeat-grid">
@@ -181,7 +190,7 @@ export default function Projects() {
             <p className="muted" aria-live="polite">
               {type !== 'all' || query.trim()
                 ? `Showing ${filtered.length} of ${archivePool.length} archive builds.`
-                : `Every other client website, web application and experiment (${archivePool.length} more builds).`}
+                : `Every other website, web app, 3D explorer, AI film and video reel (${archivePool.length} more builds).`}
             </p>
           </div>
 
@@ -194,7 +203,7 @@ export default function Projects() {
                 type="search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search name, city, Next.js…"
+                placeholder="Search name, 3D, AI video, Next.js…"
                 autoComplete="off"
                 spellCheck="false"
               />
@@ -277,12 +286,20 @@ export default function Projects() {
                   <div className="wcard-img-wrap">
                     <img
                       src={p.small}
-                      alt={`${p.name} website preview`}
+                      alt={`${p.name} ${p.video ? 'video preview' : p.category === '3d' ? '3D preview' : 'website preview'}`}
                       width="800"
                       height="500"
                       loading="lazy"
                       decoding="async"
                     />
+                    {p.video && (
+                      <span className="wcard-badge" aria-hidden="true">
+                        <Play aria-hidden="true" /> Preview
+                      </span>
+                    )}
+                    {p.category === '3d' && !p.video && (
+                      <span className="wcard-badge" aria-hidden="true">3D</span>
+                    )}
                   </div>
                 </TLink>
 
@@ -307,7 +324,7 @@ export default function Projects() {
                       className="link t-small"
                       onClick={() => triggerHaptic('light')}
                     >
-                      Details <ArrowRight aria-hidden="true" />
+                      {p.video ? 'Watch preview' : 'Details'} <ArrowRight aria-hidden="true" />
                     </TLink>
                     {p.url && (
                       <a

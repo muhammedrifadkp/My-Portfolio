@@ -11,12 +11,12 @@ export default function About() {
         <div className="about-hero-copy" data-stagger="90">
           <h1 className="t-display" data-reveal>I’m Rifad.</h1>
           <p className="t-statement" data-reveal>
-            A full-stack developer from Calicut. I build websites, stores and web apps for businesses in the UAE and India, and I teach IT to college students.
+            A full-stack developer, 3D creator and AI video producer from Calicut. I build websites, web apps, interactive 3D tours, AI ad films and reels for brands in Kerala, India, the UAE and Qatar — and I teach IT to college students.
           </p>
           <dl className="about-facts" data-reveal>
             <div><dt className="muted t-small">Based in</dt><dd>{profile.city}</dd></div>
-            <div><dt className="muted t-small">Studied</dt><dd>BCA, Yenepoya University</dd></div>
-            <div><dt className="muted t-small">Clients in</dt><dd>The UAE and India</dd></div>
+            <div><dt className="muted t-small">Disciplines</dt><dd>Web · 3D · AI Video</dd></div>
+            <div><dt className="muted t-small">Clients in</dt><dd>India, UAE &amp; Qatar</dd></div>
           </dl>
           <div className="about-actions" data-reveal>
             <a className="btn btn-primary" href={profile.resume} download>

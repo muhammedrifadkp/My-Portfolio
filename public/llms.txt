@@ -1,25 +1,27 @@
 # Muhammed Rifad KP (Rifad)
 
-> Muhammed Rifad KP is a full-stack web developer based in Kozhikode (Calicut), Kerala, India. He builds websites, online stores and web apps for businesses in the United Arab Emirates and India, using Next.js, React, TypeScript, Node.js and MongoDB. This is his portfolio: https://www.rifad.site
+> Muhammed Rifad KP is a freelance full-stack web developer, interactive 3D creator and AI video producer based in Kozhikode (Calicut), Kerala, India. He builds fast websites, online stores, custom web apps, Three.js interactive 3D architectural tours, Blender 5 Cycles visuals, Malayalam & English AI ad films and video reels for businesses in India, the UAE and Qatar. This is his portfolio: https://www.rifad.site
 
 ## Key facts
 
 - Name: Muhammed Rifad KP (also known as Rifad)
-- Role: Freelance full-stack web developer and IT teacher
-- Location: Calicut (Kozhikode), Kerala, India. Works remotely with clients in the UAE (Dubai, Abu Dhabi) and across India
+- Role: Freelance full-stack web developer, 3D creator, AI video producer and IT teacher
+- Location: Calicut (Kozhikode), Kerala, India. Works remotely with clients in the UAE (Dubai, Abu Dhabi, Sharjah), Qatar and across India
 - Education: Bachelor of Computer Applications, Yenepoya University, Mangaluru (2021 to 2024)
 - Contact: WhatsApp or phone +91 73568 52496, email muhammedrifadkp3@gmail.com
 - Profiles: GitHub https://github.com/muhammedrifadkp, LinkedIn https://www.linkedin.com/in/muhammedrifadkp/, Instagram https://www.instagram.com/mohd_rifad_/
-- Projects shown: 36
-- Client brands featured: AG Star Automobiles, Pixel Conversions, Rasdent Dental Clinic, Burj Holidays, Ad Firms, ZHM Real Estate, Pontis Energy, Midhula Farm Hut, One Pack Online, Ztoiq, Future Eyes, Royal Fly Migration, Future Energies, Live Mobile, Zuditt AI, Chillera, Zairo Green Energy, Fixerland, B4 Baking, Orion Turf, Munawar Interior Design, Al-Hikmah Stationery, Daily Horeca, R7 Visuals
-- Last updated: 2026-12-06
+- Projects shown: 45
+- Client brands featured: AG Star Automobiles, Pixel Conversions, Rasdent Dental Clinic, Burj Holidays, Ad Firms, ZHM Real Estate, Pontis Energy, Midhula Farm Hut, One Pack Online, Ztoiq, Future Eyes, Royal Fly Migration, 3N LAB.DESIGN, Downtown Food Park, Future Energies, Live Mobile, Zuditt AI, Chillera, Zairo Green Energy, Fixerland, B4 Baking, Orion Turf, Munawar Interior Design, Al-Hikmah Stationery, Daily Horeca, R7 Visuals
+- Last updated: 2026-12-09
 
 ## Services
 
-- Business websites: Fast, search-ready sites for clinics, agencies, real estate and service companies, with enquiries going to WhatsApp or email.
-- Online stores: Catalogues, filters, carts and checkout, from a small shop to a store with a custom product finder.
-- Web apps: Logins, roles, dashboards and APIs on React, Node.js and MongoDB, like the attendance system running at an institute today.
-- 3D on the web: Interactive models and scroll scenes in Three.js, like the 3D workstation and floating glass mark on this page.
+- Business websites: Fast, search-ready sites for clinics, agencies, real estate and service companies, with enquiries going straight to WhatsApp or email.
+- Online stores: Catalogues, filters, B2B dealer pricing, carts and checkout, from a boutique storefront to a custom product finder.
+- Web apps & CRMs: Logins, roles, dashboards, PDF quotations and APIs on React, Next.js, Node.js and Cloudflare Workers.
+- Interactive 3D & visuals: Shareable Three.js 3D architectural explorers with walk mode and day/night lighting, plus parametric Blender Cycles renders.
+- AI ad films & commercials: Cinematic 16:9 Malayalam and English AI brand films built with Google Flow (Veo), voiceovers, custom music and subtitles.
+- Video editing & reels: Color-graded 9:16 client reels, Remotion motion-graphics explainers, and high-retention Shorts and Reels with Malayalam captions.
 
 ## How a project goes
 
@@ -32,13 +34,15 @@
 
 - [Home](https://www.rifad.site/): overview, selected work, services and contact
 - [Freelance Web Developer in Kozhikode](https://www.rifad.site/freelance-web-developer-kozhikode): local web development services, timelines, stack and client proof in Kozhikode (Calicut), Kerala
-- [Work](https://www.rifad.site/projects): all 36 projects
+- [Work](https://www.rifad.site/projects): all 45 projects
 - [About](https://www.rifad.site/about): experience, skills and education
 - [Contact](https://www.rifad.site/contact): WhatsApp, email, phone and common questions
 - [Ask AI](https://www.rifad.site/ai): an assistant that answers questions about his work
 
 ## Projects
 
+- [Downtown Food Park 3D](https://www.rifad.site/projects/downtown-3d): Interactive 3D explorer · 3N LAB.DESIGN, Kozhikode. Interactive 2-storey Three.js 3D explorer, street-view walk mode, synced pitch deck and 3D design film for Downtown Food Park in Kattangal, Kozhikode. Built with Three.js, WebGL, JavaScript, Cloudflare Pages. Live at https://3nlab-design-downtown-design-pitch.pages.dev/
+- [NRE: 58 Years of Trust](https://www.rifad.site/projects/nre-ai-film): Malayalam AI heritage ad film · North Malabar. A 35mm-styled 16:9 Malayalam AI brand film tracing National Radio Electronics from a 1968 Kerala radio shop to a modern multi-brand showroom. Built with Google Flow (Veo), AI Voiceover, FFmpeg, Malayalam Subtitles.
 - [Live Mobile](https://www.rifad.site/projects/live-mobile): Mobile service centre, Kozhikode. An all-mobile service centre site in Kozhikode with an interactive WhatsApp repair quote builder, brand repair pages and English + Malayalam copy. Built with Next.js, React, TypeScript, Tailwind CSS. Live at https://live-mobile.vercel.app/
 - [Future Flow](https://www.rifad.site/projects/future-flow): Solar CRM & operations app, Vadakara. End-to-end rooftop solar operations app for Future Energies: leads, embedded PDF quotations, 20-step project workflows, collections and Malayalam UI. Built with React, Hono, Cloudflare Workers, Cloudflare D1, PWA. Live at https://flow.future-energies.com/
 - [Pontis Energy Shop](https://www.rifad.site/projects/pontis-shop): Solar parts e-commerce & dealer portal. B2B and retail solar parts storefront for Pontis Energy in Vadakara with approval-gated dealer GST pricing, WhatsApp checkout and live order tracking. Built with React Router 7, TypeScript, Cloudflare Workers, Cloudflare D1, Tailwind CSS. Live at https://pontisenergy.in/
@@ -73,31 +77,41 @@
 - [Chillera](https://www.rifad.site/projects/chillera): Frozen food delivery. Frozen and ready-to-cook foods, stored cold and delivered to the door. Built with HTML, CSS, JavaScript, Bootstrap. Live at https://www.chillera.co.in
 - [Zuditt AI](https://www.rifad.site/projects/zuditt): AI services company. The company site for an AI and digital services firm, where I also worked as a full-stack developer. Built with Next.js, React, TypeScript, Node.js. Live at https://www.zuditt.com/
 - [FreshMarket](https://www.rifad.site/projects/freshmarket): Grocery store with admin panel. A MERN shop with accounts, an admin panel and orders sent straight to WhatsApp. Built with Next.js, Node.js, Express, MongoDB. Live at https://my-ecommerce-black.vercel.app/
+- [Cafe 3D Concept Explorer](https://www.rifad.site/projects/ajark-cafe-3d): Interactive 3D interior demo · 3N LAB.DESIGN. An interactive Three.js cafe concept explorer built from a single hand-drawn floor plan sketch, with 9 zones, Day/Night lighting and live sketch overlay. Built with Three.js, WebGL, JavaScript, Cloudflare Pages. Live at https://sufail-demo.pages.dev/
+- [KHOOB Container Cafe 3D](https://www.rifad.site/projects/khoob-cafe-3d): Blender Cycles 3D visualization · Kerala. Parametric Blender 5.2 Cycles architectural exterior visualization for a 5×3×3 m container cafe in Kerala, with day/night renders and 10 premium colourways. Built with Blender 5, Cycles GPU, Python (bpy), Architectural Viz.
+- [Wintouch Hospital: Sheru Bhai](https://www.rifad.site/projects/wintouch-ai-ad): Malayalam AI commercial film · Kasaragod. A memorable Malayalam AI character commercial featuring "Sheru Bhai" the white lion to spotlight 24×7 emergency, trauma and CT/MRI care at Wintouch Hospital. Built with Google Flow (Veo), Character AI Video, Motion Graphics, FFmpeg.
+- [Keezhur UP School Intro Film](https://www.rifad.site/projects/kizhur-school-ai-film): Malayalam AI story film · Kasaragod. A warm 16:9 Malayalam AI story intro following a newly transferred family arriving at Kasaragod station and discovering Keezhur Govt. Fisheries UP School. Built with Google Flow (Veo), AI Storyboarding, FFmpeg, Audio Mixing.
+- [Walk with Dr. Rashida](https://www.rifad.site/projects/rasdent-cinema-reel): Cinematic brand reel · Rasdent Dental Clinic. A 9:16 cinematic brand reel for Rasdent Dental Clinic in Kuttiady: 10-bit HLG-to-BT.709 color grading, two-pass stabilization, Remotion titles and -14 LUFS mastering. Built with Remotion, FFmpeg, HLG → BT.709 Grading, Vidstab, Audio Mastering.
+- [Zairo Solar Subsidy Explainer](https://www.rifad.site/projects/zairo-solar-reel): Remotion motion-graphics reel · Kozhikode. A 9:16 Malayalam Remotion motion-graphics reel for Zairo Green Energy explaining PM Surya Ghar ₹78,000 subsidy and monthly EMI savings in clear spoken Malayalam. Built with Remotion, React, TypeScript, Malayalam Captions, FFmpeg.
+- [Hook Clips: Viral Shorts & Reels](https://www.rifad.site/projects/hook-clips-reels): 90+ vertical edits · Podcasts, Football & Creators. Over 90 vertical 9:16 YouTube Shorts and Instagram Reels edited for Malayalam podcasts, Super League Kerala matches and music festivals with face-tracked framing. Built with FFmpeg, Remotion, Python, Malayalam Captions, Sound Design. Live at https://www.instagram.com/hookclips.official/
 - [Nasiha Sara](https://www.rifad.site/projects/nasiha): Portfolio for an architectural designer. A portfolio for an architectural designer and 3D visualiser, with her projects and a CV to download. Built with React, Tailwind CSS, Vercel. Live at https://nasiha-arc.vercel.app
 - [Rainforest](https://www.rifad.site/projects/rainforest): 2D platformer game. A browser platformer on HTML5 canvas with its own game loop and collision physics. Built with Canvas, JavaScript. Live at https://rain-forest.vercel.app
 
 ## Questions and answers
 
 ### What do you build?
-Business websites, online stores and web apps, front end to database. If you need 3D or motion on the page, that too.
+Business websites, online stores and custom web apps — plus interactive 3D architectural web explorers, Blender 3D renders, Malayalam & English AI ad films, and cinematic Reels/Shorts editing.
+
+### Do you also make AI ad films, video edits and 3D tours?
+Yes. Alongside web development, I create 16:9 Malayalam and English AI commercials (Google Flow / Veo), color-graded client reels, Remotion motion-graphics explainers, interactive Three.js 3D explorers and Blender Cycles renders.
 
 ### Do you work with local businesses in Kozhikode (Calicut)?
-Yes. As a freelance web developer in Kozhikode (Calicut), I build websites, e-commerce stores and booking apps for clinics, shops, institutes and service businesses across Kerala, and we can meet locally or over WhatsApp and calls.
+Yes. Based in Kozhikode (Calicut), I build websites, e-commerce stores, 3D showcases and video ads for clinics, architecture studios, shops and brands across Kerala, India and the UAE.
 
 ### How long does a project take?
-Most websites take two to four weeks. Larger apps take one to three months, depending on what they have to do.
+Video edits and AI ad films usually take 3 to 7 days. Interactive 3D concept tours and business websites take 1 to 4 weeks, and larger web apps take 1 to 3 months.
 
 ### Do you look after the site after launch?
-Yes. I offer ongoing maintenance and support, so updates, fixes and new pages are covered.
+Yes. I offer ongoing maintenance and support, so updates, fixes, new pages and fresh promo reels are covered after launch.
 
-### What does a website cost?
-Every project is priced on what it has to do. Tell me the pages and features you need, and I send a plan with a price before any work starts.
+### What does a website, 3D tour or video cost?
+Every project is priced on its scope. Tell me whether you need a website, 3D architectural tour, AI commercial or reel package, and I send a clear plan with pricing before work starts.
 
-### Which technologies do you use?
-Next.js and React on the front end, Node.js, Express and MongoDB on the back end, Tailwind CSS for styling and Vercel for hosting. For stores I also work with Shopify.
+### Which technologies and tools do you use?
+Next.js, React, Node.js, Cloudflare Workers, MongoDB and Shopify for web; Three.js and Blender 5 Cycles for 3D; and Google Flow (Veo), Remotion and FFmpeg for AI films and video editing.
 
 ### Where are you based, and who do you work with?
-I am based in Kozhikode (Calicut), Kerala, India, and work with businesses in Kozhikode, across Kerala, India and the UAE (Dubai and Abu Dhabi). Everything happens smoothly over WhatsApp, email, calls or local meetings.
+I am based in Kozhikode (Calicut), Kerala, India, and work with businesses in Kozhikode, across Kerala, India, Qatar and the UAE (Dubai, Abu Dhabi and Sharjah).
 
 ### How do we start?
 Send a message on WhatsApp or by email with what you have in mind. We set up a short call and I come back with a plan and a price.

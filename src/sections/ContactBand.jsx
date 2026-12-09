@@ -9,7 +9,7 @@ import './ContactBand.css'
 
 const GlassLogo = lazy(() => import('../three/GlassLogo'))
 
-export default function ContactBand({ as = 'h2', title = 'Have a website in mind?' }) {
+export default function ContactBand({ as = 'h2', title = 'Have a project in mind?' }) {
   const ref = useRef(null)
   const near = useInView(ref, '500px', true)
   const visible = useInView(ref, '0px')
@@ -22,11 +22,11 @@ export default function ContactBand({ as = 'h2', title = 'Have a website in mind
         <div className="cband-top">
           <div className="cband-intro" data-stagger="80">
             <Title id="cband-title" className="t-h2" data-reveal>{title}</Title>
-            <p className="t-statement" data-reveal>Tell me what it should do for your business, and I’ll come back with a plan and a price.</p>
+            <p className="t-statement" data-reveal>Website, 3D tour, AI ad film or promo reels — tell me what your business needs and I’ll come back with a plan and a price.</p>
             <div className="cband-actions" data-reveal>
               <a
                 className="btn btn-primary"
-                href={waLink('Hi Rifad, I have a website in mind.')}
+                href={waLink('Hi Rifad, I have a project in mind (website / 3D / video).')}
                 target="_blank"
                 rel="noreferrer"
                 onClick={() => triggerHaptic('light')}

@@ -90,13 +90,13 @@ const projectLine = (p) => `- [${p.name}](${site.url}/projects/${p.slug}): ${p.k
 const caseDetails = (p) => p.caseStudy ? `\n- Context: ${p.caseStudy.context}\n- What Rifad built: ${p.caseStudy.approach}` : ''
 const llms = `# ${profile.name} (${site.name})
 
-> ${profile.name} is a full-stack web developer based in ${profile.city}, India. He builds websites, online stores and web apps for businesses in the United Arab Emirates and India, using Next.js, React, TypeScript, Node.js and MongoDB. This is his portfolio: ${site.url}
+> ${profile.name} is a freelance full-stack web developer, interactive 3D creator and AI video producer based in ${profile.city}, India. He builds fast websites, online stores, custom web apps, Three.js interactive 3D architectural tours, Blender 5 Cycles visuals, Malayalam & English AI ad films and video reels for businesses in India, the UAE and Qatar. This is his portfolio: ${site.url}
 
 ## Key facts
 
 - Name: ${profile.name} (also known as Rifad)
-- Role: Freelance full-stack web developer and IT teacher
-- Location: Calicut (Kozhikode), Kerala, India. Works remotely with clients in the UAE (Dubai, Abu Dhabi) and across India
+- Role: Freelance full-stack web developer, 3D creator, AI video producer and IT teacher
+- Location: Calicut (Kozhikode), Kerala, India. Works remotely with clients in the UAE (Dubai, Abu Dhabi, Sharjah), Qatar and across India
 - Education: Bachelor of Computer Applications, Yenepoya University, Mangaluru (2021 to 2024)
 - Contact: WhatsApp or phone ${profile.phone}, email ${profile.email}
 - Profiles: ${profile.socials.map((s) => `${s.label} ${s.href}`).join(', ')}

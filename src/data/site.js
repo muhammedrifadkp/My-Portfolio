@@ -1,14 +1,14 @@
 export const site = {
   url: 'https://www.rifad.site',
   name: 'Rifad',
-  updated: '2026-12-03',
+  updated: '2026-12-09',
   geo: { lat: 11.2588, lng: 75.7804, region: 'IN-KL', place: 'Kozhikode' },
 }
 
 export const profile = {
   name: 'Muhammed Rifad KP',
   short: 'Rifad',
-  role: 'Freelance full-stack web developer',
+  role: 'Freelance web developer, 3D & AI video creator',
   city: 'Kozhikode (Calicut), Kerala',
   locality: 'Kozhikode',
   region: 'Kerala',
@@ -27,8 +27,8 @@ export const profile = {
 
 export const waLink = (text) => `${profile.whatsapp}?text=${encodeURIComponent(text)}`
 
-const noPhone = ['cdc-attendance', 'my-ecommerce', 'rain-forest']
-const ASSET_VER = 'v=1.5'
+const noPhone = ['cdc-attendance', 'my-ecommerce', 'rain-forest', 'khoob-cafe-3d', 'nre-ai-film', 'wintouch-ai-ad', 'kizhur-school-ai-film']
+const ASSET_VER = 'v=1.6'
 const img = (n) => ({
   src: `/work/${n}-1600.webp?${ASSET_VER}`,
   small: `/work/${n}-800.webp?${ASSET_VER}`,
@@ -37,8 +37,50 @@ const img = (n) => ({
 
 export const hostOf = (url) => (url ? new URL(url).hostname.replace(/^www\./, '') : '')
 
-/* category: client | app | lab */
+/* category: client | app | 3d | video | lab */
 export const projects = [
+  {
+    slug: 'downtown-3d',
+    name: 'Downtown Food Park 3D',
+    kind: 'Interactive 3D explorer · 3N LAB.DESIGN, Kozhikode',
+    category: '3d',
+    ctaLabel: 'Open 3D explorer',
+    pitch: 'Interactive 2-storey Three.js 3D explorer, street-view walk mode, synced pitch deck and 3D design film for Downtown Food Park in Kattangal, Kozhikode.',
+    caseStudy: {
+      title: 'Interactive 3D architectural explorer & pitch deck',
+      context: 'Architecture studio 3N LAB.DESIGN needed a single shareable link so their client could explore a 44-cent, 2-storey 24-stall food park expansion in Kattangal on any phone or laptop before construction.',
+      approach: 'I built a self-contained Three.js WebGL explorer calibrated from the CAD survey and masterplan, featuring Full / First Floor / Ground cutaways, Day & Night lighting, 14 clickable zones, street-view Walk Mode with stairs, plus a synced PowerPoint-to-3D pitch deck (/ppt) and 20-slide 3D design film (/ppt2).',
+    },
+    stack: ['Three.js', 'WebGL', 'JavaScript', 'Cloudflare Pages'],
+    points: ['2-storey cutaway (Full / 1st Floor / Ground) & plan overlay', 'Eye-level street-view Walk Mode with upstairs navigation', 'Day & Night lighting across 14 clickable architectural zones', 'Synced interactive pitch deck (/ppt) & 3D design film (/ppt2)'],
+    url: 'https://3nlab-design-downtown-design-pitch.pages.dev/',
+    extraLinks: [
+      { label: 'Interactive pitch deck (/ppt)', href: 'https://3nlab-design-downtown-design-pitch.pages.dev/ppt/' },
+      { label: '3D design film (/ppt2)', href: 'https://3nlab-design-downtown-design-pitch.pages.dev/ppt2/' },
+    ],
+    tint: '#f0eae6',
+    ...img('downtown-3d'),
+  },
+  {
+    slug: 'nre-ai-film',
+    name: 'NRE: 58 Years of Trust',
+    kind: 'Malayalam AI heritage ad film · North Malabar',
+    category: 'video',
+    urlLabel: '16:9 Cinema AI Film · 59s',
+    video: '/work/videos/nre-ai-film.mp4',
+    videoAspect: '16/9',
+    pitch: 'A 35mm-styled 16:9 Malayalam AI brand film tracing National Radio Electronics from a 1968 Kerala radio shop to a modern multi-brand showroom.',
+    caseStudy: {
+      title: 'Cinematic Malayalam AI heritage commercial',
+      context: 'National Radio Electronics wanted a warm, cinema-grade heritage film celebrating 58 years of customer trust across North Malabar without the cost of building a 1968 period film set.',
+      approach: 'I directed and assembled the full 16:9 film using Google Flow (Veo) reference-guided shots styled on 35mm Kodak stock, authentic Kerala props and wardrobe, Malayalam voiceover, custom act-based BGM and burned-in Malayalam subtitles mastered for cinema and WhatsApp sharing.',
+    },
+    stack: ['Google Flow (Veo)', 'AI Voiceover', 'FFmpeg', 'Malayalam Subtitles'],
+    points: ['1968 period shop to modern showroom visual continuity', '35mm cinematic look with Kerala-authentic lighting & props', 'Malayalam voiceover, music score & styled ASS subtitles', 'Delivered in Cinema Master, Clean & WhatsApp 16:9 formats'],
+    url: null,
+    tint: '#ebe4dc',
+    ...img('nre-ai-film'),
+  },
   {
     slug: 'live-mobile',
     name: 'Live Mobile',
@@ -525,6 +567,145 @@ export const projects = [
     ...img('my-ecommerce'),
   },
   {
+    slug: 'ajark-cafe-3d',
+    name: 'Cafe 3D Concept Explorer',
+    kind: 'Interactive 3D interior demo · 3N LAB.DESIGN',
+    category: '3d',
+    ctaLabel: 'Open 3D explorer',
+    pitch: 'An interactive Three.js cafe concept explorer built from a single hand-drawn floor plan sketch, with 9 zones, Day/Night lighting and live sketch overlay.',
+    caseStudy: {
+      title: 'Floor-plan sketch to interactive 3D web tour',
+      context: 'Architecture studio 3N LAB.DESIGN (formerly Ajark) wanted to test turning a quick coloured cafe floor plan into an interactive 3D link clients can orbit on their phones.',
+      approach: 'I traced the sketch into a modular Three.js web viewer with curved servery counters, displays, seating, cut-wall mode, Day/Night lighting and a Sketch overlay toggle that aligns the 3D model directly over the original drawing in one sub-1 MB self-contained HTML build.',
+    },
+    stack: ['Three.js', 'WebGL', 'JavaScript', 'Cloudflare Pages'],
+    points: ['9 clickable interior & terrace zones with smooth camera fly-to', '1:1 Sketch overlay toggle aligned over the hand-drawn plan', 'Day/Night lighting & Cut Walls toggle in a single-file build', 'Fast mobile touch orbit, pinch zoom and two-finger pan'],
+    url: 'https://sufail-demo.pages.dev/',
+    tint: '#f0ece4',
+    ...img('ajark-cafe-3d'),
+  },
+  {
+    slug: 'khoob-cafe-3d',
+    name: 'KHOOB Container Cafe 3D',
+    kind: 'Blender Cycles 3D visualization · Kerala',
+    category: '3d',
+    urlLabel: 'Blender 5.2 Cycles GPU · 10 Palettes',
+    pitch: 'Parametric Blender 5.2 Cycles architectural exterior visualization for a 5×3×3 m container cafe in Kerala, with day/night renders and 10 premium colourways.',
+    caseStudy: {
+      title: 'Parametric Blender 3D exterior & palette study',
+      context: 'Founders of KHOOB container cafe needed realistic exterior views on their roadside plinth before fabrication—and wanted to compare paint and brass finishes quickly.',
+      approach: 'I wrote a parametric Blender Python (bpy) build script so box size, canopy overhang, wood-slat soffit, downlights, staff door and 10 matte architectural palettes regenerate and render on Cycles OptiX GPU in seconds.',
+    },
+    stack: ['Blender 5', 'Cycles GPU', 'Python (bpy)', 'Architectural Viz'],
+    points: ['Parametric bpy script for instant dimension & layout revisions', 'Corrugated canopy fascia, wood-slat soffit & night downlights', 'Day, night, side, back and aerial camera renders', '10 premium colour palette comparisons for client sign-off'],
+    url: null,
+    tint: '#e6e9ec',
+    ...img('khoob-cafe-3d'),
+  },
+  {
+    slug: 'wintouch-ai-ad',
+    name: 'Wintouch Hospital: Sheru Bhai',
+    kind: 'Malayalam AI commercial film · Kasaragod',
+    category: 'video',
+    urlLabel: '16:9 Malayalam AI Commercial · 1:47',
+    video: '/work/videos/wintouch-ai-ad.mp4',
+    videoAspect: '16/9',
+    pitch: 'A memorable Malayalam AI character commercial featuring "Sheru Bhai" the white lion to spotlight 24×7 emergency, trauma and CT/MRI care at Wintouch Hospital.',
+    caseStudy: {
+      title: 'Character-driven Malayalam AI hospital commercial',
+      context: 'Wintouch Multi Speciality Hospital in Kasaragod wanted a scroll-stopping Malayalam ad that stood out from standard hospital promos while clearly explaining 24×7 emergency and affordable care.',
+      approach: 'I designed a recurring character cast (Sheru Bhai and Dr. Tiger) across consistent Google Flow Veo scenes set on recognizable Kerala roads, paired with split-screen live consultation graphics, Malayalam voice acting, sound design and client-ready 16:9 masters.',
+    },
+    stack: ['Google Flow (Veo)', 'Character AI Video', 'Motion Graphics', 'FFmpeg'],
+    points: ['Consistent custom AI character cast across every scene', 'Kerala street environments with natural lighting & compositing', 'Split-screen motion-graphic consultation callout overlays', 'Mastered 16:9 HD & compact WhatsApp distribution exports'],
+    url: null,
+    tint: '#e5eceb',
+    ...img('wintouch-ai-ad'),
+  },
+  {
+    slug: 'kizhur-school-ai-film',
+    name: 'Keezhur UP School Intro Film',
+    kind: 'Malayalam AI story film · Kasaragod',
+    category: 'video',
+    urlLabel: '16:9 Malayalam Story Film · 24s',
+    video: '/work/videos/kizhur-school-ai-film.mp4',
+    videoAspect: '16/9',
+    pitch: 'A warm 16:9 Malayalam AI story intro following a newly transferred family arriving at Kasaragod station and discovering Keezhur Govt. Fisheries UP School.',
+    caseStudy: {
+      title: 'Narrative AI admission & intro film',
+      context: 'Keezhur Govt. Fisheries UP School in Kasaragod needed a heartfelt admission intro film blending a relatable Kerala family story with real campus video footage.',
+      approach: 'I generated golden-hour Kasaragod railway arrival and family dialogue scenes with Google Flow, blended them seamlessly with real school clips, and mastered the final Malayalam narration and music bed.',
+    },
+    stack: ['Google Flow (Veo)', 'AI Storyboarding', 'FFmpeg', 'Audio Mixing'],
+    points: ['Golden-hour Kasaragod station & Kerala family story arc', 'Seamless blend of AI cinematic scenes with real campus clips', 'Warm Malayalam narration, BGM mix and clean no-BGM variant', 'Ready for YouTube, WhatsApp and admissions campaigns'],
+    url: null,
+    tint: '#efeae2',
+    ...img('kizhur-school-ai-film'),
+  },
+  {
+    slug: 'rasdent-cinema-reel',
+    name: 'Walk with Dr. Rashida',
+    kind: 'Cinematic brand reel · Rasdent Dental Clinic',
+    category: 'video',
+    urlLabel: '9:16 Cinematic Reel · 48s & 36s',
+    video: '/work/videos/rasdent-cinema-reel.mp4',
+    videoAspect: '9/16',
+    pitch: 'A 9:16 cinematic brand reel for Rasdent Dental Clinic in Kuttiady: 10-bit HLG-to-BT.709 color grading, two-pass stabilization, Remotion titles and -14 LUFS mastering.',
+    caseStudy: {
+      title: 'Cinematic 9:16 color-graded client reel',
+      context: 'Rasdent Multi-Speciality Dental Clinic shot 77 raw iPhone 10-bit HDR clips during a team nature walk and wanted a calm, cinema-grade Instagram Reel matching their brand guidelines.',
+      approach: 'I sorted and stabilized the footage with two-pass vidstab, converted 10-bit HLG accurately to BT.709 with Hable tonemapping, edited a 24fps/0.8x slow-motion Remotion timeline with Sora brand typography and Scott Buckley’s score, and mastered to -14 LUFS.',
+    },
+    stack: ['Remotion', 'FFmpeg', 'HLG → BT.709 Grading', 'Vidstab', 'Audio Mastering'],
+    points: ['Proper 10-bit HLG to BT.709 color pipeline without washed highlights', 'Two-pass motion stabilization & native 0.80x cinematic slow-mo', 'Brand-locked Remotion typography & Rasdent vector outro', 'Delivered in 48s Cinematic, 36s Tight & WhatsApp cuts'],
+    url: null,
+    tint: '#e4ebe7',
+    ...img('rasdent-cinema-reel'),
+  },
+  {
+    slug: 'zairo-solar-reel',
+    name: 'Zairo Solar Subsidy Explainer',
+    kind: 'Remotion motion-graphics reel · Kozhikode',
+    category: 'video',
+    urlLabel: '9:16 Malayalam Motion Reel · 83s',
+    video: '/work/videos/zairo-solar-reel.mp4',
+    videoAspect: '9/16',
+    pitch: 'A 9:16 Malayalam Remotion motion-graphics reel for Zairo Green Energy explaining PM Surya Ghar ₹78,000 subsidy and monthly EMI savings in clear spoken Malayalam.',
+    caseStudy: {
+      title: 'Code-driven Remotion Malayalam explainer reel',
+      context: 'Zairo Green Energy in Kozhikode wanted a clear, shareable Instagram Reel breaking the myth that home solar is expensive by walking homeowners through the ₹78,000 central subsidy and collateral-free EMI.',
+      approach: 'I built a 9-scene Remotion TypeScript composition in Zairo’s forest-green and gold palette with custom vector house and bill animations, word-timed spoken Malayalam subtitles, synthesized BGM and -14 LUFS two-pass mastering.',
+    },
+    stack: ['Remotion', 'React', 'TypeScript', 'Malayalam Captions', 'FFmpeg'],
+    points: ['9 custom animated SVG scenes built in Remotion + TypeScript', 'Natural spoken Malayalam script with word-timed captions', 'Custom scene-synced music bed & -14 LUFS audio loudness', 'Easy one-config updates for voiceover, figures or offers'],
+    url: null,
+    tint: '#e2ede6',
+    ...img('zairo-solar-reel'),
+  },
+  {
+    slug: 'hook-clips-reels',
+    name: 'Hook Clips: Viral Shorts & Reels',
+    kind: '90+ vertical edits · Podcasts, Football & Creators',
+    category: 'video',
+    ctaLabel: 'View on Instagram',
+    video: '/work/videos/hook-clips-reels.mp4',
+    videoAspect: '9/16',
+    pitch: 'Over 90 vertical 9:16 YouTube Shorts and Instagram Reels edited for Malayalam podcasts, Super League Kerala matches and music festivals with face-tracked framing.',
+    caseStudy: {
+      title: 'High-retention vertical editing pipeline (90+ reels)',
+      context: 'Long-form Malayalam podcasts, live football matches and creator vlogs need punchy 30–45 second vertical hooks, fast pacing and clean bilingual captions to hold retention on Reels and Shorts.',
+      approach: 'I engineered a repeatable editing pipeline combining OpenCV YuNet face-tracking auto-framing, pause trimming, Malayalam + Latin dual-font libass captions, sound design and -14 LUFS mastering—shipping 90+ edits across The Inner Podcast, GOS Business Podcast, Super League Kerala, Erci Podcast and Vibezon.',
+    },
+    stack: ['FFmpeg', 'Remotion', 'Python', 'Malayalam Captions', 'Sound Design'],
+    points: ['90+ published vertical Shorts & Reels across podcasts and sports', 'Automated YuNet face-tracking framing & silence tightening', 'Bilingual Malayalam + English highlight captions & SFX timing', 'Broadcast-consistent 1080×1920, +faststart & -14 LUFS loudness'],
+    url: 'https://www.instagram.com/hookclips.official/',
+    extraLinks: [
+      { label: 'YouTube Shorts (@hookclips-r3)', href: 'https://www.youtube.com/@hookclips-r3' },
+    ],
+    tint: '#e9ecea',
+    ...img('hook-clips-reels'),
+  },
+  {
     slug: 'nasiha',
     name: 'Nasiha Sara',
     kind: 'Portfolio for an architectural designer',
@@ -556,6 +737,8 @@ export const categories = [
   { id: 'all', label: 'All' },
   { id: 'client', label: 'Client sites' },
   { id: 'app', label: 'Web apps' },
+  { id: '3d', label: '3D & interactive' },
+  { id: 'video', label: 'Video & AI films' },
   { id: 'lab', label: 'Experiments' },
 ]
 
@@ -566,19 +749,27 @@ export const bySlug = Object.fromEntries(projects.map((p) => [p.slug, p]))
 export const services = [
   {
     name: 'Business websites',
-    text: 'Fast, search-ready sites for clinics, agencies, real estate and service companies, with enquiries going to WhatsApp or email.',
+    text: 'Fast, search-ready sites for clinics, agencies, real estate and service companies, with enquiries going straight to WhatsApp or email.',
   },
   {
     name: 'Online stores',
-    text: 'Catalogues, filters, carts and checkout, from a small shop to a store with a custom product finder.',
+    text: 'Catalogues, filters, B2B dealer pricing, carts and checkout, from a boutique storefront to a custom product finder.',
   },
   {
-    name: 'Web apps',
-    text: 'Logins, roles, dashboards and APIs on React, Node.js and MongoDB, like the attendance system running at an institute today.',
+    name: 'Web apps & CRMs',
+    text: 'Logins, roles, dashboards, PDF quotations and APIs on React, Next.js, Node.js and Cloudflare Workers.',
   },
   {
-    name: '3D on the web',
-    text: 'Interactive models and scroll scenes in Three.js, like the 3D workstation and floating glass mark on this page.',
+    name: 'Interactive 3D & visuals',
+    text: 'Shareable Three.js 3D architectural explorers with walk mode and day/night lighting, plus parametric Blender Cycles renders.',
+  },
+  {
+    name: 'AI ad films & commercials',
+    text: 'Cinematic 16:9 Malayalam and English AI brand films built with Google Flow (Veo), voiceovers, custom music and subtitles.',
+  },
+  {
+    name: 'Video editing & reels',
+    text: 'Color-graded 9:16 client reels, Remotion motion-graphics explainers, and high-retention Shorts and Reels with Malayalam captions.',
   },
 ]
 
@@ -620,10 +811,11 @@ export const education = [
 ]
 
 export const skills = [
-  { group: 'Front end', items: ['React', 'Next.js', 'JavaScript', 'TypeScript', 'Tailwind CSS', 'HTML and CSS'] },
-  { group: 'Back end', items: ['Node.js', 'Express', 'MongoDB', 'REST APIs', 'JWT auth'] },
-  { group: 'Motion and 3D', items: ['Three.js', 'React Three Fiber', 'GSAP'] },
-  { group: 'Shipping', items: ['Git and GitHub', 'Vercel', 'SEO', 'Shopify'] },
+  { group: 'Front end', items: ['React', 'Next.js', 'JavaScript', 'TypeScript', 'Tailwind CSS', 'Astro'] },
+  { group: 'Back end & edge', items: ['Node.js', 'Express', 'Hono', 'Cloudflare Workers & D1', 'MongoDB', 'REST APIs'] },
+  { group: '3D & architectural', items: ['Three.js', 'React Three Fiber', 'Blender 5 & Cycles', 'GLB Optimization', 'GSAP'] },
+  { group: 'Video & AI films', items: ['Google Flow (Veo)', 'Remotion', 'FFmpeg', 'HLG Color Grading', 'Malayalam Captions & Mastering'] },
+  { group: 'Shipping', items: ['Git and GitHub', 'Vercel & Cloudflare Pages', 'Technical SEO', 'Shopify'] },
 ]
 
 /* how a project goes, in the order it happens */
@@ -646,7 +838,7 @@ export const process = [
   },
 ]
 
-export const stack = ['Next.js', 'React', 'TypeScript', 'Node.js', 'MongoDB', 'Tailwind CSS', 'Three.js', 'Express', 'Shopify', 'Vercel']
+export const stack = ['Next.js', 'React', 'TypeScript', 'Node.js', 'Three.js', 'Blender', 'Remotion', 'AI Video', 'FFmpeg', 'Tailwind CSS', 'Cloudflare', 'Shopify']
 
 /* Project & client logos shown in the looping brand marquee on the home page. */
 export const clientLogos = [
@@ -663,7 +855,9 @@ export const clientLogos = [
   { id: 'ztoiq', name: 'Ztoiq', src: '/logos/ztoiq.webp', width: 194, height: 140, fit: 'mark', slug: 'ztoiq' },
   { id: 'future-eyes', name: 'Future Eyes', src: '/logos/future-eyes.webp', width: 353, height: 140, fit: 'wide', slug: 'future-eyes' },
   { id: 'royal-fly', name: 'Royal Fly Migration', src: '/logos/royal-fly.webp', width: 155, height: 140, fit: 'mark', slug: 'royal-fly' },
+  { id: '3n-lab-design', name: '3N LAB.DESIGN', src: '/logos/3n-lab-design.webp', width: 264, height: 120, fit: 'mark', slug: 'downtown-3d' },
   // Row 2 (glides right)
+  { id: 'downtown', name: 'Downtown Food Park', src: '/logos/downtown.webp', width: 360, height: 140, fit: 'wide', slug: 'downtown-3d' },
   { id: 'future-energies', name: 'Future Energies', src: '/logos/future-energies.webp', width: 360, height: 83, fit: 'wide', slug: 'future-energies-proposal' },
   { id: 'live-mobile', name: 'Live Mobile', src: '/logos/live-mobile.webp', width: 140, height: 140, fit: 'mark', slug: 'live-mobile' },
   { id: 'zuditt', name: 'Zuditt AI', src: '/logos/zuditt.webp', width: 360, height: 104, fit: 'wide', slug: 'zuditt' },
@@ -727,12 +921,13 @@ export const clientReviews = [
 ]
 
 export const faqs = [
-  { q: 'What do you build?', a: 'Business websites, online stores and web apps, front end to database. If you need 3D or motion on the page, that too.' },
-  { q: 'Do you work with local businesses in Kozhikode (Calicut)?', a: 'Yes. As a freelance web developer in Kozhikode (Calicut), I build websites, e-commerce stores and booking apps for clinics, shops, institutes and service businesses across Kerala, and we can meet locally or over WhatsApp and calls.' },
-  { q: 'How long does a project take?', a: 'Most websites take two to four weeks. Larger apps take one to three months, depending on what they have to do.' },
-  { q: 'Do you look after the site after launch?', a: 'Yes. I offer ongoing maintenance and support, so updates, fixes and new pages are covered.' },
-  { q: 'What does a website cost?', a: 'Every project is priced on what it has to do. Tell me the pages and features you need, and I send a plan with a price before any work starts.' },
-  { q: 'Which technologies do you use?', a: 'Next.js and React on the front end, Node.js, Express and MongoDB on the back end, Tailwind CSS for styling and Vercel for hosting. For stores I also work with Shopify.' },
-  { q: 'Where are you based, and who do you work with?', a: 'I am based in Kozhikode (Calicut), Kerala, India, and work with businesses in Kozhikode, across Kerala, India and the UAE (Dubai and Abu Dhabi). Everything happens smoothly over WhatsApp, email, calls or local meetings.' },
+  { q: 'What do you build?', a: 'Business websites, online stores and custom web apps — plus interactive 3D architectural web explorers, Blender 3D renders, Malayalam & English AI ad films, and cinematic Reels/Shorts editing.' },
+  { q: 'Do you also make AI ad films, video edits and 3D tours?', a: 'Yes. Alongside web development, I create 16:9 Malayalam and English AI commercials (Google Flow / Veo), color-graded client reels, Remotion motion-graphics explainers, interactive Three.js 3D explorers and Blender Cycles renders.' },
+  { q: 'Do you work with local businesses in Kozhikode (Calicut)?', a: 'Yes. Based in Kozhikode (Calicut), I build websites, e-commerce stores, 3D showcases and video ads for clinics, architecture studios, shops and brands across Kerala, India and the UAE.' },
+  { q: 'How long does a project take?', a: 'Video edits and AI ad films usually take 3 to 7 days. Interactive 3D concept tours and business websites take 1 to 4 weeks, and larger web apps take 1 to 3 months.' },
+  { q: 'Do you look after the site after launch?', a: 'Yes. I offer ongoing maintenance and support, so updates, fixes, new pages and fresh promo reels are covered after launch.' },
+  { q: 'What does a website, 3D tour or video cost?', a: 'Every project is priced on its scope. Tell me whether you need a website, 3D architectural tour, AI commercial or reel package, and I send a clear plan with pricing before work starts.' },
+  { q: 'Which technologies and tools do you use?', a: 'Next.js, React, Node.js, Cloudflare Workers, MongoDB and Shopify for web; Three.js and Blender 5 Cycles for 3D; and Google Flow (Veo), Remotion and FFmpeg for AI films and video editing.' },
+  { q: 'Where are you based, and who do you work with?', a: 'I am based in Kozhikode (Calicut), Kerala, India, and work with businesses in Kozhikode, across Kerala, India, Qatar and the UAE (Dubai, Abu Dhabi and Sharjah).' },
   { q: 'How do we start?', a: 'Send a message on WhatsApp or by email with what you have in mind. We set up a short call and I come back with a plan and a price.' },
 ]

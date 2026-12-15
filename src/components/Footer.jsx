@@ -5,7 +5,10 @@ import './Footer.css'
 export default function Footer() {
   return (
     <footer className="footer wrap">
-      <p className="t-small">{profile.name}, {profile.role.toLowerCase()} in {profile.city}</p>
+      <p className="t-small">
+        {profile.name}, {profile.role.toLowerCase()} in{' '}
+        <a href={profile.mapsUrl} target="_blank" rel="noreferrer">{profile.address.formatted}</a>
+      </p>
       <nav aria-label="Footer" className="footer-links t-small">
         <TLink to="/projects">Work</TLink>
         <TLink to="/freelance-web-developer-kozhikode">Kozhikode</TLink>

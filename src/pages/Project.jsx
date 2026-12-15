@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { useParams } from 'react-router-dom'
-import { ArrowLeft, ArrowRight, ArrowUpRight, Film, Lock, Play } from 'lucide-react'
+import { ArrowLeft, ArrowRight, ArrowUpRight, Film, Image as ImageIcon, Lock, Play } from 'lucide-react'
 import TLink from '../components/TLink'
 import { GitHubIcon, WhatsAppIcon } from '../components/Icons'
 import { bySlug, hostOf, projects, waLink } from '../data/site'
@@ -12,17 +12,32 @@ export default function Project() {
   const p = bySlug[slug]
   const shot = useRef(null)
   const [playing, setPlaying] = useState(false)
-  useEffect(() => { setPlaying(false) }, [slug])
+  const [reelIndex, setReelIndex] = useState(0)
+  useEffect(() => {
+    setPlaying(false)
+    setReelIndex(0)
+  }, [slug])
   if (!p) return <NotFound />
   const next = projects[(projects.indexOf(p) + 1) % projects.length]
-  const isVideo = Boolean(p.video)
+  const reels = p.videos?.length ? p.videos : p.video ? [{ label: p.name, src: p.video, aspect: p.videoAspect }] : []
+  const activeReel = reels[reelIndex] || reels[0] || null
+  const isVideo = reels.length > 0
   const is3D = p.category === '3d'
+  const isDesign = p.category === 'design'
   const ask = isVideo
     ? `Hi Rifad, I saw ${p.name} on your portfolio. Can you create an AI film or video edit like this for my brand?`
     : is3D
       ? `Hi Rifad, I saw ${p.name} on your portfolio. Can you build an interactive 3D showcase or Blender visual like this?`
-      : `Hi Rifad, I saw ${p.name} on your portfolio. Can you build something like it for me?`
-  const askLabel = isVideo ? 'Order a video like this' : is3D ? 'Request a 3D build like this' : 'Build me one like this'
+      : isDesign
+        ? `Hi Rifad, I saw ${p.name} on your portfolio. Can you design ad posters or brand creatives like this for my business?`
+        : `Hi Rifad, I saw ${p.name} on your portfolio. Can you build something like it for me?`
+  const askLabel = isVideo
+    ? 'Order a video like this'
+    : is3D
+      ? 'Request a 3D build like this'
+      : isDesign
+        ? 'Order posters like this'
+        : 'Build me one like this'
 
   /* the window leans toward the pointer or touch, with a soft light that follows it */
   const tilt = (e) => {
@@ -83,13 +98,32 @@ export default function Project() {
             {p.url ? (
               <a className="proj-url" href={p.url} target="_blank" rel="noreferrer"><Lock aria-hidden="true" /> {hostOf(p.url)}</a>
             ) : (
-              <span className="proj-url">{isVideo ? <Film aria-hidden="true" /> : <Lock aria-hidden="true" />} {p.urlLabel || p.name}</span>
+              <span className="proj-url">{isVideo ? <Film aria-hidden="true" /> : isDesign ? <ImageIcon aria-hidden="true" /> : <Lock aria-hidden="true" />} {p.urlLabel || p.name}</span>
             )}
           </div>
-          {isVideo && playing ? (
-            <div className={`proj-video-wrap ${p.videoAspect === '9/16' ? 'is-vertical' : ''}`}>
+          {reels.length > 1 && (
+            <div className="proj-reels-bar" role="tablist" aria-label="Choose a reel preview">
+              {reels.map((r, i) => (
+                <button
+                  key={r.src}
+                  type="button"
+                  role="tab"
+                  aria-selected={reelIndex === i}
+                  className={`proj-reel-tab ${reelIndex === i ? 'is-active' : ''}`}
+                  onClick={() => { setReelIndex(i); setPlaying(true) }}
+                >
+                  <Play aria-hidden="true" />
+                  <span>{r.label}</span>
+                  {r.duration && <span className="proj-reel-dur tabular">{r.duration}</span>}
+                </button>
+              ))}
+            </div>
+          )}
+          {isVideo && playing && activeReel ? (
+            <div className={`proj-video-wrap ${activeReel.aspect === '9/16' ? 'is-vertical' : ''}`}>
               <video
-                src={p.video}
+                key={activeReel.src}
+                src={activeReel.src}
                 poster={p.src}
                 controls
                 autoPlay
@@ -105,10 +139,10 @@ export default function Project() {
                   type="button"
                   className="proj-play-overlay"
                   onClick={() => setPlaying(true)}
-                  aria-label={`Play ${p.name} video preview`}
+                  aria-label={`Play ${activeReel?.label || p.name} video preview`}
                 >
                   <span className="proj-play-btn"><Play aria-hidden="true" /></span>
-                  <span className="proj-play-txt">Play video preview</span>
+                  <span className="proj-play-txt">{reels.length > 1 ? `Play ${activeReel.label}` : 'Play video preview'}</span>
                 </button>
               )}
             </div>
@@ -120,6 +154,22 @@ export default function Project() {
           </div>
         )}
       </figure>
+
+      {p.gallery?.length > 0 && (
+        <section className="proj-gallery wrap" aria-labelledby="proj-gallery-title" data-reveal>
+          <h2 id="proj-gallery-title" className="t-h3">Campaign posters up close</h2>
+          <div className={`proj-gallery-grid count-${Math.min(p.gallery.length, 3)}`}>
+            {p.gallery.map((item) => (
+              <figure key={item.src} className="proj-gallery-card">
+                <a href={item.src} target="_blank" rel="noreferrer" aria-label={`Open full resolution: ${item.label}`}>
+                  <img src={item.src} alt={`${p.name} — ${item.label}`} loading="lazy" decoding="async" />
+                </a>
+                <figcaption className="t-small muted">{item.label}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+      )}
 
       {p.caseStudy && (
         <section className="proj-case wrap" aria-labelledby="proj-case" data-reveal>
@@ -146,7 +196,7 @@ export default function Project() {
               <li key={x.href}><a className="link" href={x.href} target="_blank" rel="noreferrer">{x.label} <ArrowUpRight aria-hidden="true" /></a></li>
             ))}
             {p.code && <li><a className="link" href={p.code} target="_blank" rel="noreferrer"><GitHubIcon width="16" height="16" /> Source on GitHub</a></li>}
-            {!p.url && !p.code && <li><a className="link" href={waLink(ask)} target="_blank" rel="noreferrer">{isVideo ? 'Request full master cut' : 'Request a live walkthrough'} <ArrowUpRight aria-hidden="true" /></a></li>}
+            {!p.url && !p.code && <li><a className="link" href={waLink(ask)} target="_blank" rel="noreferrer">{isVideo ? 'Request full master cut' : isDesign ? 'Request print / campaign files' : 'Request a live walkthrough'} <ArrowUpRight aria-hidden="true" /></a></li>}
           </ul>
         </section>
       </div>

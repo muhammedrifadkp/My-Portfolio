@@ -1,18 +1,31 @@
 export const site = {
   url: 'https://www.rifad.site',
   name: 'Rifad',
-  updated: '2026-12-09',
-  geo: { lat: 11.2588, lng: 75.7804, region: 'IN-KL', place: 'Kozhikode' },
+  updated: '2026-12-15',
+  geo: { lat: 11.636442, lng: 75.710076, region: 'IN-KL', place: 'Theekkuni, Cherapuram, Kozhikode' },
 }
 
 export const profile = {
   name: 'Muhammed Rifad KP',
   short: 'Rifad',
-  role: 'Freelance web developer, 3D & AI video creator',
+  role: 'Freelance web developer, 3D creator, AI video & brand designer',
   city: 'Kozhikode (Calicut), Kerala',
   locality: 'Kozhikode',
   region: 'Kerala',
   country: 'IN',
+  address: {
+    street: 'Theekkuni',
+    town: 'Cherapuram',
+    locality: 'Kozhikode',
+    region: 'Kerala',
+    postalCode: '673507',
+    country: 'IN',
+    plusCode: 'JPP6+H2G',
+    formatted: 'Theekkuni, Cherapuram, Kozhikode, Kerala 673507',
+  },
+  mapsUrl: 'https://maps.app.goo.gl/gVurGAcEa8RhLye39',
+  mapsPinEmbed: 'https://www.google.com/maps?q=11.63644203550427,75.71007590699875&z=16&output=embed',
+  mapsStreetViewEmbed: 'https://www.google.com/maps/embed?pb=!3m2!1sen!2sin!4v1797315088623!5m2!1sen!2sin!6m8!1m7!1sOGawKPTB5jrI_05BslLm1w!2m2!1d11.63644203550427!2d75.71007590699875!3f247.59617161268523!4f5.393442057742334!5f0.4000000000000002',
   email: 'muhammedrifadkp3@gmail.com',
   phone: '+91 73568 52496',
   phoneHref: 'tel:+917356852496',
@@ -27,8 +40,18 @@ export const profile = {
 
 export const waLink = (text) => `${profile.whatsapp}?text=${encodeURIComponent(text)}`
 
-const noPhone = ['cdc-attendance', 'my-ecommerce', 'rain-forest', 'nre-ai-film', 'wintouch-ai-ad', 'kizhur-school-ai-film']
-const ASSET_VER = 'v=1.7'
+const noPhone = [
+  'cdc-attendance',
+  'my-ecommerce',
+  'rain-forest',
+  'nre-ai-film',
+  'wintouch-ai-ad',
+  'kizhur-school-ai-film',
+  'united-ortho-ai-film',
+  'paramparaa-dhotis-promo',
+  'cafe-pos-explainer',
+]
+const ASSET_VER = 'v=1.8'
 const img = (n) => ({
   src: `/work/${n}-1600.webp?${ASSET_VER}`,
   small: `/work/${n}-800.webp?${ASSET_VER}`,
@@ -37,8 +60,30 @@ const img = (n) => ({
 
 export const hostOf = (url) => (url ? new URL(url).hostname.replace(/^www\./, '') : '')
 
-/* category: client | app | 3d | video | lab */
+/* category: client | app | 3d | video | design | lab */
 export const projects = [
+  {
+    slug: '3n-lab-design',
+    name: '3N Lab.Design',
+    kind: 'Architecture & design lab website · Kozhikode',
+    category: 'client',
+    pitch: 'Bespoke architecture and interior design lab website in Kozhikode built with raw WebGL2, GSAP, Lenis smooth scroll and a dedicated QR visiting card page.',
+    caseStudy: {
+      title: 'Bespoke architecture lab website with raw WebGL2 & digital QR card',
+      context: 'Architecture and spatial design practice 3N Lab.Design in Kozhikode wanted an editorial digital home showcasing their built works, sketchbooks, material studies, ongoing developments and three founding minds without generic templates.',
+      approach: 'I built a custom Vite + React + TypeScript website with raw WebGL2 atmosphere shaders, GSAP transitions, Lenis smooth scroll, dedicated project chapters (/works, /trace, /what-if, /matter, /in-the-making) and a fast standalone mobile visiting-card page (/card) with one-tap vCard contact save.',
+    },
+    stack: ['React', 'TypeScript', 'WebGL2', 'GSAP', 'Lenis', 'Cloudflare Pages'],
+    points: ['Custom raw WebGL2 & GSAP motion architecture (zero UI libraries)', 'Dedicated chapters for Works, Trace, What If, Matter & In the Making', 'Standalone mobile QR visiting card (/card) with .vcf contact download', 'Optimised responsive imagery & Cloudflare Pages CI deployment'],
+    url: 'https://3nlab-design.pages.dev/',
+    code: 'https://github.com/muhammedrifadkp/3nlab-design',
+    extraLinks: [
+      { label: 'Digital QR visiting card (/card)', href: 'https://3nlab-design.pages.dev/card' },
+      { label: 'Works archive (/works)', href: 'https://3nlab-design.pages.dev/works' },
+    ],
+    tint: '#ece9e2',
+    ...img('3nlab'),
+  },
   {
     slug: 'downtown-3d',
     name: 'Downtown Food Park 3D',
@@ -115,6 +160,23 @@ export const projects = [
     url: 'https://flow.future-energies.com/',
     tint: '#e7edf5',
     ...img('futureflow'),
+  },
+  {
+    slug: 'pontis-flow',
+    name: 'Pontis Flow',
+    kind: 'Solar dealer workflow & subsidy CRM · Kerala',
+    category: 'app',
+    pitch: 'Live solar dealer operations platform for Pontis Energy tracking every customer file from initial onboarding and GPS photos through KSEB approval and subsidy release.',
+    caseStudy: {
+      title: 'End-to-end solar dealer file & subsidy operations PWA',
+      context: 'Pontis Energy works with field dealers across Kerala who submit customer KYC documents, panel serials, rooftop inspection photos and subsidy stages. Managing files across WhatsApp and spreadsheets caused delays and missing paperwork.',
+      approach: 'I built and shipped an edge-hosted React + TypeScript PWA on Cloudflare Workers, D1 and R2 storage with English and Malayalam UI, mobile-number login, role-based admin/dealer workflows, GPS coordinate capture, push-ready notifications and automated file tracking.',
+    },
+    stack: ['React', 'TypeScript', 'Cloudflare Workers', 'Cloudflare D1', 'Cloudflare R2', 'PWA'],
+    points: ['Tracks every solar dealer file from first form to final subsidy', 'Full English & Malayalam interface built for field phones', 'Cloudflare Workers + D1 + R2 edge backend with role access', 'Production & staging environments with automated health checks'],
+    url: 'https://flow.pontisenergy.in/',
+    tint: '#e5edf0',
+    ...img('pontis-flow'),
   },
   {
     slug: 'pontis-shop',
@@ -567,6 +629,25 @@ export const projects = [
     ...img('my-ecommerce'),
   },
   {
+    slug: 'zuditt-ecommerce',
+    name: 'CUTS Fresh Market (Zuditt)',
+    kind: 'Bilingual grocery & butcher e-commerce · Dubai',
+    category: 'client',
+    pitch: 'Bilingual English and Arabic (RTL) 60-minute fresh grocery, butcher meat, seafood and bakery storefront for Dubai with live delivery slot selection and offers.',
+    caseStudy: {
+      title: 'Bilingual 60-minute grocery & butcher e-commerce storefront',
+      context: 'Designed for the Dubai fresh grocery delivery market (Project Cuts for Zuditt), shoppers needed fast category browsing across fruits, vegetables, butcher cuts, seafood and bakery with instant Arabic/English switching and same-day delivery windows.',
+      approach: 'I built a Next.js 15 TypeScript storefront using Tailwind CSS and Radix UI with hydration-safe English & Arabic (RTL) switching, 8 department catalogues, delivery-slot picker, persistent cart, offers hub and order-tracking screens.',
+    },
+    stack: ['Next.js 15', 'TypeScript', 'Tailwind CSS', 'Radix UI', 'English & Arabic RTL'],
+    points: ['Instant English & Arabic (RTL) storefront switching', '8 fresh departments: produce, meat, seafood, dairy & bakery', '60-minute delivery slot picker, persistent cart & offers hub', 'Clean static-export Next.js 15 architecture'],
+    url: null,
+    urlLabel: 'Next.js 15 Storefront · Dubai',
+    code: 'https://github.com/muhammedrifadkp/zuditt-ecomerce',
+    tint: '#e8f0eb',
+    ...img('zuditt-ecommerce'),
+  },
+  {
     slug: 'khoob-cafe-3d',
     name: 'KHOOB Container Cafe 3D',
     kind: 'Interactive photoreal 3D cafe tour · Kerala',
@@ -706,6 +787,184 @@ export const projects = [
     ...img('hook-clips-reels'),
   },
   {
+    slug: 'united-ortho-ai-film',
+    name: 'United Medical Centre: Orthopaedics AI Film',
+    kind: 'Malayalam AI hospital film · Kasaragod',
+    category: 'video',
+    urlLabel: '16:9 Malayalam Doctor AI Film · 58s',
+    video: '/work/videos/united-ortho-ai-film.mp4',
+    videoAspect: '16/9',
+    pitch: 'A 16:9 Malayalam AI department film for United Medical Centre, Kasaragod featuring Dr. Ajmal Abdulla presenting orthopaedic, joint replacement and spine care.',
+    caseStudy: {
+      title: 'Likeness-accurate Malayalam AI doctor department commercial',
+      context: 'United Medical Centre (NABH Certified, Kasaragod) wanted a clear, trustworthy 16:9 Malayalam video introducing their Orthopaedics Department, 11 treated conditions and TKR/THR joint replacement services using the consultant doctor’s exact likeness.',
+      approach: 'I produced a 58-second 16:9 doctor-to-camera AI film preserving Dr. Ajmal Abdulla’s facial identity, paired with clinical callout pills, NABH & hospital brand overlays, natural Malayalam lip-synced speech and mastered HD + WhatsApp deliverables.',
+    },
+    stack: ['AI Video Production', 'Face-Consistent AI', 'Motion Graphics', 'FFmpeg', 'Malayalam VO'],
+    points: ['Identity-consistent AI doctor-to-camera Malayalam delivery', 'Clean on-screen condition checklists & NABH brand lower-thirds', 'Covers TKR/THR joint replacement, trauma & spine care', 'Mastered 16:9 HD & WhatsApp-ready distribution cuts'],
+    url: null,
+    tint: '#e5edf4',
+    ...img('united-ortho-ai-film'),
+  },
+  {
+    slug: 'plotfound-reels',
+    name: 'PlotFound: Real Estate Promo & AI Reels',
+    kind: '3 Malayalam real estate reels · Kozhikode',
+    category: 'video',
+    urlLabel: '9:16 Real Estate Reels Series · 3 Cuts',
+    video: '/work/videos/plotfound-office-reel.mp4',
+    videoAspect: '9/16',
+    videos: [
+      { label: 'Calicut Furnished Office', src: '/work/videos/plotfound-office-reel.mp4', aspect: '9/16', duration: '27s' },
+      { label: 'Mankavu 2,300 sq.ft Space', src: '/work/videos/plotfound-mankavu-reel.mp4', aspect: '9/16', duration: '33s' },
+      { label: 'Ashokapuram Commercial Land', src: '/work/videos/plotfound-ashokapuram-reel.mp4', aspect: '9/16', duration: '35s' },
+    ],
+    pitch: 'A 3-reel 9:16 Malayalam property marketing series for PlotFound in Kozhikode blending AI presenters, animated map pins, property specs and WhatsApp lead CTAs.',
+    caseStudy: {
+      title: 'High-converting Malayalam real estate reels for Kozhikode listings',
+      context: 'Kozhikode property investment brand PlotFound needed scroll-stopping vertical reels to market prime commercial rentals (Calicut town furnished offices, Mankavu 2,300 sq.ft commercial space) and commercial land sales in Ashokapuram.',
+      approach: 'I produced three cohesive 9:16 reels locked to PlotFound’s deep emerald and gold identity—combining AI spokesperson segments, custom OpenStreetMap location zoom graphics, Malayalam voiceover, word-timed captions and direct WhatsApp callouts.',
+    },
+    stack: ['AI Video & Presenter', 'Remotion / Motion Graphics', 'Malayalam Captions', 'FFmpeg'],
+    points: ['3 tailored property reels: Calicut Office, Mankavu & Ashokapuram', 'Animated Kozhikode map callouts & verified-listing spec cards', 'Consistent deep emerald & gold PlotFound brand system', 'Mastered for Instagram Reels & WhatsApp client forwarding'],
+    url: null,
+    tint: '#e3ece7',
+    ...img('plotfound-reels'),
+  },
+  {
+    slug: 'paramparaa-dhotis-promo',
+    name: 'Paramparaa Dhotis: Showroom Promo Film',
+    kind: 'Showroom inauguration promo · Chennai',
+    category: 'video',
+    urlLabel: '16:9 Beat-Synced Showroom Promo · 41s',
+    video: '/work/videos/paramparaa-dhotis-promo.mp4',
+    videoAspect: '16/9',
+    pitch: 'A 41-second beat-synced 16:9 grand-opening showroom film for Paramparaa Dhotis Signature in Anna Nagar, Chennai edited from a single continuous walkthrough take.',
+    caseStudy: {
+      title: 'Transforming one raw showroom walkthrough into a beat-synced promo',
+      context: 'Paramparaa Dhotis Signature opened a heritage kasavu and silk dhoti showroom in Anna Nagar, Chennai and provided one 4-minute continuous phone walkthrough shot during inauguration.',
+      approach: 'I segmented the single 60fps master take into 30+ curated interior, product, Athangudi tile and brass-lamp shots, layered beat-synced speed ramps, custom object cut-out transitions and brand logo reveals into a tight 41-second commercial cut.',
+    },
+    stack: ['FFmpeg', 'Speed Ramping', 'Object Cut-Out Transitions', 'Color Grading', 'Sound Design'],
+    points: ['Crafted from a single 4-minute 60fps raw walkthrough take', 'Beat-synced pacing with smooth object cut-out transitions', 'Highlights kasavu dhotis, silk gift boxes & heritage interiors', 'Mastered 16:9 showroom launch promo ready for social & screens'],
+    url: null,
+    tint: '#f3ece2',
+    ...img('paramparaa-dhotis-promo'),
+  },
+  {
+    slug: 'better-interiors-reels',
+    name: 'Better Interiors & Exteriors: Showcase Reels',
+    kind: '2 interior design showcase reels · Kozhikode',
+    category: 'video',
+    urlLabel: '9:16 Interior Showcase Reels · 2 Cuts',
+    video: '/work/videos/better-interiors-reel.mp4',
+    videoAspect: '9/16',
+    videos: [
+      { label: 'Beat-Synced Interior Reel', src: '/work/videos/better-interiors-reel.mp4', aspect: '9/16', duration: '28s' },
+      { label: 'Full Home Walkthrough Reel', src: '/work/videos/better-interiors-walkthrough.mp4', aspect: '9/16', duration: '36s' },
+    ],
+    pitch: 'Two 9:16 architectural interior showcase and full-home walkthrough reels for Better Interiors & Exteriors in Theekkuni, Kozhikode with beat-locked cuts and 3D logo outros.',
+    caseStudy: {
+      title: 'Beat-locked home interior showcase & walkthrough reels',
+      context: 'Better Interiors & Exteriors in Theekkuni, Kozhikode sent raw WhatsApp phone clips of a newly completed residential interior project and wanted polished, high-retention Instagram Reels matching luxury architecture accounts.',
+      approach: 'I stabilised, color-matched and edited 30+ room clips (foyer, pendant staircase, dining cove lighting, modular kitchen and living area) into two distinct 9:16 cuts—a snappy 28s beat-synced highlight reel and a 36s guided home walkthrough ending on their metallic 3D brand card.',
+    },
+    stack: ['FFmpeg', 'Beat-Synced Editing', 'Color Matching', 'Stabilization', 'Instagram Reels'],
+    points: ['2 complete 9:16 deliverables: 28s Highlight & 36s Walkthrough', 'Color-matched phone footage across lighting & monochrome beats', 'Clean 3D metallic Better Interiors watermark & contact end card', 'Optimised for Instagram Reels retention & WhatsApp sharing'],
+    url: null,
+    tint: '#eceae6',
+    ...img('better-interiors-reels'),
+  },
+  {
+    slug: 'zairo-solar-reels-series',
+    name: 'Zairo Green Energy: Solar Reels Series',
+    kind: 'Viral Malayalam solar reels · Kozhikode',
+    category: 'video',
+    urlLabel: '9:16 Malayalam Solar Reels · 2 Cuts',
+    video: '/work/videos/zairo-3-mistakes-reel.mp4',
+    videoAspect: '9/16',
+    videos: [
+      { label: '3 Solar Mistakes (Viral Guide)', src: '/work/videos/zairo-3-mistakes-reel.mp4', aspect: '9/16', duration: '49s' },
+      { label: 'Customer Rescue Story', src: '/work/videos/zairo-customer-rescue-reel.mp4', aspect: '9/16', duration: '29s' },
+    ],
+    pitch: 'Two high-retention 9:16 Malayalam solar marketing reels for Zairo Green Energy: an educational "3 Solar Mistakes" guide and a real before/after customer rescue story.',
+    caseStudy: {
+      title: 'Educational & storytelling Malayalam reels for rooftop solar leads',
+      context: 'Following the success of their subsidy explainer, Zairo Green Energy in Kozhikode wanted follow-up Instagram Reels that drive saves, comments and local trust—both educating homeowners on sizing/shadow/DCR rules and showing real field rescue work.',
+      approach: 'For "3 Mistakes Before Installing Solar", I paired rooftop footage and 2.5D parallax visuals with ElevenLabs Malayalam narration, a custom 111 BPM synced music bed and karaoke captions. For the Customer Rescue reel, I synced multi-track iPhone 4K footage and field audio into a punchy before/after trust story.',
+    },
+    stack: ['FFmpeg', 'ElevenLabs Malayalam VO', 'Karaoke Captions', 'Audio Sync', 'Motion Graphics'],
+    points: ['"3 Solar Mistakes" viral hook with Share & KSEB-bill Comment CTAs', 'Multi-track iPhone 4K & lapel-audio sync on the rescue story reel', 'Original 111 BPM synced BGM & clean Malayalam typography', 'Built to convert Kozhikode & Kerala homeowners on Instagram'],
+    url: null,
+    tint: '#e2ede6',
+    ...img('zairo-solar-reels-series'),
+  },
+  {
+    slug: 'cafe-pos-explainer',
+    name: 'Cafe POS: Animated Workflow Film',
+    kind: 'Malayalam 2D software explainer · Kerala',
+    category: 'video',
+    urlLabel: '16:9 2D Animated Explainer · 98s',
+    video: '/work/videos/cafe-pos-explainer.mp4',
+    videoAspect: '16/9',
+    pitch: 'A 98-second 16:9 2D animated Malayalam voiceover explainer showing how a local-WiFi cafe POS connects counter tablets, kitchen screens and thermal bill printers offline.',
+    caseStudy: {
+      title: '2D animated Malayalam product walkthrough for cafe owners',
+      context: 'Before building a custom offline-first billing and KOT system for a Kerala cafe, the founders needed a crystal-clear visual explanation of how orders flow between counter tablets, kitchen displays, dynamic UPI QR bills and the shop PC without internet dependency.',
+      approach: 'I scripted 11 clean architectural diagram scenes, animated the entire device-to-device data flow in 1080p, and mastered a warm Malayalam narration track so non-technical cafe owners and staff understand the entire POS workflow in under two minutes.',
+    },
+    stack: ['2D Motion Graphics', 'Malayalam Voiceover', 'Product Storytelling', 'FFmpeg'],
+    points: ['11 illustrated workflow scenes covering billing, KOT & UPI QR', 'Natural Malayalam voiceover with clean English UI labels', 'Explains offline local-WiFi PC + tablet architecture clearly', 'Used directly in client proposals & staff onboarding'],
+    url: null,
+    tint: '#e8efe9',
+    ...img('cafe-pos-explainer'),
+  },
+  {
+    slug: 'plotfound-posters',
+    name: 'PlotFound: Real Estate Poster Campaign',
+    kind: 'Bilingual ad posters & brand kit · Kozhikode',
+    category: 'design',
+    urlLabel: 'IG 4:5 Ad Posters · 2 Editions',
+    gallery: [
+      { label: 'Commercial Rental Poster — Sq.Ft Spec Edition (4:5)', src: `/work/plotfound-poster-1.webp?${ASSET_VER}` },
+      { label: 'Commercial Rental Poster — Editorial Headline Edition (4:5)', src: `/work/plotfound-poster-2.webp?${ASSET_VER}` },
+    ],
+    pitch: 'High-impact Malayalam and English 4:5 Instagram and WhatsApp ad posters for PlotFound showcasing furnished plug-and-play commercial office spaces in Calicut.',
+    caseStudy: {
+      title: 'Bilingual Malayalam & English real estate ad posters',
+      context: 'PlotFound needed luxury commercial real estate creatives for Instagram and WhatsApp broadcasts that feel architectural rather than cluttered classified ads, while keeping the Malayalam hook and phone CTA instantly legible on mobile.',
+      approach: 'I developed a deep emerald and brushed-gold brand kit with blueprint grid textures, twilight architectural photography, bold Malayalam display typography ("കോഴിക്കോട് ഒരു പുതിയ അഡ്രസ് ആയാലോ...?") and clean specification callouts across two A/B campaign variants.',
+    },
+    stack: ['Brand Design', 'Malayalam Typography', 'Social Ad Creatives', 'Art Direction'],
+    points: ['Bilingual Malayalam headline + crisp English spec hierarchy', 'Deep emerald & brushed-gold luxury architectural brand system', 'Sized 4:5 (1080×1350) for maximum Instagram feed real estate', 'Delivered with reusable brand kit & transparent lockup logos'],
+    url: null,
+    tint: '#e3ece7',
+    ...img('plotfound-posters'),
+  },
+  {
+    slug: 'zairo-posters',
+    name: 'Zairo Green Energy: Solar Promo Posters',
+    kind: 'Print & digital poster suite · Kozhikode',
+    category: 'design',
+    urlLabel: '3 Print & Social Posters · Malayalam',
+    gallery: [
+      { label: 'Evening Switch Edition (4:5 Social & Print)', src: `/work/zairo-poster-1.webp?${ASSET_VER}` },
+      { label: 'Minimal Sunlit Switch Edition (A3 Print + 3mm Bleed)', src: `/work/zairo-poster-2.webp?${ASSET_VER}` },
+      { label: 'Kerala Solar Home Daylight Edition (Print & Digital)', src: `/work/zairo-poster-3.webp?${ASSET_VER}` },
+    ],
+    pitch: 'A three-poster Malayalam print and digital campaign for Zairo Green Energy ("ഇനി ധൈര്യത്തിൽ സ്വിച്ച് ഇടാം.") spanning dark evening hero, minimal editorial and Kerala rooftop concepts.',
+    caseStudy: {
+      title: 'Three-direction Malayalam solar print & social poster suite',
+      context: 'Zairo Green Energy in Kozhikode wanted print-ready and Instagram-ready brand posters highlighting worry-free solar electricity ("Switch on with confidence") for Kerala homeowners.',
+      approach: 'I designed three distinct visual directions around the same memorable Malayalam hook: a moody forest-green dusk home with tactile switch hero, a minimalist sunlit wall editorial concept exported with 3mm print bleed, and a bright traditional Kerala home solar showcase.',
+    },
+    stack: ['Print & Poster Design', 'Malayalam Typography', 'Art Direction', '3mm Bleed PDF'],
+    points: ['3 distinct campaign concepts around one memorable Malayalam hook', 'Print-ready high-res A3 PDFs with 3mm bleed & social PNGs', 'Clean Waaree/Havells partner credits & Kozhikode contact footer', 'Balances minimal editorial craft with high-converting local clarity'],
+    url: null,
+    tint: '#e6eee7',
+    ...img('zairo-posters'),
+  },
+  {
     slug: 'nasiha',
     name: 'Nasiha Sara',
     kind: 'Portfolio for an architectural designer',
@@ -739,25 +998,26 @@ export const categories = [
   { id: 'app', label: 'Web apps' },
   { id: '3d', label: '3D & interactive' },
   { id: 'video', label: 'Video & AI films' },
+  { id: 'design', label: 'Posters & brand' },
   { id: 'lab', label: 'Experiments' },
 ]
 
 /* the three that play on the workstation screen */
-export const onScreen = ['pixel-conversions', 'zhm-real-estate', 'ag-star']
+export const onScreen = ['3n-lab-design', 'pixel-conversions', 'zhm-real-estate']
 export const bySlug = Object.fromEntries(projects.map((p) => [p.slug, p]))
 
 export const services = [
   {
     name: 'Business websites',
-    text: 'Fast, search-ready sites for clinics, agencies, real estate and service companies, with enquiries going straight to WhatsApp or email.',
+    text: 'Fast, search-ready sites for architecture labs, clinics, agencies, real estate and service companies, with enquiries going straight to WhatsApp or email.',
   },
   {
     name: 'Online stores',
-    text: 'Catalogues, filters, B2B dealer pricing, carts and checkout, from a boutique storefront to a custom product finder.',
+    text: 'Catalogues, filters, bilingual English/Arabic RTL storefronts, B2B dealer GST pricing, carts and checkout built on Next.js, Shopify or Cloudflare edge.',
   },
   {
     name: 'Web apps & CRMs',
-    text: 'Logins, roles, dashboards, PDF quotations and APIs on React, Next.js, Node.js and Cloudflare Workers.',
+    text: 'Installable PWAs, role-based solar and business CRMs, PDF quotation builders and edge APIs on React, Next.js, Hono, Node.js and Cloudflare Workers.',
   },
   {
     name: 'Interactive 3D & visuals',
@@ -765,11 +1025,11 @@ export const services = [
   },
   {
     name: 'AI ad films & commercials',
-    text: 'Cinematic 16:9 Malayalam and English AI brand films built with Google Flow (Veo), voiceovers, custom music and subtitles.',
+    text: 'Cinematic 16:9 Malayalam and English AI brand & hospital films built with Google Flow (Veo), identity-consistent presenters, voiceovers, music and subtitles.',
   },
   {
-    name: 'Video editing & reels',
-    text: 'Color-graded 9:16 client reels, Remotion motion-graphics explainers, and high-retention Shorts and Reels with Malayalam captions.',
+    name: 'Video editing, reels & posters',
+    text: 'Beat-synced 9:16 Instagram Reels, Remotion motion-graphics explainers, Malayalam captioned Shorts, and high-impact bilingual print & social ad posters.',
   },
 ]
 
@@ -811,11 +1071,11 @@ export const education = [
 ]
 
 export const skills = [
-  { group: 'Front end', items: ['React', 'Next.js', 'JavaScript', 'TypeScript', 'Tailwind CSS', 'Astro'] },
-  { group: 'Back end & edge', items: ['Node.js', 'Express', 'Hono', 'Cloudflare Workers & D1', 'MongoDB', 'REST APIs'] },
-  { group: '3D & architectural', items: ['Three.js', 'React Three Fiber', 'Blender 5 & Cycles', 'GLB Optimization', 'GSAP'] },
-  { group: 'Video & AI films', items: ['Google Flow (Veo)', 'Remotion', 'FFmpeg', 'HLG Color Grading', 'Malayalam Captions & Mastering'] },
-  { group: 'Shipping', items: ['Git and GitHub', 'Vercel & Cloudflare Pages', 'Technical SEO', 'Shopify'] },
+  { group: 'Front end', items: ['React', 'Next.js 15', 'JavaScript', 'TypeScript', 'Tailwind CSS', 'Astro', 'GSAP & Lenis'] },
+  { group: 'Back end & edge', items: ['Node.js', 'Express', 'Hono', 'Cloudflare Workers, D1 & R2', 'MongoDB', 'REST APIs'] },
+  { group: '3D & architectural', items: ['Three.js & WebGL2', 'React Three Fiber', 'Blender 5 & Cycles', 'GLB Optimization'] },
+  { group: 'Video, AI films & posters', items: ['Google Flow (Veo)', 'Remotion', 'FFmpeg', 'HLG Color Grading', 'Malayalam Captions & Posters'] },
+  { group: 'Shipping & growth', items: ['Git and GitHub', 'Vercel & Cloudflare Pages', 'Technical SEO & GEO', 'Google Business Profile', 'Shopify'] },
 ]
 
 /* how a project goes, in the order it happens */
@@ -855,9 +1115,13 @@ export const clientLogos = [
   { id: 'ztoiq', name: 'Ztoiq', src: '/logos/ztoiq.webp', width: 194, height: 140, fit: 'mark', slug: 'ztoiq' },
   { id: 'future-eyes', name: 'Future Eyes', src: '/logos/future-eyes.webp', width: 353, height: 140, fit: 'wide', slug: 'future-eyes' },
   { id: 'royal-fly', name: 'Royal Fly Migration', src: '/logos/royal-fly.webp', width: 155, height: 140, fit: 'mark', slug: 'royal-fly' },
-  { id: '3n-lab-design', name: '3N LAB.DESIGN', src: '/logos/3n-lab-design.webp', width: 264, height: 120, fit: 'mark', slug: 'downtown-3d' },
+  { id: '3n-lab-design', name: '3N LAB.DESIGN', src: '/logos/3n-lab-design.webp', width: 264, height: 120, fit: 'mark', slug: '3n-lab-design' },
+  { id: 'plotfound', name: 'PlotFound', src: '/logos/plotfound.webp', width: 360, height: 52, fit: 'wide', slug: 'plotfound-reels' },
+  { id: 'united-medical', name: 'United Medical Centre', src: '/logos/united-medical.webp', width: 132, height: 140, fit: 'mark', slug: 'united-ortho-ai-film' },
   // Row 2 (glides right)
   { id: 'downtown', name: 'Downtown Food Park', src: '/logos/downtown.webp', width: 360, height: 140, fit: 'wide', slug: 'downtown-3d' },
+  { id: 'better-interiors', name: 'Better Interiors & Exteriors', src: '/logos/better-interiors.webp', width: 226, height: 140, fit: 'mark', slug: 'better-interiors-reels' },
+  { id: 'paramparaa-dhotis', name: 'Paramparaa Dhotis', src: '/logos/paramparaa-dhotis.webp', width: 140, height: 140, fit: 'mark', slug: 'paramparaa-dhotis-promo' },
   { id: 'future-energies', name: 'Future Energies', src: '/logos/future-energies.webp', width: 360, height: 83, fit: 'wide', slug: 'future-energies-proposal' },
   { id: 'live-mobile', name: 'Live Mobile', src: '/logos/live-mobile.webp', width: 140, height: 140, fit: 'mark', slug: 'live-mobile' },
   { id: 'zuditt', name: 'Zuditt AI', src: '/logos/zuditt.webp', width: 360, height: 104, fit: 'wide', slug: 'zuditt' },
@@ -872,13 +1136,13 @@ export const clientLogos = [
   { id: 'r7-visuals', name: 'R7 Visuals', src: '/logos/r7-visuals.webp', width: 84, height: 140, fit: 'mark', slug: 'r7-visuals' },
 ]
 
-/* Client & Google Reviews — paste your Google Business Profile review link and real Google reviews once live. */
+/* Client & Google Reviews — connected to verified Google Business Profile. */
 export const googleReviews = {
-  // Replace `null` with your Google Business Profile direct review URL (e.g. 'https://g.page/r/YOUR_CODE/review')
-  profileUrl: null,
+  profileUrl: 'https://g.page/r/CQ0Jzg9BUqbVEBM/review',
+  mapsUrl: 'https://www.google.com/maps/place/Muhammed+Rifad+-+Web+Developer+%26+Designer/data=!4m2!3m1!1s0x0:0xd5a652410fce090d',
   verifiedOnGoogle: false,
   rating: '5.0',
-  summary: 'Built for businesses across Kozhikode, Kerala and the UAE.',
+  summary: 'Built for businesses across Kozhikode, Kerala, India, UAE and Qatar.',
 }
 
 export const clientReviews = [
@@ -921,13 +1185,13 @@ export const clientReviews = [
 ]
 
 export const faqs = [
-  { q: 'What do you build?', a: 'Business websites, online stores and custom web apps — plus interactive 3D architectural web explorers, Blender 3D renders, Malayalam & English AI ad films, and cinematic Reels/Shorts editing.' },
-  { q: 'Do you also make AI ad films, video edits and 3D tours?', a: 'Yes. Alongside web development, I create 16:9 Malayalam and English AI commercials (Google Flow / Veo), color-graded client reels, Remotion motion-graphics explainers, interactive Three.js 3D explorers and Blender Cycles renders.' },
-  { q: 'Do you work with local businesses in Kozhikode (Calicut)?', a: 'Yes. Based in Kozhikode (Calicut), I build websites, e-commerce stores, 3D showcases and video ads for clinics, architecture studios, shops and brands across Kerala, India and the UAE.' },
-  { q: 'How long does a project take?', a: 'Video edits and AI ad films usually take 3 to 7 days. Interactive 3D concept tours and business websites take 1 to 4 weeks, and larger web apps take 1 to 3 months.' },
-  { q: 'Do you look after the site after launch?', a: 'Yes. I offer ongoing maintenance and support, so updates, fixes, new pages and fresh promo reels are covered after launch.' },
-  { q: 'What does a website, 3D tour or video cost?', a: 'Every project is priced on its scope. Tell me whether you need a website, 3D architectural tour, AI commercial or reel package, and I send a clear plan with pricing before work starts.' },
-  { q: 'Which technologies and tools do you use?', a: 'Next.js, React, Node.js, Cloudflare Workers, MongoDB and Shopify for web; Three.js and Blender 5 Cycles for 3D; and Google Flow (Veo), Remotion and FFmpeg for AI films and video editing.' },
-  { q: 'Where are you based, and who do you work with?', a: 'I am based in Kozhikode (Calicut), Kerala, India, and work with businesses in Kozhikode, across Kerala, India, Qatar and the UAE (Dubai, Abu Dhabi and Sharjah).' },
+  { q: 'What do you build?', a: 'Business websites, bilingual e-commerce stores and custom CRM web apps — plus interactive 3D architectural web explorers, Blender 3D renders, Malayalam & English AI ad films, Instagram Reels and brand ad posters.' },
+  { q: 'Do you also make AI ad films, video edits and brand posters?', a: 'Yes. Alongside web development, I produce 16:9 Malayalam and English AI commercials (Google Flow / Veo), beat-synced showroom and interior reels, Remotion motion-graphics explainers, interactive Three.js 3D tours, and bilingual print & social ad posters.' },
+  { q: 'Do you work with local businesses in Kozhikode (Calicut)?', a: 'Yes. Based in Kozhikode (Calicut), I build websites, e-commerce stores, 3D showcases, video ads and poster campaigns for architecture labs, clinics, real estate brands, solar companies and shops across Kerala, India, Qatar and the UAE.' },
+  { q: 'How long does a project take?', a: 'Ad posters take 1 to 3 days. Video edits and AI ad films usually take 3 to 7 days. Interactive 3D tours and business websites take 1 to 4 weeks, and custom web apps/CRMs take 1 to 3 months.' },
+  { q: 'Do you look after the site after launch?', a: 'Yes. I offer ongoing maintenance and support, so updates, fixes, new pages, SEO updates and fresh promo reels or posters are covered after launch.' },
+  { q: 'What does a website, 3D tour, video or poster cost?', a: 'Every project is priced on its scope. Tell me whether you need a website, web app, 3D architectural tour, AI commercial, reel package or poster campaign, and I send a clear plan with pricing before work starts.' },
+  { q: 'Which technologies and tools do you use?', a: 'Next.js 15, React, TypeScript, Hono, Node.js, Cloudflare Workers/D1/R2, MongoDB and Shopify for web; Three.js, WebGL2 and Blender 5 Cycles for 3D; and Google Flow (Veo), Remotion and FFmpeg for AI films, reels and brand visuals.' },
+  { q: 'Where are you based, and who do you work with?', a: 'I am based in Theekkuni, Cherapuram, Kozhikode, Kerala 673507, India (verified on Google Business Profile), and work with businesses in Kozhikode, Vadakara, Kuttiady, Nadapuram, Kasaragod, Thrissur, Kochi, Chennai, across India, Qatar and the UAE (Dubai, Abu Dhabi and Sharjah).' },
   { q: 'How do we start?', a: 'Send a message on WhatsApp or by email with what you have in mind. We set up a short call and I come back with a plan and a price.' },
 ]

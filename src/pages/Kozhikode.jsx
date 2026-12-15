@@ -7,14 +7,15 @@ import Faq from '../sections/Faq'
 import ContactBand from '../sections/ContactBand'
 import './Kozhikode.css'
 
-const localProof = ['downtown-3d', 'live-mobile', 'nre-ai-film', 'future-flow', 'rasdent', 'pontis-shop'].map((s) => bySlug[s])
+const localProof = ['3n-lab-design', 'downtown-3d', 'pontis-flow', 'plotfound-reels', 'live-mobile', 'plotfound-posters'].map((s) => bySlug[s])
 
 const serviceAreas = [
+  'Theekkuni & Cherapuram',
+  'Kuttiady & Nadapuram',
+  'Vadakara',
   'Mavoor Road & RP Mall',
   'Nadakkavu & Calicut Beach',
   'UL CyberPark & Govt Cyberpark',
-  'Vadakara',
-  'Kuttiady',
   'Quilandy & Balussery',
   'Thamarassery & Feroke',
   'Malappuram & Kannur',
@@ -53,10 +54,10 @@ const offerings = [
   },
   {
     num: '05',
-    title: 'AI ad films & video editing (Reels / Shorts)',
-    when: '3 – 7 days',
-    text: '16:9 Malayalam and English AI brand commercials (Google Flow / Veo), color-graded client reels, Remotion motion-graphics explainers and high-retention short-form edits.',
-    tags: ['AI Ad Films', 'Remotion & Reels', 'Malayalam Captions'],
+    title: 'AI ad films, Reels & brand ad posters',
+    when: '1 – 7 days',
+    text: '16:9 Malayalam and English AI brand & hospital commercials (Google Flow / Veo), beat-synced showroom and interior reels, Remotion motion-graphics explainers and bilingual print/social ad posters.',
+    tags: ['AI Ad Films', 'Instagram Reels', 'Brand Posters'],
   },
   {
     num: '06',
@@ -78,7 +79,7 @@ const reasons = [
   },
   {
     title: 'Proven across Kozhikode, Kerala and the Gulf',
-    text: 'Explore live work built for Live Mobile in Kozhikode, Rasdent in Kuttiady, Future Energies & Pontis in Vadakara, and clients in Dubai, Sharjah and Qatar.',
+    text: 'Explore live work built for 3N Lab.Design, PlotFound, Zairo Green Energy, Better Interiors, Live Mobile, Rasdent, Future Energies & Pontis in Kozhikode, plus brands in Chennai, Dubai, Sharjah and Qatar.',
   },
   {
     title: 'Clear scope and ongoing support',
@@ -123,8 +124,12 @@ export default function Kozhikode() {
               <dd>{profile.name}</dd>
             </div>
             <div>
+              <dt className="muted t-small">Location</dt>
+              <dd>{profile.address.formatted}</dd>
+            </div>
+            <div>
               <dt className="muted t-small">Service area</dt>
-              <dd>Kozhikode, Kerala, India &amp; UAE</dd>
+              <dd>Kozhikode, Kerala, India, UAE &amp; Qatar</dd>
             </div>
             <div>
               <dt className="muted t-small">Core stack</dt>
@@ -136,6 +141,7 @@ export default function Kozhikode() {
             </div>
           </dl>
           <div className="kzk-card-foot">
+            <a className="link" href={profile.mapsUrl} target="_blank" rel="noreferrer">Google Maps <ArrowUpRight aria-hidden="true" /></a>
             <a className="link" href={profile.phoneHref}>Call {profile.phone}</a>
             <TLink className="link" to="/contact">Project form <ArrowRight aria-hidden="true" /></TLink>
           </div>

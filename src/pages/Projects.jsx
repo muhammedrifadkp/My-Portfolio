@@ -7,7 +7,7 @@ import ContactBand from '../sections/ContactBand'
 import { triggerHaptic } from '../utils/haptics'
 import './Projects.css'
 
-const featuredSlugs = ['downtown-3d', 'live-mobile', 'nre-ai-film', 'future-flow', 'pontis-shop', 'wintouch-ai-ad']
+const featuredSlugs = ['3n-lab-design', 'downtown-3d', 'pontis-flow', 'nre-ai-film', 'plotfound-reels', 'plotfound-posters']
 const featured = featuredSlugs.map((s) => bySlug[s]).filter(Boolean)
 
 function FeaturedCard({ p, index, wide = false }) {
@@ -149,7 +149,7 @@ export default function Projects() {
           <div className="work-hero-title" data-stagger="70">
             <h1 className="t-display" data-reveal>Work.</h1>
             <p className="t-statement work-intro" data-reveal>
-              {projects.length} websites, web apps, interactive 3D explorers, AI ad films and video edits shipped across Kozhikode, Kerala, India, the UAE and Qatar.
+              {projects.length} websites, web apps, interactive 3D explorers, AI ad films, reels and poster campaigns shipped across Kozhikode, Kerala, India, the UAE and Qatar.
             </p>
           </div>
 
@@ -160,7 +160,7 @@ export default function Projects() {
             </div>
             <div>
               <dt className="t-small muted">Disciplines</dt>
-              <dd>Web · 3D · Video</dd>
+              <dd>Web · 3D · Video · Design</dd>
             </div>
             <div>
               <dt className="t-small muted">Markets</dt>
@@ -190,7 +190,7 @@ export default function Projects() {
             <p className="muted" aria-live="polite">
               {type !== 'all' || query.trim()
                 ? `Showing ${filtered.length} of ${archivePool.length} archive builds.`
-                : `Every other website, web app, 3D explorer, AI film and video reel (${archivePool.length} more builds).`}
+                : `Every other website, web app, 3D explorer, AI film, reel and poster campaign (${archivePool.length} more builds).`}
             </p>
           </div>
 
@@ -299,6 +299,9 @@ export default function Projects() {
                     )}
                     {p.category === '3d' && !p.video && (
                       <span className="wcard-badge" aria-hidden="true">3D</span>
+                    )}
+                    {p.category === 'design' && !p.video && (
+                      <span className="wcard-badge" aria-hidden="true">Posters</span>
                     )}
                   </div>
                 </TLink>

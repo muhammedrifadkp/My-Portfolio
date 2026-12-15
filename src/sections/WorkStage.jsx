@@ -135,7 +135,7 @@ export default function WorkStage() {
           </h1>
           <div className="hero-foot">
             <p className="hero-lede">
-              Freelance web developer, 3D creator &amp; AI video producer in {profile.city}. Fast websites, interactive 3D tours, AI ad films and reels for brands in Kerala and the UAE.
+              Freelance web developer, 3D creator &amp; AI video producer in {profile.city}. Fast websites, web apps, interactive 3D tours, AI ad films, reels and ad posters for brands in Kerala, India, UAE &amp; Qatar.
             </p>
             <div className="hero-actions">
               <a href="#work" className="btn btn-primary" tabIndex={heroTab} onClick={() => triggerHaptic('light')}>

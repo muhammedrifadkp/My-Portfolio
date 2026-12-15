@@ -16,7 +16,7 @@ if (!template.includes('<!--seo-->') || !template.includes('<!--app-html-->')) {
   throw new Error('Prerendering requires a fresh Vite build. Run npm run build.')
 }
 const manifest = JSON.parse(fs.readFileSync(path.join(dist, '.vite/manifest.json'), 'utf8'))
-const { site, profile, projects, clientLogos, services, faqs, process: steps, experience, education, skills } = data
+const { site, profile, projects, clientLogos, googleReviews, services, faqs, process: steps, experience, education, skills } = data
 
 /* the JS a page needs, so the browser can fetch it alongside the entry */
 const pageFile = { home: 'Home', kozhikode: 'Kozhikode', projects: 'Projects', project: 'Project', about: 'About', contact: 'Contact', ai: 'AI', notfound: 'NotFound' }
@@ -90,15 +90,19 @@ const projectLine = (p) => `- [${p.name}](${site.url}/projects/${p.slug}): ${p.k
 const caseDetails = (p) => p.caseStudy ? `\n- Context: ${p.caseStudy.context}\n- What Rifad built: ${p.caseStudy.approach}` : ''
 const llms = `# ${profile.name} (${site.name})
 
-> ${profile.name} is a freelance full-stack web developer, interactive 3D creator and AI video producer based in ${profile.city}, India. He builds fast websites, online stores, custom web apps, Three.js interactive 3D architectural tours, Blender 5 Cycles visuals, Malayalam & English AI ad films and video reels for businesses in India, the UAE and Qatar. This is his portfolio: ${site.url}
+> ${profile.name} is a freelance full-stack web developer, interactive 3D creator, AI video producer and brand poster designer based in ${profile.city}, India (verified Google Business Profile: "Muhammed Rifad - Web Developer & Designer"). He builds fast websites, bilingual online stores, custom CRM web apps, Three.js & WebGL2 interactive 3D architectural tours, Blender 5 Cycles visuals, Malayalam & English AI ad films, Instagram Reels and bilingual print/social ad posters for businesses in Kerala, India, the UAE and Qatar. Portfolio: ${site.url}
 
 ## Key facts
 
-- Name: ${profile.name} (also known as Rifad)
-- Role: Freelance full-stack web developer, 3D creator, AI video producer and IT teacher
-- Location: Calicut (Kozhikode), Kerala, India. Works remotely with clients in the UAE (Dubai, Abu Dhabi, Sharjah), Qatar and across India
+- Name: ${profile.name} (also known as Rifad, Rifad KP)
+- Business Profile Name: Muhammed Rifad - Web Developer & Designer
+- Role: ${profile.role} & IT teacher
+- Location: ${profile.address.formatted}, India (Plus Code ${profile.address.plusCode}; coordinates ${site.geo.lat}, ${site.geo.lng}). Works locally in Theekkuni, Cherapuram, Kuttiady, Vadakara, Nadapuram, Kozhikode, Malappuram, Kannur, Thrissur, Kasaragod, Kochi and Chennai, and remotely with clients in the UAE (Dubai, Abu Dhabi, Sharjah) and Qatar (Doha)
+- Direct Google Maps Location: ${profile.mapsUrl}
 - Education: Bachelor of Computer Applications, Yenepoya University, Mangaluru (2021 to 2024)
 - Contact: WhatsApp or phone ${profile.phone}, email ${profile.email}
+- Google Business Profile (Maps): ${googleReviews.mapsUrl}
+- Google Review Link: ${googleReviews.profileUrl}
 - Profiles: ${profile.socials.map((s) => `${s.label} ${s.href}`).join(', ')}
 - Projects shown: ${projects.length}
 - Client brands featured: ${clientLogos.map((c) => c.name).join(', ')}

@@ -1,18 +1,19 @@
 import { useEffect, useRef, useState } from 'react'
-import { Mail, Phone } from 'lucide-react'
+import { ArrowUpRight, Mail, MapPin, Phone } from 'lucide-react'
 import LocalTime from '../components/LocalTime'
 import { WhatsAppIcon } from '../components/Icons'
 import Faq from '../sections/Faq'
-import { profile, waLink } from '../data/site'
+import { googleReviews, profile, waLink } from '../data/site'
 import './Contact.css'
 
-const topics = ['Website', 'Web app / Store', '3D Tour / Render', 'AI Ad Film', 'Video / Reels']
+const topics = ['Website', 'Web app / CRM', '3D Tour / Render', 'AI Ad Film', 'Video / Reels', 'Brand Posters']
 const empty = { name: '', reach: '', topic: 'Website', message: '' }
 
 export default function Contact() {
   const [form, setForm] = useState(empty)
   const [errors, setErrors] = useState({})
   const [sent, setSent] = useState(null)
+  const [mapMode, setMapMode] = useState('map')
   const nameRef = useRef(null)
   const reachRef = useRef(null)
   const msgRef = useRef(null)
@@ -68,7 +69,7 @@ export default function Contact() {
         <div className="contact-copy" data-stagger="90">
           <h1 id="contact-title" className="t-display" data-reveal>Let’s talk.</h1>
           <p className="t-statement" data-reveal>
-            Tell me about your business — website, web app, interactive 3D tour, AI ad film or video reels. I’ll come back with a plan and a price.
+            Tell me about your business — website, web app, interactive 3D tour, AI ad film, video reels or brand posters. I’ll come back with a plan and a price.
           </p>
           <div className="contact-ways" data-reveal>
             <a className="btn btn-primary" href={waLink('Hi Rifad, I would like to talk about a project (website / 3D / video).')} target="_blank" rel="noreferrer">
@@ -148,6 +149,75 @@ export default function Contact() {
             {sent === 'mail' && 'Your email app opened with the message. Press send there and I’ll reply.'}
           </p>
         </form>
+      </section>
+
+      <section className="contact-loc wrap section" aria-labelledby="loc-title">
+        <div className="contact-loc-head" data-stagger="70">
+          <h2 id="loc-title" className="t-h2" data-reveal>Find me in Kozhikode.</h2>
+          <p className="contact-note" data-reveal>
+            Based in {profile.address.formatted}. Meet in person across Kozhikode district or work remotely from anywhere in India, the UAE and Qatar.
+          </p>
+          <dl className="contact-loc-meta glass" data-reveal>
+            <div>
+              <dt className="t-small muted">Address</dt>
+              <dd>{profile.address.formatted}</dd>
+            </div>
+            <div>
+              <dt className="t-small muted">Plus Code</dt>
+              <dd className="tabular">{profile.address.plusCode}</dd>
+            </div>
+            <div>
+              <dt className="t-small muted">Hours</dt>
+              <dd>Open 24 hours · Mon – Sun</dd>
+            </div>
+          </dl>
+          <div className="contact-loc-actions" data-reveal>
+            <a className="btn btn-primary btn-small" href={profile.mapsUrl} target="_blank" rel="noreferrer">
+              <MapPin aria-hidden="true" /> Open in Google Maps <ArrowUpRight aria-hidden="true" />
+            </a>
+            {googleReviews.profileUrl && (
+              <a className="btn btn-small" href={googleReviews.profileUrl} target="_blank" rel="noreferrer">
+                Leave a Google review <ArrowUpRight aria-hidden="true" />
+              </a>
+            )}
+          </div>
+        </div>
+
+        <div className="contact-map-wrap" data-reveal>
+          <div className="contact-map-tabs" role="tablist" aria-label="Choose map view">
+            <button
+              type="button"
+              role="tab"
+              aria-selected={mapMode === 'map'}
+              className={`btn btn-small ${mapMode === 'map' ? 'is-active' : ''}`}
+              onClick={() => setMapMode('map')}
+            >
+              Map pin
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={mapMode === 'street'}
+              className={`btn btn-small ${mapMode === 'street' ? 'is-active' : ''}`}
+              onClick={() => setMapMode('street')}
+            >
+              Street View
+            </button>
+          </div>
+          <div className="contact-map-frame">
+            <iframe
+              key={mapMode}
+              title={mapMode === 'map' ? 'Muhammed Rifad KP location map in Theekkuni, Cherapuram, Kozhikode' : 'Muhammed Rifad KP Street View in Theekkuni, Cherapuram, Kozhikode'}
+              src={mapMode === 'map' ? profile.mapsPinEmbed : profile.mapsStreetViewEmbed}
+              width="600"
+              height="450"
+              style={{ border: 0 }}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="strict-origin-when-cross-origin"
+            />
+          </div>
+        </div>
       </section>
 
       <Faq />

@@ -53,7 +53,7 @@ export default function ClientLogos() {
             Brands I’ve built for.
           </h2>
           <p className="clogos-lede muted" data-reveal>
-            Websites, online stores and custom web apps shipped from Kozhikode for businesses across Kerala, India and the UAE.
+            Websites, web apps, interactive 3D tours, AI ad films, reels and poster campaigns shipped from Kozhikode for businesses across Kerala, India, Qatar and the UAE.
           </p>
         </div>
       </div>

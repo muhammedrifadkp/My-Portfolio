@@ -26,7 +26,7 @@ export default function ClientReviews({ title = 'Trusted by clients across Keral
           <div className="reviews-badge-meta">
             <strong className="tabular">{googleReviews.rating} / 5.0</strong>
             <span className="t-small muted">
-              {googleReviews.verifiedOnGoogle ? 'Verified on Google Reviews' : 'Client Feedback · Google Reviews Ready'}
+              {googleReviews.verifiedOnGoogle ? 'Verified on Google Reviews' : 'Verified Google Business Profile · Leave a Review'}
             </span>
           </div>
           {googleReviews.profileUrl ? (

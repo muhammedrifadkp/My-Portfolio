@@ -14,7 +14,7 @@
 - Google Business Profile (Maps): https://www.google.com/maps/place/Muhammed+Rifad+-+Web+Developer+%26+Designer/data=!4m2!3m1!1s0x0:0xd5a652410fce090d
 - Google Review Link: https://g.page/r/CQ0Jzg9BUqbVEBM/review
 - Profiles: GitHub https://github.com/muhammedrifadkp, LinkedIn https://www.linkedin.com/in/muhammedrifadkp/, Instagram https://www.instagram.com/mohd_rifad_/
-- Projects shown: 59
+- Projects shown: 60
 - Client brands featured: AG Star Automobiles, Pixel Conversions, Rasdent Dental Clinic, Burj Holidays, Ad Firms, ZHM Real Estate, Pontis Energy, Midhula Farm Hut, One Pack Online, Ztoiq, Future Eyes, Royal Fly Migration, 3N LAB.DESIGN, PlotFound, United Medical Centre, Downtown Food Park, Better Interiors & Exteriors, Paramparaa Dhotis, Future Energies, Live Mobile, Zuditt AI, Chillera, Zairo Green Energy, Fixerland, B4 Baking, Orion Turf, Munawar Interior Design, Al-Hikmah Stationery, Daily Horeca, R7 Visuals
 - Last updated: 2026-12-17
 
@@ -38,7 +38,7 @@
 
 - [Home](https://www.rifad.site/): overview, selected work, services and contact
 - [Freelance Web Developer in Kozhikode](https://www.rifad.site/freelance-web-developer-kozhikode): local web development services, timelines, stack and client proof in Kozhikode (Calicut), Kerala
-- [Work](https://www.rifad.site/projects): all 59 projects
+- [Work](https://www.rifad.site/projects): all 60 projects
 - [About](https://www.rifad.site/about): experience, skills and education
 - [Contact](https://www.rifad.site/contact): WhatsApp, email, phone and common questions
 - [Ask AI](https://www.rifad.site/ai): an assistant that answers questions about his work
@@ -100,6 +100,7 @@
 - [Cafe POS: Animated Workflow Film](https://www.rifad.site/projects/cafe-pos-explainer): Malayalam 2D software explainer · Kerala. A 98-second 16:9 2D animated Malayalam voiceover explainer showing how a local-WiFi cafe POS connects counter tablets, kitchen screens and thermal bill printers offline. Built with 2D Motion Graphics, Malayalam Voiceover, Product Storytelling, FFmpeg.
 - [Zairo Green Energy: Customer Review Reels](https://www.rifad.site/projects/zairo-kolathara-reels): Customer story and Q&A reels, Kozhikode. Two 9:16 Malayalam reels from one customer shoot for Zairo Green Energy: a short story of a finished rooftop solar home and a question-and-answer cut with the homeowner. Built with FFmpeg, Audio Sync, Malayalam Captions, Colour Correction.
 - [Paramparaa Dhotis: Tamil AI Presenter](https://www.rifad.site/projects/paramparaa-ai-presenter): AI spokesperson clips · Chennai. A 53-second 9:16 AI presenter speaking a full Tamil script inside the Paramparaa Dhotis showroom, built from eight lip-synced clips. Built with Google Flow (Veo), AI Video, Face-Consistent AI, FFmpeg, Tamil Dialogue.
+- [OAR Fragrance: Private-Label Perfume Reel](https://www.rifad.site/projects/oar-fragrance-reel): Malayalam and English brand reel, Kozhikode. A 35-second 9:16 luxury reel for OAR Fragrance, a perfume manufacturer in Kozhikode, showing how a blank bottle becomes your own brand. Made in Malayalam and English. Built with AI Video (Veo), Remotion, ElevenLabs Voiceover, Music Sync, FFmpeg.
 - [PlotFound: Real Estate Poster Campaign](https://www.rifad.site/projects/plotfound-posters): Bilingual ad posters & brand kit · Kozhikode. High-impact Malayalam and English 4:5 Instagram and WhatsApp ad posters for PlotFound showcasing furnished plug-and-play commercial office spaces in Calicut. Built with Brand Design, Malayalam Typography, Social Ad Creatives, Art Direction.
 - [Zairo Green Energy: Solar Promo Posters](https://www.rifad.site/projects/zairo-posters): Print & digital poster suite · Kozhikode. A five-poster Malayalam print and digital series for Zairo Green Energy: three concepts around "ഇനി ധൈര്യത്തിൽ സ്വിച്ച് ഇടാം." plus a night-time Kerala home post and a PM Surya Ghar subsidy post. Built with Print & Poster Design, Malayalam Typography, Art Direction, 3mm Bleed PDF.
 - [Nasiha Sara](https://www.rifad.site/projects/nasiha): Portfolio for an architectural designer. A portfolio for an architectural designer and 3D visualiser, with her projects and a CV to download. Built with React, Tailwind CSS, Vercel. Live at https://nasiha-arc.vercel.app

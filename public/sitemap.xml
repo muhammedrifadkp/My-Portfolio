@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.rifad.site/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/og.jpg</image:loc>
       <image:title>Muhammed Rifad KP — Freelance Web Developer in Kozhikode</image:title>
@@ -10,15 +10,15 @@
   </url>
   <url>
     <loc>https://www.rifad.site/freelance-web-developer-kozhikode</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://www.rifad.site/projects</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/3n-lab-design</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/3nlab-1600.webp</image:loc>
       <image:title>3N Lab.Design</image:title>
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/downtown-3d</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/downtown-3d-1600.webp</image:loc>
       <image:title>Downtown Food Park 3D</image:title>
@@ -35,8 +35,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.rifad.site/projects/beyond-creative</loc>
+    <lastmod>2026-12-23</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/beyond-creative-1600.webp</image:loc>
+      <image:title>Beyond Creative</image:title>
+      <image:caption>Beyond Creative — Curtains &amp; blinds website · Deira, Dubai</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.rifad.site/projects/nre-ai-film</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/nre-ai-film-1600.webp</image:loc>
       <image:title>NRE: 58 Years of Trust</image:title>
@@ -45,7 +54,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/live-mobile</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/livemobile-1600.webp</image:loc>
       <image:title>Live Mobile</image:title>
@@ -54,7 +63,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/future-flow</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/futureflow-1600.webp</image:loc>
       <image:title>Future Flow</image:title>
@@ -63,7 +72,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/pontis-flow</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/pontis-flow-1600.webp</image:loc>
       <image:title>Pontis Flow</image:title>
@@ -72,7 +81,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/pontis-shop</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/pontisshop-1600.webp</image:loc>
       <image:title>Pontis Energy Shop</image:title>
@@ -80,8 +89,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.rifad.site/projects/trip-app</loc>
+    <lastmod>2026-12-23</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/trip-app-1600.webp</image:loc>
+      <image:title>Trip App</image:title>
+      <image:caption>Trip App — Private trip app for a group of friends</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.rifad.site/projects/al-hikmah-stationery</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/alhikmah-1600.webp</image:loc>
       <image:title>Al-Hikmah Stationery</image:title>
@@ -90,7 +108,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/root-three</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/rootthree-1600.webp</image:loc>
       <image:title>Root Three</image:title>
@@ -99,7 +117,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/jc-transport-qatar</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/jctransport-1600.webp</image:loc>
       <image:title>JC &amp; Co Transport Qatar</image:title>
@@ -108,7 +126,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/pixel-conversions</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/pixelconversions-1600.webp</image:loc>
       <image:title>Pixel Conversions</image:title>
@@ -117,7 +135,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/zhm-real-estate</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/zhmrealestatellc-1600.webp</image:loc>
       <image:title>ZHM Real Estate</image:title>
@@ -126,7 +144,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/ag-star</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/agstarautomobiles-1600.webp</image:loc>
       <image:title>AG Star Automobiles</image:title>
@@ -135,7 +153,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/midhula-farm-hut</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/midhulafarmhut-1600.webp</image:loc>
       <image:title>Midhula Farm Hut</image:title>
@@ -144,7 +162,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/burj-holidays</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/burjholidays-1600.webp</image:loc>
       <image:title>Burj Holidays</image:title>
@@ -153,7 +171,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/future-eyes</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/futureeyes-1600.webp</image:loc>
       <image:title>Future Eyes</image:title>
@@ -162,7 +180,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/royal-fly</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/royalfly-1600.webp</image:loc>
       <image:title>Royal Fly Migration</image:title>
@@ -171,7 +189,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/r7-visuals</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/r7-1600.webp</image:loc>
       <image:title>R7</image:title>
@@ -180,7 +198,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/munawar</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/munawar-1600.webp</image:loc>
       <image:title>Munawar Interior Design</image:title>
@@ -189,7 +207,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/athira</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/athira-1600.webp</image:loc>
       <image:title>Athira O K</image:title>
@@ -198,7 +216,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/ramseena-weds</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/ramseena-1600.webp</image:loc>
       <image:title>Ramseena &amp; Mansoor</image:title>
@@ -207,7 +225,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/fajr-birthday</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/fajr-1600.webp</image:loc>
       <image:title>Fajr Turns Four</image:title>
@@ -216,7 +234,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/msf-theekkuni</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/msftheekkuni-1600.webp</image:loc>
       <image:title>MSF Theekkuni</image:title>
@@ -225,7 +243,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/ad-firms</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/adfirms-1600.webp</image:loc>
       <image:title>Ad Firms</image:title>
@@ -234,7 +252,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/fixerland</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/fixerland-1600.webp</image:loc>
       <image:title>Fixerland</image:title>
@@ -243,7 +261,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/ztoiq</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/ztoiq-1600.webp</image:loc>
       <image:title>Ztoiq</image:title>
@@ -252,7 +270,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/cdc-attendance</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/cdc-attendance-1600.webp</image:loc>
       <image:title>CDC Attendance</image:title>
@@ -261,7 +279,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/pontis-dealer</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/pontis-1600.webp</image:loc>
       <image:title>Pontis Energy Dealer App</image:title>
@@ -270,7 +288,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/orion-turf</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/orionturf-1600.webp</image:loc>
       <image:title>Orion Turf</image:title>
@@ -279,7 +297,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/future-energies-proposal</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/fe-proposal-1600.webp</image:loc>
       <image:title>Future Energies Proposal Builder</image:title>
@@ -288,7 +306,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/zairo-quotation</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/zairo-quote-1600.webp</image:loc>
       <image:title>Zairo Quotation Builder</image:title>
@@ -297,7 +315,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/future-energies-website</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/future-energies-website-1600.webp</image:loc>
       <image:title>Future Energies Website</image:title>
@@ -306,7 +324,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/daily-horeca</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/dailyhoreca-1600.webp</image:loc>
       <image:title>Daily Horeca</image:title>
@@ -315,7 +333,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/one-pack</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/onepackonline-1600.webp</image:loc>
       <image:title>One Pack Online</image:title>
@@ -324,7 +342,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/rasdent</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/rasdent-1600.webp</image:loc>
       <image:title>Rasdent</image:title>
@@ -333,7 +351,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/b4-baking</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/b4baking-1600.webp</image:loc>
       <image:title>B4 Baking</image:title>
@@ -342,7 +360,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/chillera</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/chillera-1600.webp</image:loc>
       <image:title>Chillera</image:title>
@@ -351,7 +369,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/zuditt</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/zuditt-1600.webp</image:loc>
       <image:title>Zuditt AI</image:title>
@@ -360,7 +378,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/freshmarket</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/my-ecommerce-1600.webp</image:loc>
       <image:title>FreshMarket</image:title>
@@ -369,7 +387,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/zuditt-ecommerce</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/zuditt-ecommerce-1600.webp</image:loc>
       <image:title>CUTS Fresh Market (Zuditt)</image:title>
@@ -378,7 +396,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/khoob-cafe-3d</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/khoob-cafe-3d-1600.webp</image:loc>
       <image:title>KHOOB Container Cafe 3D</image:title>
@@ -387,7 +405,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/ajark-cafe-3d</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/ajark-cafe-3d-1600.webp</image:loc>
       <image:title>Cafe 3D Concept Explorer</image:title>
@@ -396,7 +414,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/wintouch-ai-ad</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/wintouch-ai-ad-1600.webp</image:loc>
       <image:title>Wintouch Hospital: Sheru Bhai</image:title>
@@ -405,7 +423,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/kizhur-school-ai-film</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/kizhur-school-ai-film-1600.webp</image:loc>
       <image:title>Keezhur UP School Intro Film</image:title>
@@ -414,7 +432,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/rasdent-cinema-reel</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/rasdent-cinema-reel-1600.webp</image:loc>
       <image:title>Walk with Dr. Rashida</image:title>
@@ -422,8 +440,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.rifad.site/projects/rasdent-clinic-reels</loc>
+    <lastmod>2026-12-23</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/rasdent-clinic-reels-1600.webp</image:loc>
+      <image:title>Rasdent: Clinic Reels</image:title>
+      <image:caption>Rasdent: Clinic Reels — 3 clinic reels · Rasdent Dental Clinic, Kuttiady</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.rifad.site/projects/zairo-solar-reel</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/zairo-solar-reel-1600.webp</image:loc>
       <image:title>Zairo Solar Subsidy Explainer</image:title>
@@ -432,7 +459,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/hook-clips-reels</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/hook-clips-reels-1600.webp</image:loc>
       <image:title>Hook Clips: Viral Shorts &amp; Reels</image:title>
@@ -441,7 +468,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/united-ortho-ai-film</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/united-ortho-ai-film-1600.webp</image:loc>
       <image:title>United Medical Centre: Orthopaedics AI Film</image:title>
@@ -450,16 +477,16 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/plotfound-reels</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/plotfound-reels-1600.webp</image:loc>
       <image:title>PlotFound: Real Estate Promo &amp; AI Reels</image:title>
-      <image:caption>PlotFound: Real Estate Promo &amp; AI Reels — 4 Malayalam real estate reels · Kozhikode</image:caption>
+      <image:caption>PlotFound: Real Estate Promo &amp; AI Reels — 8 Malayalam real estate reels · Kozhikode</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://www.rifad.site/projects/paramparaa-dhotis-promo</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/paramparaa-dhotis-promo-1600.webp</image:loc>
       <image:title>Paramparaa Dhotis: Showroom Promo Film</image:title>
@@ -468,7 +495,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/better-interiors-reels</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/better-interiors-reels-1600.webp</image:loc>
       <image:title>Better Interiors &amp; Exteriors: Showcase Reels</image:title>
@@ -477,7 +504,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/zairo-solar-reels-series</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/zairo-solar-reels-series-1600.webp</image:loc>
       <image:title>Zairo Green Energy: Solar Reels Series</image:title>
@@ -485,8 +512,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.rifad.site/projects/zairo-uppante-switch</loc>
+    <lastmod>2026-12-23</lastmod>
+    <image:image>
+      <image:loc>https://www.rifad.site/work/zairo-uppante-switch-1600.webp</image:loc>
+      <image:title>Zairo Green Energy: Uppante Switch</image:title>
+      <image:caption>Zairo Green Energy: Uppante Switch — Malayalam animated story reel · Kozhikode</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.rifad.site/projects/cafe-pos-explainer</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/cafe-pos-explainer-1600.webp</image:loc>
       <image:title>Cafe POS: Animated Workflow Film</image:title>
@@ -495,7 +531,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/zairo-kolathara-reels</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/zairo-kolathara-reels-1600.webp</image:loc>
       <image:title>Zairo Green Energy: Customer Review Reels</image:title>
@@ -504,7 +540,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/paramparaa-ai-presenter</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/paramparaa-ai-presenter-1600.webp</image:loc>
       <image:title>Paramparaa Dhotis: Tamil AI Presenter</image:title>
@@ -513,7 +549,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/oar-fragrance-reel</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/oar-fragrance-reel-1600.webp</image:loc>
       <image:title>OAR Fragrance: Private-Label Perfume Reel</image:title>
@@ -522,7 +558,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/plotfound-posters</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/plotfound-posters-1600.webp</image:loc>
       <image:title>PlotFound: Real Estate Poster Campaign</image:title>
@@ -531,7 +567,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/zairo-posters</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/zairo-posters-1600.webp</image:loc>
       <image:title>Zairo Green Energy: Solar Promo Posters</image:title>
@@ -540,7 +576,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/nasiha</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/nasiha-1600.webp</image:loc>
       <image:title>Nasiha Sara</image:title>
@@ -549,7 +585,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/projects/rainforest</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/work/rain-forest-1600.webp</image:loc>
       <image:title>Rainforest</image:title>
@@ -558,7 +594,7 @@
   </url>
   <url>
     <loc>https://www.rifad.site/about</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://www.rifad.site/portrait.webp</image:loc>
       <image:title>Muhammed Rifad KP Portrait</image:title>
@@ -566,10 +602,10 @@
   </url>
   <url>
     <loc>https://www.rifad.site/contact</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://www.rifad.site/ai</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>
